@@ -1,0 +1,27 @@
+## Supported Versions
+### Document Repository
+The open source download of OpenAnnotate is supported on the following ECM platforms:
+
+ECM Platform | Minimum Version
+--- | ---
+EMC Documentum | 6.5 and above
+Alfresco | 4.2 and above
+
+If you need to support older versions of the repositories above or other repositories, TSG can build OpenAnnotate for our clients running:
+
+Platform | Minimum Version
+--- | ---
+EMC Documentum | 5.3 SP6.5 and above
+Alfresco | 4.0.2.9 and above
+Apache Solr | 4.0 and above
+File System / Database | N/A
+
+
+### Java
+OpenAnnotate requires Java 1.5 or above.  Consult your repository of choice for more detailed requirements.  For example, Alfresco 4.0 and 4.1 require Java 1.6.  Alfresco 4.2 requires Java 1.7.
+
+## Download
+If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI), you already have the installation files for OpenAnnotate.  However, OpenAnnotate can also be downloaded from our downloads page here: http://www.tsgrp.com/misc/SourceCode.jsp
+
+## Understand Configuration Files
+Before installing, it's important that you understand how OA is configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
