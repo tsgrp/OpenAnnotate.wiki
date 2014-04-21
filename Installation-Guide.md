@@ -26,7 +26,7 @@ If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI
 ## Understand Configuration Files
 Before installing, it's important that you understand how OA is configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
 
-## Documentum Install
+## Installation Configuration
 Before installing OpenAnnotate, you must update configurations based on your environment.  Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
 Basically, we need to override the `endpointAddress` property that is set in `defaults.properties` to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
