@@ -27,6 +27,14 @@ If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI
 Before installing, it's important that you understand how OA is configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
 
 ## Documentum Install
+Before installing OpenAnnotate, you must update configurations based on your environment.  Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
+
+Basically, we need to override the `endpointAddress` property that is set in `defaults.properties` to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
+    
+    endpointAddress=http://${your-server}:${port}/OpenContent/rest
+
+You must replace the tokens above as necessary.
+
 To install OpenAnnotate for Documentum, simply deploy the OpenAnnotate.war file to your Java application server of choice alongside your OpenContent.war file (for OpenContent installation instructions, please see the [OpenContent Configuration Guide](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files).  Using Apache Tomcat as an example:
 
 1. Stop Tomcat
