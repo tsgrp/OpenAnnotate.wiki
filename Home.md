@@ -4,4 +4,6 @@ Welcome to the OpenAnnotate wiki!
 [[Installation Guide]]
 
 ## Basics
+[[Building and Installing OpenAnnotate]]
+
 [[OA Configuration Files]]
