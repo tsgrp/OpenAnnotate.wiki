@@ -27,7 +27,7 @@ If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI
 Before installing, it's important that you understand how OA is configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
 
 ## Documentum Install
-To install OpenAnnotate for Documentum, simply deploy the OpenAnnotate.war file to your Java application server of choice.  Using Apache Tomcat as an example:
+To install OpenAnnotate for Documentum, simply deploy the OpenAnnotate.war file to your Java application server of choice alongside your OpenContent.war file (for OpenContent installation instructions, please see the [OpenContent Configuration Guide](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files).  Using Apache Tomcat as an example:
 
 1. Stop Tomcat
 1. Place the OpenAnnotate.war file in the ${tomcat.home}/webapps folder
