@@ -1,4 +1,4 @@
-This guide overviews how to build OpenAnnotate from source into an OpenAnnotate.war.
+This guide overviews how to build OpenAnnotate from source into an OpenAnnotate.war archive.
 
 ## Source
 **Pull down OpenAnnotate from SVN:**
@@ -23,6 +23,15 @@ You must have environment variables set properly for the OA build to work.  Here
 
 * **OC_ROOT** - should point to the root folder for your OpenContent instance.  This folder should contain the OpenContent and SOAPWebServices folders.
 * **OC_HOME** - should point to your project folder.  If you copy your setenv from another project be sure to update your OC_HOME or you'll end up building your old project unexpectedly!  This can also happen when branching and merging between branches.  If your build seems off, double check your OC_HOME.
+
+## Client Libraries
+OpenAnnotate relies on the following OpenContent client libraries:
+
+* oc-core-client-2.0.jar
+* oc-transformation-client-2.0.jar
+* oc-universal-client-2.0.jar
+
+**Be sure to update these client JARs if changes have been made to the corresponding OpenContent files before building OpenAnnotate**. For information on where these JARs should be placed, see the [OpenAnnotate Source Folder Structure](https://github.com/tsgrp/OpenAnnotate/wiki/OpenAnnotate-Source-Folder-Structure) article.
 
 ## Building OpenAnnotate
 To build OpenAnnotate, open a command prompt in the OA source code folder (where the `build.gradle` file and your specific computer properties files reside), and type the following command:
