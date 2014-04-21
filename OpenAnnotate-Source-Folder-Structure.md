@@ -12,7 +12,9 @@ The Java files for OA. These files include controllers, util classes, authentica
 The client side files for OA including Javascript files, CSS, FTL templates, fonts, images, etc.
 
 ## /libs
-Contains required client JARs from OpenContent. ** Be sure to update these client JARs when making changes to the source client files in OpenContent. **
+Contains required client JARs from OpenContent. 
+
+**Be sure to update these client JARs when making changes to the source client files in OpenContent.**
 
 ## /overlay
 Contains overlay folders for different environments. Each overlay folder may specify its own `override-placeholders.properties` file for custom property values.
