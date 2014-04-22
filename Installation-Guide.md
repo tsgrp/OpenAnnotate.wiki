@@ -35,8 +35,12 @@ Basically, we need to override the `endpointAddress` property that is set in `de
 
 You must replace the tokens above as necessary.
 
-To install OpenAnnotate for Documentum, simply deploy the OpenAnnotate.war file to your Java application server of choice alongside your OpenContent.war file (for OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)).  Using Apache Tomcat as an example:
+To install OpenAnnotate, simply deploy the OpenAnnotate.war file to your Java application server of choice alongside your OpenContent.war file (for OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)).  Using Apache Tomcat as an example:
 
 1. Stop Tomcat
 1. Place the OpenAnnotate.war file in the ${tomcat.home}/webapps folder
 1. Start Tomcat
+
+After installing and starting your Java application server, visit the following URL to get started:
+
+    http://${your-server}:${port}/OpenAnnotate
