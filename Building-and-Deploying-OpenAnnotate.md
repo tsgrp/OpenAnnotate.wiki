@@ -4,14 +4,14 @@ This guide overviews how to build OpenAnnotate from source into an OpenAnnotate.
 **Pull down OpenAnnotate from SVN:**
 * Repo: http://svn.tsgrp.com/repos/annotationtool/trunk/code  - can be placed in C:\Projects\OA\trunk\SourceCode for instance. This will make your SourceCode folder contain the OpenAnnotate source.
 
-**Required resources:** Java JDK (min version 1.6), Apache Ant, Axis2 version 1.4.1 (exact version required), Apache Tomcat 6.x, Gradle
+**Required resources:** Java JDK (min version 1.6), Apache Tomcat 6.x, Gradle
 
 ## Configure Your Build Environment
 To configure your build environment, follow these steps:
 
 1. Create a build properties for your machine in the format: `build-<COMPUTERNAME>.properties`.
 1. Create a setenv for your machine in the format: `setenv-<COMPUTERNAME>.bat`.  This file is not needed if you have the environment variables configured elsewhere.
-1. Create an overlay folder for your machine (or client) in the 'overlay' folder. For more information on creating your overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay). Alternatively, you can use an existing overlay.
+1. Create an overlay folder for your machine (or project) in the 'overlay' folder. For more information on creating your overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay). Alternatively, you can use an existing overlay.
 
 ## Build Properties
 Write your own `build-{COMPUTERNAME}.properties` and `setenv-{COMPUTERNAME}.bat` files using your computer’s given name (e.g., CLIFTON, NEWPORT, OHARE, WOLFRAM).  The only required property is the `overlay` property.  Set this value to the overlay you would like to use during the build.  If you do not define an overlay, you must do so at build time with an `-Poverlay` switch in the gradle command.
