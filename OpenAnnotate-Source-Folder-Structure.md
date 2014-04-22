@@ -17,4 +17,4 @@ Contains required client JARs from OpenContent.
 **Be sure to update these client JARs when making changes to the source client files in OpenContent.**
 
 ## /overlay
-Contains overlay folders for different environments. Each overlay folder may specify its own `override-placeholders.properties` file for custom property values.
+Contains overlay folders for different environments, machines and clients. For more information on creating an overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay).
