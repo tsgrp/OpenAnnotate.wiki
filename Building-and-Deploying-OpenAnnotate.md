@@ -4,7 +4,7 @@ This guide overviews how to build OpenAnnotate from source into an OpenAnnotate.
 **Pull down OpenAnnotate from SVN:**
 * Repo: http://svn.tsgrp.com/repos/annotationtool/trunk/code  - can be placed in C:\Projects\OA\trunk\SourceCode for instance. This will make your SourceCode folder contain the OpenAnnotate source.
 
-**Required resources:** Java JDK (min version 1.6), Apache Tomcat 6.x, Gradle
+**Required resources:** Java JDK (min version 1.6), Apache Tomcat 6.x, Gradle 1.8+
 
 ## Configure Your Build Environment
 To configure your build environment, follow these steps:
