@@ -24,21 +24,22 @@ If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI
 ## Understand Configuration Files
 Before installing, it's important that you understand how OA is configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
 
-## Installation Configuration
+## Installation
 Before installing OpenAnnotate, you must update configurations based on your environment.  Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
-Basically, we need to override the `endpointAddress` property that is set in `defaults.properties` to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
+We need to override the `endpointAddress` property that is set in `defaults.properties` to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
     
     endpointAddress=http://${your-server}:${port}/OpenContent/rest
 
 You must replace the tokens above as necessary.
 
-To install OpenAnnotate, simply deploy the OpenAnnotate.war file to your Java application server of choice alongside your OpenContent.war file (for OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)).  Using Apache Tomcat as an example:
+Once the above configurations have been updated, simply deploy the updated OpenAnnotate.war file to your Java application server of choice alongside your OpenContent.war file (for OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)).  Using Apache Tomcat as an example:
 
 1. Stop Tomcat
-1. Place the OpenAnnotate.war file in the ${tomcat.home}/webapps folder
+1. Place the configured OpenAnnotate.war file in the ${tomcat.home}/webapps folder
+1. Place the configured OpenContent.war file in the ${tomcat.home}/webapps folder
 1. Start Tomcat
 
-After installing and starting your Java application server, visit the following URL to get started:
+After installing and starting your Java application server, visit the following URL to verify your installation:
 
     http://${your-server}:${port}/OpenAnnotate
