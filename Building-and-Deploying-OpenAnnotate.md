@@ -19,10 +19,10 @@ Write your own `build-{COMPUTERNAME}.properties` and `setenv-{COMPUTERNAME}.bat`
 You can also define a `deployDir` here which is an absolute path to your tomcat where OpenAnnotate should be deployed (for example, `deployDir=C:/servers/apache-tomcat-6.0.37-myServer/webapps`).  This will tell the build to deploy the OpenAnnotate.war file to the specified location.
 
 ## Environment Variables
-You must have environment variables set properly for the OA build to work.  Here are the important properties to set:
+You must have environment variables set properly for the OA build to work.  Here are the important properties to set (can ignore if these are on your PATH already):
 
-* **OC_ROOT** - should point to the root folder for your OpenContent instance.  This folder should contain the OpenContent and SOAPWebServices folders.
-* **OC_HOME** - should point to your project folder.  If you copy your setenv from another project be sure to update your OC_HOME or you'll end up building your old project unexpectedly!  This can also happen when branching and merging between branches.  If your build seems off, double check your OC_HOME.
+* **JAVA_HOME**
+* **GRADLE_HOME**
 
 ## Client Libraries
 OpenAnnotate relies on the following OpenContent client libraries:
