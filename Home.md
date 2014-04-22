@@ -9,5 +9,3 @@ Welcome to the OpenAnnotate wiki!
 [[Building and Deploying OpenAnnotate]]
 
 [[OA Configuration Files]]
-
-[[Creating an OA Overlay]]
