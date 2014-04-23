@@ -6,7 +6,7 @@ Any overrides of the properties found in `defaults.properties` should be placed 
 1. Create a `WEB-INF/classes` directory structure inside your overlay.
 1. Add an `override-placeholders.properties` file to the newly created `WEB-INF/classes` directory.
 
-Any properties listed in the `override-placeholders.properties` file will override those found in `defaults.properties`. For example, if I wanted to specify a new logo to use for my instance of OpenAnnotate, I would need to override the `oaLogoPath` property. I would add the following line to my `override-placeholder.properties` file to accomplish this:
+Any properties listed in the `override-placeholders.properties` file will override those found in `defaults.properties`. For example, if I wanted to specify a new logo to use for my instance of OpenAnnotate, I would need to override the `oaLogoPath` property. I would add the following line to my `override-placeholders.properties` file to accomplish this:
 
     oaLogoPath=images/myNewLogo.jpg
 
