@@ -3,6 +3,8 @@ Welcome to the OpenAnnotate wiki!
 ## Official Documentation
 [[Installation Guide]]
 
+[[Webtop/FirstDoc Installation]]
+
 ## Basics
 [[OpenAnnotate Source Folder Structure]]
 
