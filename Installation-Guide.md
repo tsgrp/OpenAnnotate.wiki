@@ -43,3 +43,10 @@ Once the above configurations have been updated, simply deploy the updated OpenA
 After installing and starting your Java application server, visit the following URL to verify your installation:
 
     http://${your-server}:${port}/OpenAnnotate
+
+Also, don't forget to configure the integrations with Webtop/FirstDoc, HPI, D2, CARA:
+
+* [[Webtop/FirstDoc Installation]]
+* [HPI] (https://github.com/tsgrp/hpi/wiki/Installation-guide)
+* D2 (Coming Soon)
+* CARA (Coming Soon)
