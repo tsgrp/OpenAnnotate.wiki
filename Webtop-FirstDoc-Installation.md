@@ -32,6 +32,6 @@
     <openContentServer>http://servername:8080/OpenContent/rest</openContentServer>
     ```
 1. Restart your Application Server
-1. Right click on any document in your webtop instance to launch OpenAnnotate:
+1. Right click on any document in your webtop instance and choose the new 'Annotate' action to launch OpenAnnotate:
     * User must have 'RELATE' permissions on the document to be able to annotate
     * Document must have a PDF rendition or suitable image rendition
