@@ -20,7 +20,7 @@
         <param-value>openannotate</param-value>
     </context-param>
     ```
-1. Edit/save the '\openannotate\config\library\annotate\annotate_component.xml file and update the URLs in the following sections to point to your OpenAnnotate/OpenContent instance:
+1. Edit/save the '\openannotate\config\library\annotate\annotate_component.xml file and update the URLs in the following sections to point to your OpenAnnotate/OpenContent instance (do NOT use localhost as the server name):
 
     ```xml
     <openAnnotateServer>http://servername:8080/OpenAnnotate</openAnnotateServer>
