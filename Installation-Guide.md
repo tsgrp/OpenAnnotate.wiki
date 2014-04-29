@@ -46,7 +46,8 @@ After installing and starting your Java application server, visit the following 
 
 Also, don't forget to configure the integrations with Webtop/FirstDoc, HPI, D2, CARA:
 
-* [[Webtop/FirstDoc Installation]]
+* [[Webtop/FirstDoc Integration Installation]]
 * [HPI] (https://github.com/tsgrp/hpi/wiki/Installation-guide)
 * D2 (Coming Soon)
 * CARA (Coming Soon)
+* Alfresco Share (Coming Soon)
