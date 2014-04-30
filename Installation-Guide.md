@@ -44,6 +44,23 @@ After installing and starting your Java application server, visit the following 
 
     http://${your-server}:${port}/OpenAnnotate
 
+## Alfresco Additional Installation Steps
+To save annotations in Alfresco, a folder for annotations must be configured and/or created in which everybody has "CONTRIBUTOR" permissions. Choose one of the following:
+
+1. Create new folder manually
+    * Create a folder in the repository root named 'OpenAnnotate' and create a subfolder of that named 'Annotations'. Set the permissions on the root 'OpenAnnotate' folder so that everybody that will be annotating has at least "CONTRIBUTOR" permissions
+1. Install the included ACP
+    * The OpenAnnotate install distribution includes an 'OpenAnnotate.acp' that can be installed that automates the above process by creating the folders and setting the permissions automatically.
+1. Configure OpenContent with an existing folder (make sure all users have "CONTRIBUTOR" permissions on this folder)
+    * In your OpenContent installation edit the following file /alfresco/WEB-INF/classes/override-placeholders.properties
+    * Add the following property:
+
+        ````properties
+        #substitute your folder path here
+        annotation.annotationPath=/OpenAnnotate/Annotations 
+        ```
+
+## OpenAnnotate Integrations
 Also, don't forget to configure the integrations with Webtop/FirstDoc, HPI, D2, CARA:
 
 * [[Webtop/FirstDoc Integration Installation]]
