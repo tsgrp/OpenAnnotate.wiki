@@ -3,8 +3,9 @@ When installing and setting up OpenAnnotate, it's important to understand how co
 ### Spring Properties Files
 Spring loads properties files into the system in a specific order to allow overriding.  Properties are loaded in the following order (last wins):
 
-1. *-defaults.properties
-1. override-placeholders.properties
+1. defaults.properties (sensible defaults for every property)
+1. project-placeholders.properties (project specific properties)
+1. override-placeholders.properties (environment specific properties)
 
 Therefore, if you you want to override a default property, you should place the overridden value in the `override-placeholders.properties` file in your overlay (for more information on creating an overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay)).
 
