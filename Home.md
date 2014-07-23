@@ -5,6 +5,8 @@ Welcome to the OpenAnnotate wiki!
 
 [[Webtop/FirstDoc Integration Installation]]
 
+[[Alfresco Share Integration Installation]]
+
 ## Basics
 [[OpenAnnotate Source Folder Structure]]
 
