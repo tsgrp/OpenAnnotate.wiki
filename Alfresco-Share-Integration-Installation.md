@@ -1,13 +1,13 @@
-# Building and Installing the OpenAnnotate Share Amp
+# Installing the OpenAnnotate Share Amp
 
-The shareOAConfig amp is designed to create share customizations that allow the user to open an asset OpenAnnotate directly from the share application. Here are the steps to create the shareOAConfig for your specific environment:
+The shareOAConfig amp is designed to create share customizations that allow the user to open an asset OpenAnnotate directly from the share application. Here are the steps to install the amp:
 
-1.  Open the _src_ folder and make a copy of _overlayExample_. Rename this folder based on the environment you are creating the amp for (your machine, Development environment, etc)
+1.  Get the shareOAConfig.amp for your specific environment
 
-2.  In the newly created folder, navigate to _components/documentLibrary_ and open _annotation-url.js_. Change the hostname URL to the location of OpenAnnotate.
+2.  If Share is still running, shut it down. Delete the Share webapp folder in _tomcat/webapps_
 
-3.  Return to the base shareOAConfig folder and open a command prompt (type "cmd" into the address bar of the file browser). Run the following command: _gradle amp -Poverlay={ENV}_ , where {env} is replaced with the folder your created in the _src_ folder.
+3.  Using alfresco.mmt, install the amp into the Share.WAR (Note: if you have installed the shareOAConfig AMP into the WAR previously, you may need to install it into a clean Share.WAR file. Install any other Share customization AMPs into the new WAR file) 
 
-4.  Navigate to _build/distributions_ to find the shareOA.amp file
+4.  Start up the Share server. The files in the WAR file will automatically be copied into a new Share webapp directory, including the shareOACconfig customizations.
 
-5.  Use the alfresco.mmt installer to install the amp into the Share.WAR file
+5.  To verify the customizations have been installed correctly, open an asset in Share and look at the Document Actions panel on the right-hand side of the screen. The OpenAnnotate action should be available. (If it is not, the share-config-OA file is not being recognized by Share.) Click the OpenAnnotate action to open the asset in OpenAnnotate. (If the OpenAnnotate does not open properly, verify that OpenAnnotate is running and that the URL in the new window is correct)    
