@@ -12,6 +12,8 @@ Welcome to the OpenAnnotate wiki!
 
 [[Building and Deploying OpenAnnotate]]
 
+[[Building the OpenAnnotate Share Customization AMP]]
+
 [[OA Configuration Files]]
 
 [[Creating an OA Overlay]]
