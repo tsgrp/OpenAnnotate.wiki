@@ -17,3 +17,7 @@ Welcome to the OpenAnnotate wiki!
 [[OA Configuration Files]]
 
 [[Creating an OA Overlay]]
+
+## Developers
+
+[[Using JRbebel with OA]]
