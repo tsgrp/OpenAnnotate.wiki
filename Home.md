@@ -20,4 +20,4 @@ Welcome to the OpenAnnotate wiki!
 
 ## Developers
 
-[[Using JRbebel with OA]]
+[[Using JRbebel With OA]]
