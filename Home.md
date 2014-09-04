@@ -21,3 +21,11 @@ Welcome to the OpenAnnotate wiki!
 ## Developers
 
 [[Using JRebel With OA]]
+
+## Managers
+
+[[Presentation for managers]]
+
+## Webmasters
+
+[[Webmaster guide]]
