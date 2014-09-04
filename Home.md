@@ -35,8 +35,3 @@ Welcome to the OpenAnnotate wiki!
 ## Webmasters
 
 [[Webmaster guide]]
-
-
-## Content managers
-
-[[Content manager guide]]
