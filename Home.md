@@ -32,6 +32,6 @@ Welcome to the OpenAnnotate wiki!
 
 [[Presentation for managers]]
 
-## Webmasters
+## FAQ
 
-[[Webmaster guide]]
+[[FAQ]]
