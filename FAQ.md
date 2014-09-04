@@ -1,5 +1,3 @@
-# FAQ
-
 ## Is it based on OpenAnnotation?
 
 OpenAnnotation sounds similar to OpenAnnotate. Are they related?
