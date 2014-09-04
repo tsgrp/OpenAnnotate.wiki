@@ -20,6 +20,8 @@ Welcome to the OpenAnnotate wiki!
 
 ## Developers
 
+[[API and Javadoc]]
+
 [[Using JRebel With OA]]
 
 [[Multiple instances]]
