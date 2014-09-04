@@ -19,3 +19,11 @@ Easily scales to multiple instances to allow scaling to any number of users.
 
 Even if the basic solution is for free and open source, there still exists the cost for customisations, deployment and support.
 Therefore the ROI must be analyzed.
+
+## Benchmark
+
+Some other solutions exist in the market place.
+OpenAnnotate try to address issues these other solutions raise:
+* Costs for licences: this must be compared to cost for potential support and ROI
+* Cost for deployment: some solutions imply deploying tools or new versions on client side
+* Performances: on high numbers of documents and users, some measurement tables should be created.
