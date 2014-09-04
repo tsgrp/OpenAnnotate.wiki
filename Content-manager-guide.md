@@ -13,4 +13,4 @@ Or are they stored into a separate document, XML or whatever?
 
 ## I use old versions of web browsers. Is it compatible?
 
-I use the fabulous version 6 of Internet Explorer, according to business requirements. Can I use OpenAnnotate?
+The front end utilizes jQuery and Dojo.  Dojo provides canvas drawing on all browsers, including IE6.
