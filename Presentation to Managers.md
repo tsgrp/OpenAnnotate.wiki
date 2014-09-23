@@ -1,4 +1,4 @@
-Managers and purchase departement want to understand the added value for their business cases:
+Managers and purchase departments want to understand the added value for their business cases:
 
 ## High-level view of important issues
 
