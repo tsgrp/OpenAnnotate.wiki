@@ -1,13 +1,11 @@
-* Is OpenAnnotate based on OpenAnnotation?
+Is OpenAnnotate based on OpenAnnotation (http://www.openannotation.org/)?
 
-OpenAnnotation sounds similar to OpenAnnotate. Are they related? See more info here.
+* No, OpenAnnotate is based on the open Adobe XFDF standard for annotating PDFs (https://partners.adobe.com/public/developer/en/xml/XFDF_Spec_3.0.pdf)
 
-* Where are annotations stored?
+Where are annotations stored?
 
-Are they stored into the document, which is then altered and saved as a new version? Or are they stored into a separate document, XML or whatever?
+* Annotations are stored in the ECM repository as related objects to the document being annotated. The annotations are stored in the XFDF specification to allow other applications to interface with the open specification.
 
-All generated annotations are stored, using the XFDF specification, as an association to the original PDF document by applying a simple aspect.
+I use old versions of web browsers. Is it compatible?
 
-* I use old versions of web browsers. Is it compatible?
-
-The front end utilizes jQuery and Dojo. Dojo provides canvas drawing on all browsers, including IE6.
+* The front end utilizes jQuery and Dojo. Previous versions of OpenAnnotate support all the way back to IE6. Contact TSG with questions if you need OpenAnnotate for these legacy browsers.
