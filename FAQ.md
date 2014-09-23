@@ -9,3 +9,6 @@ Where are annotations stored?
 I use old versions of web browsers. Is it compatible?
 
 * The front end utilizes jQuery and Dojo. Previous versions of OpenAnnotate support all the way back to IE6. Contact TSG with questions if you need OpenAnnotate for these legacy browsers.
+
+Does OpenAnnotate allow concurrent access to a same document by several users?
+* OpenAnnotate allows any number of users to concurrently annotate a document since each users' annotations are stored as separate objects.
