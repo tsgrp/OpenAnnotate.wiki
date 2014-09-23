@@ -24,10 +24,6 @@ Welcome to the OpenAnnotate wiki!
 
 [[Using JRebel With OA]]
 
-[[Multiple instances]]
-
-[[Concurrent access]]
-
 ## Presentations
 
 [[Presentation to Managers]]
