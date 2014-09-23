@@ -10,5 +10,8 @@ I use old versions of web browsers. Is it compatible?
 
 * The front end utilizes jQuery and Dojo. Previous versions of OpenAnnotate support all the way back to IE6. Contact TSG with questions if you need OpenAnnotate for these legacy browsers.
 
-Does OpenAnnotate allow concurrent access to a same document by several users?
+Does OpenAnnotate allow concurrent access to annotate the same document by several users?
 * OpenAnnotate allows any number of users to concurrently annotate a document since each users' annotations are stored as separate objects.
+
+How does OpenAnnotate scale for large deployments?
+* OpenAnnotate easily scales to multiple instances with load balancing to allow scaling to any number of users.
