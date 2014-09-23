@@ -30,7 +30,7 @@ Welcome to the OpenAnnotate wiki!
 
 ## Managers
 
-[[Presentation for managers]]
+[[Presentation to Managers]]
 
 ## FAQ
 
