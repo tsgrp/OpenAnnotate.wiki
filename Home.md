@@ -28,7 +28,7 @@ Welcome to the OpenAnnotate wiki!
 
 [[Concurrent access]]
 
-## Managers
+## Presentations
 
 [[Presentation to Managers]]
 
