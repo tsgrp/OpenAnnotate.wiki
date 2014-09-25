@@ -28,8 +28,10 @@ Before installing, it's important that you understand how OA is configured.  Ple
 Before installing OpenAnnotate, you must update configurations based on your environment.  Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
 We need to override the `endpointAddress` property to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
-    
-    endpointAddress=http://${your-server}:${port}/OpenContent/rest
+- Docuementum    
+    - endpointAddress=http://${your-server}:${port}/OpenContent/rest
+- Alfresco    
+    - endpointAddress=http://${your-server}:${port}/alfresco/rest
 
 You must replace the tokens above as necessary.
 
