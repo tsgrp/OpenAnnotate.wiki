@@ -1,13 +1,14 @@
 # Installing the OpenAnnotate Share Amp
 
-The oa-share-amp.amp and o-alfresco.amp packages are designed to create an Alfresco Share customization that allow the user to open an asset in OpenAnnotate directly from the Share application. Here are the steps to install the amp:
+The oa-share.amp and oa-alfresco.amp packages are designed to create an Alfresco Share customization that allow the user to open an asset in OpenAnnotate directly from the Share application. Here are the steps to install the amp:
 
-1.  Get the oa-share-amp.amp and oa-alfresco.amp files.
+1.  Get the oa-share.amp and oa-alfresco.amp files.
 
-1.  Edit the following file in the oa-share-amp.amp by extracting it or by editing it directly inside the amp:
+1.  Edit the following files in the oa-share.amp by extracting it or by editing it directly inside the amp:
     - /web/compontent/documentlibrary/annotation-urls.js
-    - This file will need to be updated with the URL of the server that OpenAnnotate is going to be deployed on. In many cases, OpenAnnotate is installed on the same server as Share, but the URL just needs to be configured to wherever the OpenAnnotate.war application is going to be deployed.
-        - ex: Alfresco.constants.ANNOTATION_URL = "http://jarvis2:8080/OpenAnnotate/login/external.htm";
+    - /web/compontent/documentlibrary/annotation-urls-min.js
+        - These files will need to be updated with the URL of the server that OpenAnnotate is going to be deployed on. In many cases, OpenAnnotate is installed on the same server as Share, but the URL just needs to be configured to wherever the OpenAnnotate.war application is going to be deployed.
+            - ex: Alfresco.constants.ANNOTATION_URL = "http://jarvis2:8080/OpenAnnotate/login/external.htm";
 
 1.  If Alfresco and Share are still running, shut them down
 
