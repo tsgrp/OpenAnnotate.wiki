@@ -24,7 +24,7 @@ If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI
 ## Installation
 
 ##### Prerequisites 
-OpenContent is a prerequisite before OpenAnnotate can be installed. For OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)). Note: you must install OpenContent before OpenAnnotate will function, so be sure to follow those steps before continuing.
+OpenContent is a prerequisite before OpenAnnotate can be installed. For OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)). Note: you MUST install OpenContent before OpenAnnotate will function, so be sure to follow those steps before continuing.
 
 ##### OpenAnnotate Installation
 Before installing OpenAnnotate, you must update configurations based on your environment.  Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
