@@ -67,4 +67,4 @@ Also, don't forget to configure the integrations with Webtop/FirstDoc, HPI, D2, 
 * [HPI] (https://github.com/tsgrp/hpi/wiki/Installation-guide)
 * D2 (Coming Soon)
 * CARA (Coming Soon)
-* Alfresco Share (Coming Soon)
+* [Alfresco Share] (https://github.com/tsgrp/OpenAnnotate/wiki/Alfresco-Share-Integration-Installation)
