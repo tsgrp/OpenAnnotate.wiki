@@ -9,7 +9,7 @@ The oa-share.amp and oa-alfresco.amp packages are designed to create an Alfresco
 1.  Edit the following files in the oa-share.amp by extracting it or by editing it directly inside the amp:
     - /web/compontent/documentlibrary/annotation-urls.js
     - /web/compontent/documentlibrary/annotation-urls-min.js
-        - These files will need to be updated with the URL of the server that OpenAnnotate is going to be deployed on. In many cases, OpenAnnotate is installed on the same server as Share, but the URL just needs to be configured to wherever the OpenAnnotate.war application is going to be deployed.
+    These files will need to be updated with the URL of the server that OpenAnnotate is going to be deployed on. In many cases, OpenAnnotate is installed on the same server as Share, but the URL just needs to be configured to wherever the OpenAnnotate.war application is going to be deployed.
             - ex: Alfresco.constants.ANNOTATION_URL = "http://jarvis2:8080/OpenAnnotate/login/external.htm";
 
 1.  If Alfresco and Share are still running, shut them down
