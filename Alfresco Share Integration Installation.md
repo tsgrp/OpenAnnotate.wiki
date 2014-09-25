@@ -2,7 +2,9 @@
 
 The oa-share.amp and oa-alfresco.amp packages are designed to create an Alfresco Share customization that allow the user to open an asset in OpenAnnotate directly from the Share application. Here are the steps to install the amp:
 
-1.  Get the oa-share.amp and oa-alfresco.amp files.
+1.  Get the oa-alfresco.amp files and copy to ${alfresco.home}/amps folder.
+
+1.  Get the oa-share.amp file and copy to ${alfresco.home}/amps_share folder.
 
 1.  Edit the following files in the oa-share.amp by extracting it or by editing it directly inside the amp:
     - /web/compontent/documentlibrary/annotation-urls.js
@@ -12,7 +14,11 @@ The oa-share.amp and oa-alfresco.amp packages are designed to create an Alfresco
 
 1.  If Alfresco and Share are still running, shut them down
 
-1.  Using alfresco.mmt (or the apply_amps script), install the oa-share-amp.amp into the share.war and the oa-alfresco.amp into the alfresco.war.
+1.  Using alfresco.mmt, install the oa-share-amp.amp into the share.war and the oa-alfresco.amp into the alfresco.war by running the following commands:
+    ```
+    java -jar bin/alfresco-mmt.jar install amps/oa-alfresco.amp tomcat/webapps/alfresco.war -verbose
+    java -jar bin/alfresco-mmt.jar install amps_share/oa-share.amp tomcat/webapps/share.war -verbose
+    ```
 
 1.  Start up the Alfresco and Share server(s)
 
