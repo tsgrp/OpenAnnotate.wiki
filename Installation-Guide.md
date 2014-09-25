@@ -25,29 +25,29 @@ If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI
 Before installing, it's important that you understand how OA is configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
 
 ## Installation
+
+##### Prerequisites 
+OpenContent is a prerequisite before OpenAnnotate can be installed. For OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)). Note: you must install OpenContent before OpenAnnotate will function, so be sure to follow those steps before continuing.
+
+##### OpenAnnotate Installation
 Before installing OpenAnnotate, you must update configurations based on your environment.  Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
 We need to override the `endpointAddress` property to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
-- Docuementum    
+- Docuementum
     - endpointAddress=http://${your-server}:${port}/OpenContent/rest
-- Alfresco    
+- Alfresco
     - endpointAddress=http://${your-server}:${port}/alfresco/OpenContent
 
 You must replace the tokens above as necessary.
 
-Once the above configurations have been updated, simply deploy the updated OpenAnnotate.war file to your Java application server of choice alongside your OpenContent.war file (for OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)).  Using Apache Tomcat as an example:
-
-1. Stop Tomcat
-1. Place the configured OpenAnnotate.war file in the ${tomcat.home}/webapps folder
-1. Place the configured OpenContent.war file in the ${tomcat.home}/webapps folder
-1. Start Tomcat
+Once the above configurations have been updated, simply deploy the updated OpenAnnotate.war file to the application server of your choice.
 
 After installing and starting your Java application server, visit the following URL to verify your installation:
 
     http://${your-server}:${port}/OpenAnnotate
 
 ## Alfresco Additional Installation Steps
-To save annotations in Alfresco, a folder for annotations must be configured and/or created in which everybody has "CONTRIBUTOR" permissions. Choose one of the following:
+To save annotations in Alfresco, a new folder for holding annotation objects must be configured and/or created in which everybody has "CONTRIBUTOR" permissions. Choose one of the following:
 
 1. Create new folder manually
     * Create a folder in the repository root named 'OpenAnnotate' and create a subfolder of that named 'Annotations'. Set the permissions on the root 'OpenAnnotate' folder so that everybody that will be annotating has at least "CONTRIBUTOR" permissions
