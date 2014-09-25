@@ -21,9 +21,6 @@ OpenAnnotate requires Java 1.5 or above.  Consult your repository of choice for 
 ## Download
 If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI), you already have the installation files for OpenAnnotate.  However, OpenAnnotate can also be downloaded from our downloads page here: http://www.tsgrp.com/misc/SourceCode.jsp
 
-## Understand Configuration Files
-Before installing, it's important that you understand how OA is configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
-
 ## Installation
 
 ##### Prerequisites 
@@ -61,6 +58,9 @@ To save annotations in Alfresco, a new folder for holding annotation objects mus
         #substitute your folder path here
         annotation.annotationPath=/OpenAnnotate/Annotations 
         ```
+
+## Understand Configuration Files
+Once you have finished installing, it's important that you understand how OA can be configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
 
 ## OpenAnnotate Integrations
 Also, don't forget to configure the integrations with Webtop/FirstDoc, HPI, D2, CARA:
