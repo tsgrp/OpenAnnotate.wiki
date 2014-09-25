@@ -1,5 +1,18 @@
 Welcome to the OpenAnnotate wiki!
 
+OpenAnnotate provides an Open Source alternative for annotating content stored in your ECM repository using a 100% web-based annotation tool. 
+
+OpenAnnotate is configured out of the box to allow Annotations on documents that have either their native content or a rendition in the following formats:
+
+- PDF
+- JPEG
+- GIF
+- PNG
+
+If the documents in your repository are already available in the above formats, then you are all set to go! If your documents are not available in one of the above formats, it is easy to write a transformer that will render your documents into one of the above formats. The most common example of this is in a Documentum or Alfresco repository to configure all .doc or .docx files to be rendered into a pdf when they are checked into the repository.
+
+The guides below offer details on how to install OpenAnnotate into your repository and details on how to build and develop on top of OpenAnnotate.
+
 ## Official Documentation
 [[Installation Guide]]
 
