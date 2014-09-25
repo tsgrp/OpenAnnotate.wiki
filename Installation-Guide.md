@@ -31,7 +31,7 @@ We need to override the `endpointAddress` property to point to the root REST end
 - Docuementum    
     - endpointAddress=http://${your-server}:${port}/OpenContent/rest
 - Alfresco    
-    - endpointAddress=http://${your-server}:${port}/alfresco/rest
+    - endpointAddress=http://${your-server}:${port}/alfresco/OpenContent
 
 You must replace the tokens above as necessary.
 
