@@ -23,4 +23,4 @@ The oa-share.amp and oa-alfresco.amp packages are designed to create an Alfresco
 
 1.  Start up the Alfresco and Share server(s)
 
-1.  To verify the customizations have been installed correctly, open an asset in Share and look at the Document Actions panel on the right-hand side of the screen. The OpenAnnotate action should be available. Click the OpenAnnotate action to open the asset in OpenAnnotate
+1.  To verify the customizations have been installed correctly, open an asset in Share and look at the Document Actions panel on the right-hand side of the screen. Ensure that the asset has a PDF rendition or a suitable image rendition available for OpenAnnotate. The OpenAnnotate action should be available.
