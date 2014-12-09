@@ -12,25 +12,55 @@ Therefore, if you you want to override a default property, you should place the 
 ## Default Properties
 The following are the configurable properties for OpenAnnotate:
 
+#### oaUrl
+This URL points to the running instance of OpenAnnotate. It is used for invitation emails to view a document in presentation mode and to locate proper resources such as CSS and JS files.
+
+Default Value: `http://localhost:8080/OpenAnnotate`
+
+#### ocRestEndpointAddress
+This URL is the REST endpoint for the running instance of OpenContent. If OpenAnnotate is being used in a load balancing setup and the instances of OpenAnnotate and OpenContent are on the same server, this property ensures that the requests to OpenContent are always directed to the same OpenContent instance.
+
+Default Value: `http://localhost:8080/OpenContent/rest`
+
+#### clientRequestUrl
+The URL that client requests from OpenAnnotate to OpenContent should be made to. This property is useful in a load balancing situation where client requests can go to any instance of OpenContent but internal OpenAnnotate requests need to go to the same OpenContent instance - this property is intended to be used with the `ocRestEndpointAddress` property.
+
+Default Value: `http://localhost:8080/OpenContent/rest`
+
+#### collaborationEndpoint
+This URL is the endpoint on which the web socket server is listening for a connection. This should be used when OpenAnnotate is being run in collaboration mode. If collaboration mode is enabled but this property is not specified, collaboration mode will not work properly.
+
+Default Value: `http://localhost:3000`
+
+#### collaborationModeEnabled
+This property represents whether or not OpenAnnotate is being run in collaboration mode to take advantage of features like real-time annotations and chat functionality.
+
+Default Value: `false`
+
 #### helpUrl
 This URL points to a "help" website for using OpenAnnotate. **This is not recommended to be overriden.**
 
 Default Value: `http://www.tsgrp.com/multimedia/TsgLearningZone/TsgLearningZone.html?itemName=OpenAnnotate&demoId=0`
 
-#### endpointAddress
-The base OpenContent REST endpoint address. OpenAnnotate proxies calls to OpenContent using the provided REST endpoint address.
+#### printSummaryBaseType
+This is the base type to use when fetching the attributes for the print summary window. If the attributes specified are not attributes on this type, OpenAnnotate will fail to initialize properly.
 
-Default Value: `http://localhost:8080/OpenContent/rest`
+Default Value: `Document`
 
 #### oaLogoPath
 The path for the logo to display at the top left corner on the toolbar in the OpenAnnotate interface. Useful to override for different client logos. This path is relative to the `src/main/webapp` directory.
 
 Default Value: `images/logo.png`
 
+#### documentResolution
+This is the resolution to use when transforming PDFs into PNGs for display in OpenAnnotate.
+
+Default Value: `244`
+
 #### pageZoom
 The initial page zoom to use when loading a document. The allowed values are either `fitHeight` or `fitWidth`. Fit height will adjust the document so the entire height is visible (best suited for PDFs and other text documents). Fit width will adjust the document so the entire width is visible (best suited for images).
 
-Default Value: `fitHeight`
+Default Value: `fitWidth`
 
 #### numPreloadPages
 The number of pages to preload. Preloading works by making requests to fetch pages close to the current page the user is viewing in order to cache the image, which results in shorter load times when the page is changed. The allowed values are the following:
@@ -41,10 +71,37 @@ The number of pages to preload. Preloading works by making requests to fetch pag
 
 Default Value: `10`
 
+#### enhancedColorMode
+This flag controls the colors that are displayed and allowed to be chosen for annotations. If set to `true` there is no limit on the color of created annotations and the downloaded annotations will maintain their colors. If set to `false` the user may not choose different colors for annotations and instead, all of the user's annotations will be red (or yellow if it's a highlight) and all other annotations will be blue (the same is true for the downloaded annotated PDF).
+
+Default Value: `true`
+
 #### dateFormat
 The format to use when displaying dates in annotation dialog boxes. The formatting uses the Open Source library Moment.js, so any formats found on the Moment.js [formatting docs](http://momentjs.com/docs/#/displaying/format/) may be used.
 
 Default Value: `MM/DD/YYYY`
+
+#### viewAnnotationSummaryEntries
+This is the number of entries to default to showing when the annotation summary pane is opened. The allowed values are:
+
+* `10`
+* `25`
+* `50`
+* `100`
+
+Default Value: `100`
+
+#### enabledButtons
+This is the list of buttons that are enabled and will therefore appear on the OpenAnnotate toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled.
+
+Default Value:
+
+    prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,viewSummary,printSummary,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,highlight,strikeout,insertText,help
+
+#### unsavedModificationsWarningMessage
+This is the message that appears to the user when they attempt to refresh or close the OpenAnnotate window while they have modifications to their annotations that have not yet been saved to the server.
+
+Default Value: `You have unsaved annotations. Click the 'Save' button to save your annotations before exiting.`
 
 #### errorMessages
 Many of the OpenAnnotate error messages are configurable as well. The following is a list of configurable error messages:
@@ -54,9 +111,6 @@ Many of the OpenAnnotate error messages are configurable as well. The following 
 * `loadObjectInfoErrorMessage`: Error to show if fetching the object's meta-data fails
 * `noObjectIdErrorMessage`: Error to show if no objectId is provided
 * `ticketNotFoundErrorMessage`: Error to show if an invalid ticket is used
-* `printAnnotationSummaryErrorMessage`: Error to show if generating the print summary table fails
-* `generateAnnotationSummaryErrorMessage`: Error to show if generating the annotation summary table fails
-* `deleteAnnotationsErrorMessage`: Error to show if deleting an annotation fails
 * `saveAnnotationsErrorMessage`: Error to show if saving annotations fails
 
 Each of the above properties takes a string as its value.
