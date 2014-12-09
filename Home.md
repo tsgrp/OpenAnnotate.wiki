@@ -29,6 +29,8 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[Building the OpenAnnotate Share Customization AMP]]
 
+[[Using OpenAnnotate Collaboration Features]]
+
 [[OA Configuration Files]]
 
 [[Creating an OA Overlay]]
