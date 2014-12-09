@@ -1,0 +1,37 @@
+OpenAnnotate has support for real-time collaboration features including real-time annotations, chat functionality and presentation mode. In order to take advantage of these collaboration features, a web socket server must be installed and configured. Currently the only web socket implementation of OpenAnnotate is one that uses [Socket.IO](http://socket.io/) built on a Node server.
+
+## Developing on Socket.IO with Node
+The only web socket implementation for OpenAnnotate uses socket.io on a Node server. The source code is located at the following SVN location:
+
+[http://svn.tsgrp.com/repos/annotationtool/trunk/socket-servers/node](http://svn.tsgrp.com/repos/annotationtool/trunk/socket-servers/node)
+
+After pulling down the source code, open a command prompt in the root directory where the source was pulled down and run the following command:
+
+    npm install
+
+This will install all of the dependencies listed in the `package.json` file and is the only step needed to install your node server. After installing the dependencies, run the following command to start your node server:
+
+    node server.js
+
+The node server that is started is hardcoded to listen on port 3000 for connections. If you need to listen on a different port, modify the port in the `server.js` file.
+
+## Configuring OpenAnnotate to Connect to the Node Server
+In order to utilize the Node server, you must configure OpenAnnotate to use it. The two properties that must be set are the `collaborationEndpoint` and `collaborationModeEnabled` properties. For more information on these properties and how to set these properties, read [OA Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files).
+
+## Collaboration Modes
+With collaboration features enabled, there are three different modes that OpenAnnotate can be run in: normal mode, collaboration mode and presenter mode.
+
+### Normal Mode
+Normal mode is the default mode for OpenAnnotate. This mode does not include any collaboration features. It is configured by setting the `collaborationModeEnabled` property to `false`.
+
+### Collaboration Mode
+Collaboration mode is the mode that enables real-time annotations and well as chat functionality. It is configured by setting the `collaborationModeEnabled` property to `true`.
+
+### Presenter Mode
+Presenter mode is a more specific form of collaboration mode; it has all the features of collaboration mode but enables one user to be the presenter and all other users to be participants. The presenter controls what page all participants are viewing as well as where in the page the viewports are set and at what zoom level. This mode is enabled by having the `collaborationModeEnabled` property set to `true` and using OpenAnnotate with the URL GET parameter `presenterMode` set to `true`.
+
+For example, if `collaborationModeEnabled` is set to `true` in my `override-placeholders.properties` file and I visit the following URL:
+
+    http://localhost:${my_port}/OpenAnnotate/viewer.htm?docId=${docId}&presenterMode=true
+
+I will be viewing OpenAnnotate using presenter mode. The first user to view a document or collection will be the presenter. Only the presenter may pass the presenting privileges to other participants viewing the document or collection.
