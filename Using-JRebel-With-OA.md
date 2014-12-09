@@ -1,3 +1,6 @@
+## Configuring JRebel for OpenAnnotate
+The steps for configuring JRebel for OpenAnnotate are the same as the steps for OpenContent. The difference will be your `rebel.xml` file. Please see the OpenContent documentation on [configuring JRebel](https://github.com/tsgrp/OpenContent/wiki/Configuring-JRebel-for-OpenContent) for more information on getting started.
+
 ## Sample Rebel.xml Configuration
 
 This example shows mapping some Java classes as well as static resources.  Setup should be similar to any other project, the big advantage here being that we can reload static resources (html, js, and css) without restarting the server.
@@ -6,23 +9,23 @@ Note that the link target should be where the files are mapped on the server, su
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.zeroturnaround.com" xsi:schemaLocation="http://www.zeroturnaround.com http://www.zeroturnaround.com/alderaan/rebel-2_0.xsd">
+<application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+			 xmlns="http://www.zeroturnaround.com" 
+			 xsi:schemaLocation="http://www.zeroturnaround.com http://www.zeroturnaround.com/alderaan/rebel-2_0.xsd">
 
 	<classpath>
-		<dir name="C:/Projects/annotationtool/trunk/code/out/production/code">
-		</dir>
-
-		<dir name="C:\Projects\annotationtool\trunk\code\src\main\webapp\WEB-INF\freemarker">
-		</dir>
-
+		<dir name="C:\work\code\tsg\OA_ROOT\bin" />
 	</classpath>
-
+	 
 	<web>
 		<link target="js/">
-			<dir name="C:\Projects\annotationtool\trunk\code\src\main\webapp\js"/>
+			<dir name="C:\work\code\tsg\OA_ROOT\src\main\webapp\js" />
 		</link>
 		<link target="css/">
-			<dir name="C:\Projects\annotationtool\trunk\code\src\main\webapp\css"/>
+			<dir name="C:\work\code\tsg\OA_ROOT\src\main\webapp\css" />
+		</link>
+		<link target="WEB-INF/freemarker/">
+			<dir name="C:\work\code\tsg\OA_ROOT\src\main\webapp\WEB-INF\freemarker" />
 		</link>
 	</web>
 
