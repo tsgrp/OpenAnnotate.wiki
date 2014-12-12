@@ -12,6 +12,21 @@ Therefore, if you you want to override a default property, you should place the 
 ## Default Properties
 The following are the configurable properties for OpenAnnotate:
 
+#### serviceAccountUsername
+This is the service account username to use when logging in using the "stored" endpoint. The stored endpoint allows you to log in using the configured service account and provide a displayName to identify the user you are logging in for.
+
+Default Value: `""`
+
+#### serviceAccountPassword
+This is the service account password to use when logging in using the "stored" endpoint. The stored endpoint allows you to log in using the configured service account and provide a displayName to identify the user you are logging in for.
+
+Default Value: `""`
+
+#### isServiceAccountPasswordEncrypted
+True if the password for the service account for the stored login endpoint is encrypted, false otherwise.
+
+Default Value: `false`
+
 #### oaUrl
 This URL points to the running instance of OpenAnnotate. It is used for invitation emails to view a document in presentation mode and to locate proper resources such as CSS and JS files.
 
