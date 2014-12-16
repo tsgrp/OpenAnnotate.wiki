@@ -28,9 +28,14 @@ True if the password for the service account for the stored login endpoint is en
 Default Value: `false`
 
 #### oaUrl
-This URL points to the running instance of OpenAnnotate. It is used for invitation emails to view a document in presentation mode and to locate proper resources such as CSS and JS files.
+This URL points to the running instance of OpenAnnotate. It is used to locate proper resources such as CSS and JS files.
 
 Default Value: `http://localhost:8080/OpenAnnotate`
+
+#### emailInviteUrl
+This URL is the URL to use in the invitation to collaborate email. If the `[docId]` placeholder is specified, it will be replaced by the `objectId` of the document being viewed when the invitation is sent.
+
+Default Value: `http://localhost:8080/OpenAnnotate/viewer.htm?docId=[docId]&presenterMode=true&readOnlyView=false`
 
 #### ocRestEndpointAddress
 This URL is the REST endpoint for the running instance of OpenContent. If OpenAnnotate is being used in a load balancing setup and the instances of OpenAnnotate and OpenContent are on the same server, this property ensures that the requests to OpenContent are always directed to the same OpenContent instance.
