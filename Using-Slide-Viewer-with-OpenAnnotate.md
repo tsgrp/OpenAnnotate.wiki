@@ -8,7 +8,7 @@ The OpenSeadragon viewing library works by serving many "tiles" to the browser i
 
 Generating your pyramidal tile structure should result in two pieces- a .dzi file for OpenSeadragon to read, and the  image's tiles in a _tiles directory. These should be served from Apache as an HTTP Directory, so OpenSeadragon can access the tiles via URL.
 
-Relative paths are important- if you're serving an image at http://localhost/slides/test/test.dzi, then your tile directory should sit next to it- at http://localhost/slides/test/test_files.
+Relative paths are important- if you're serving a DZI at http://localhost/slides/test/test.dzi, then your tile directory should sit next to it- at http://localhost/slides/test/test_files.
 
 
 ## Configuring OpenAnnotate to Use Slide Viewer
