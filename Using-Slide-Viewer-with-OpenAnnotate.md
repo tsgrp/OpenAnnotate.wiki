@@ -8,7 +8,7 @@ For our purposes, these "tiles" are generated ahead of time using a [VIPS, a com
 
 ### Serving Tiles
 
-Generating your pyramidal tile structure should result in two pieces- a .dzi file for OpenSeadragon to read, and the  image's tiles in a _tiles directory. These should be served from Apache as an HTTP Directory, so OpenSeadragon can access the tiles via URL.
+Generating your pyramidal tile structure should result in two pieces- a .dzi file for OpenSeadragon to read, and the  image's tiles in a _tiles directory. These should be served from Apache as an HTTP Directory, so OpenSeadragon can access the tiles via URL. For some examples of how to point OpenSeadragon to your HTTP Directory, please see the OpenSeadragon DZI page [here.](https://openseadragon.github.io/examples/tilesource-dzi/)
 
 Relative paths are important- if you're serving a DZI at `http://localhost/slides/test/test.dzi`, then your tile directory should sit next to it- at `http://localhost/slides/test/test_files`.
 
