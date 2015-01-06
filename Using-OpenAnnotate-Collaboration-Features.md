@@ -1,4 +1,4 @@
-OpenAnnotate has support for real-time collaboration features including real-time annotations, chat functionality and presentation mode. In order to take advantage of these collaboration features, a web socket server must be installed and configured. Currently the only web socket implementation of OpenAnnotate is one that uses [Socket.IO](http://socket.io/) built on a Node server.
+OpenAnnotate has support for real-time collaboration features including real-time annotations, chat functionality and presentation mode. In order to take advantage of these collaboration features, a web socket server must be installed and configured. Currently the only web socket implementation of OpenAnnotate is one that uses [Socket.IO](http://socket.io/) built on a Node server. A screen capture of the collaboration features can be seen [here](https://www.youtube.com/watch?v=yUOtGXHnxXo).
 
 ## Developing on Socket.IO with Node
 The only web socket implementation for OpenAnnotate uses socket.io on a Node server. The source code is located at the following SVN location:
