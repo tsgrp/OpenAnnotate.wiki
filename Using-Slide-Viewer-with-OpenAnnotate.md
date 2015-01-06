@@ -1,7 +1,9 @@
 OpenAnnotate includes support for viewing images using the slide viewer. The slide viewer uses the [OpenSeadragon viewing library](https://openseadragon.github.io/).
 
 ## OpenSeadragon
-The OpenSeadragon viewing library works by serving many "tiles" to the browser instead of one large image, similar to Google Maps. The library requests different "tiles" depending on the current zoom of the user and what point on the image the user is currently viewing. The "tiles" are generated using a [command line tool](http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS), in particular, the `dzsave` command. An example of generating the tiles can be found [here](http://libvips.blogspot.com/2013/03/making-deepzoom-zoomify-and-google-maps.html).
+The OpenSeadragon viewing library works by serving many "tiles" to the browser using the [Deep Zoom](http://en.wikipedia.org/wiki/Deep_Zoom) specification. This works similarly to Google Maps- instead of serving one gigantic image of the Earth and all its streets, Google Maps will return sections of the map to the user as they are requested. You can think of these sections, or tiles, as being defined by their latitude and longitude. Most importantly, they are also defined at different levels- the streets shown at the city level are not shown at the country level. Just as Google Maps, OpenSeadragon requests different "tiles" depending on the current zoom of the user and what point on the image the user is currently viewing. 
+
+For our purposes, these "tiles" are generated ahead of time using a [VIPS, a command line tool.](http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS) An example of generating the tiles can be found [here](http://libvips.blogspot.com/2013/03/making-deepzoom-zoomify-and-google-maps.html). Keep in mind that this is not the only way to generate these tiles- there are many possible options for generating these tiles depending on environment and use-case.
 
 
 ### Serving Tiles
