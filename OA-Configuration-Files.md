@@ -134,3 +134,13 @@ Many of the OpenAnnotate error messages are configurable as well. The following 
 * `saveAnnotationsErrorMessage`: Error to show if saving annotations fails
 
 Each of the above properties takes a string as its value.
+
+#### slideViewerMimetypes
+This is a comma separated list of mimetypes that should be viewed using the [slide viewer](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate). If a document or the first document in a collection has a mimetype that is in this list, the slide viewer will be used instead of the default viewer.
+
+Default Value: `image/tiff,image/tiff-aperio`
+
+#### slideViewerTileDirectoryRoot
+This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server.
+
+Default Value: http://localhost:8080/OpenAnnotate/images/seadragon/
