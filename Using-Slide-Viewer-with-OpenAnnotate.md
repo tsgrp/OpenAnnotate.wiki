@@ -3,6 +3,11 @@ OpenAnnotate includes support for viewing images using the slide viewer. The sli
 ## OpenSeadragon
 The OpenSeadragon viewing library works by serving many "tiles" to the browser instead of one large image, similar to Google Maps. The library requests different "tiles" depending on the current zoom of the user and what point on the image the user is currently viewing. The "tiles" are generated using a [command line tool](http://www.vips.ecs.soton.ac.uk/index.php?title=VIPS), in particular, the `dzsave` command. An example of generating the tiles can be found [here](http://libvips.blogspot.com/2013/03/making-deepzoom-zoomify-and-google-maps.html).
 
+
+### Serving Tiles
+
+Generating your pyramidal tile structure should result in two pieces- a .dzi file for OpenSeadragon to read, and the  image's tiles in a _tiles directory. These should be served from Apache as an HTTP Directory, so OpenSeadragon can access the tiles via URL.
+
 ## Configuring OpenAnnotate to Use Slide Viewer
 In order to utilize the slide viewer features, you must configure OpenAnnotate and OpenContent to support it. Specifically, you must list the supported mimetypes for slide viewer in both OpenAnnotate and OpenContent. And you must tell OpenAnnotate where the root directory is with the pre-generated "tiles".
 
