@@ -42,7 +42,7 @@ In order to utilize the slide viewer features, you must configure OpenAnnotate a
 The three properties that are used in OpenAnnotate are the `slideViewerMimetypes`, `nonTiledSlideViewerMimetypes` and `slideViewerTileDirectoryRoot` properties. For more information on these properties and how to set these properties, read [OA Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files).
 
 ### OpenContent Properties
-The one property that must be set in OpenContent is the `annotation.slideViewerMimetypes` properties. For more information on how to properly edit a property, see [OC-Configuration-Files](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files).
+The one property that must be set in OpenContent is the `annotation.tiledSlideViewerMimetypes` properties. For more information on how to properly edit a property, see [OC-Configuration-Files](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files).
 
 #### annotation.tiledSlideViewerMimetypes
 This property tells OpenContent which mimetypes should be treated as slide viewer **"tiled"** mimetypes. We need this so that when the document content is requested when OpenAnnotate requests the document information, we don't stream the content if the mimetype is in this list. This should be a comma separated list of mimetype values.
