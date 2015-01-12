@@ -123,6 +123,11 @@ This is the message that appears to the user when they attempt to refresh or clo
 
 Default Value: `You have unsaved annotations. Click the 'Save' button to save your annotations before exiting.`
 
+#### presenterExitWarningMessage
+This is the message to display to the presenter if they try to refresh / close the OA window. We want to make sure they really want to refresh / close the window since if they're the presenter they will lose their presenter privileges upon doing so.
+
+Default Value: `WARNING: You are the presenter. If you refresh / close this browser window you will no longer be the presenter.`
+
 #### errorMessages
 Many of the OpenAnnotate error messages are configurable as well. The following is a list of configurable error messages:
 
