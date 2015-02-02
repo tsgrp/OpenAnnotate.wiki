@@ -36,15 +36,20 @@ Generating your pyramidal tile structure should result in two pieces: a `.dzi` f
 **NOTE:** Relative paths are important. If you're serving a `.dzi` file at `http://localhost/slides/test/test.dzi`, then your tile directory should sit next to it at `http://localhost/slides/test/test_files`.
 
 ## Configuring OpenAnnotate to Use Slide Viewer
-In order to utilize the slide viewer features, you must configure OpenAnnotate and OpenContent to support it. Specifically, you must list the supported mimetypes for slide viewer in both OpenAnnotate and OpenContent. And if you're using "tiles" for images, you must tell OpenAnnotate where the root directory is with the pre-generated "tiles".
+In order to utilize the slide viewer features, you must configure OpenAnnotate and OpenContent to support it. Specifically, you must list the supported mimetypes for slide viewer in OpenContent and if you're using "tiles" for images, you must tell OpenAnnotate where the root directory is with the pre-generated "tiles".
 
 ### OpenAnnotate Properties
-The three properties that are used in OpenAnnotate are the `slideViewerMimetypes`, `nonTiledSlideViewerMimetypes` and `slideViewerTileDirectoryRoot` properties. For more information on these properties and how to set these properties, read [OA Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files).
+The one property that is used in OpenAnnotate for slide viewer is the `slideViewerTileDirectoryRoot` property. For more information on this property and how to set properties in general, read [OA Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files).
 
 ### OpenContent Properties
-The one property that must be set in OpenContent is the `annotation.tiledSlideViewerMimetypes` properties. For more information on how to properly edit a property, see [OC-Configuration-Files](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files).
+The two properties that must be set in OpenContent for slide viewer are the `annotation.tiledSlideViewerMimetypes` and `annotation.nonTiledSlideViewerMimetypes` properties. For more information on how to properly edit a property, see [OC-Configuration-Files](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files).
 
 #### annotation.tiledSlideViewerMimetypes
 This property tells OpenContent which mimetypes should be treated as slide viewer **"tiled"** mimetypes. We need this so that when the document content is requested when OpenAnnotate requests the document information, we don't stream the content if the mimetype is in this list. This should be a comma separated list of mimetype values.
 
 Default Value: `image/tiff,image/tiff-aperio`
+
+#### annotation.nonTiledSlideViewerMimetypes
+This property tells OpenContent which mimetypes should use the slide viewer but **are not tiled** mimetypes. You can list any mimetype here, but each object must have either a JPG, GIF or PNG rendition to be able to use the non-tiled slide viewer "legacy" viewer.
+
+Default Value: `image/jpeg,image/png,image/gif`
