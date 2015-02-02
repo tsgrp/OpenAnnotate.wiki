@@ -101,22 +101,12 @@ The format to use when displaying dates in annotation dialog boxes. The formatti
 
 Default Value: `MM/DD/YYYY`
 
-#### viewAnnotationSummaryEntries
-This is the number of entries to default to showing when the annotation summary pane is opened. The allowed values are:
-
-* `10`
-* `25`
-* `50`
-* `100`
-
-Default Value: `100`
-
 #### enabledButtons
 This is the list of buttons that are enabled and will therefore appear on the OpenAnnotate toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled.
 
 Default Value:
 
-    prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,viewSummary,printSummary,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,highlight,strikeout,insertText,help
+    prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,highlight,strikeout,insertText,help
 
 #### unsavedModificationsWarningMessage
 This is the message that appears to the user when they attempt to refresh or close the OpenAnnotate window while they have modifications to their annotations that have not yet been saved to the server.
@@ -139,16 +129,6 @@ Many of the OpenAnnotate error messages are configurable as well. The following 
 * `saveAnnotationsErrorMessage`: Error to show if saving annotations fails
 
 Each of the above properties takes a string as its value.
-
-#### slideViewerMimetypes
-This is a comma separated list of mimetypes that should be viewed using the [slide viewer](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate). If the document being viewed  has a mimetype that is in this list, the slide viewer will be used instead of the default viewer.
-
-Default Value: `image/tiff,image/tiff-aperio,image/jpeg,image/png,image/gif`
-
-#### nonTiledSlideViewerMimetypes
-This is a comma separated list of document mimetypes that should use the Slide viewer BUT ARE NOT TILED. **NOTE: This should be a subset of the `slideViewerMimetypes` property.**
-
-Default Value: `image/jpeg,image/png,image/gif`
 
 #### slideViewerTileDirectoryRoot
 This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server.
