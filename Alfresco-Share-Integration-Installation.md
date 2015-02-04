@@ -7,7 +7,7 @@ If you are a developer looking to build these AMP packages from the SVN source c
 
 The `oa-share.amp` and `oa-alfresco.amp` packages are designed to create an Alfresco Share customization that allow the user to open a repository asset in OpenAnnotate directly from the Share web application.
 
-## Installing the OpenAnnotate Alfresco and Share Amps
+## Installing the OpenAnnotate Alfresco and Share AMPs
 
 1. Copy the `oa-alfresco.amp` file to your `ALFRESCO_HOME/amps` folder.
 
