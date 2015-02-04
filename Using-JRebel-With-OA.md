@@ -5,8 +5,6 @@ The steps for configuring JRebel for OpenAnnotate are the same as the steps for 
 
 This example shows mapping some Java classes as well as static resources.  Setup should be similar to any other project, the big advantage here being that we can reload static resources (html, js, and css) without restarting the server.
 
-Note that the link target should be where the files are mapped on the server, such as localhost/openannotate/js below.
-
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <application xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
