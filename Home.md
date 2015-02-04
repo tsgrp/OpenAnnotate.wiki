@@ -23,17 +23,17 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 [[OpenAnnotate Issue and Enhancement Management]]
 
 ## Core
-[[OpenAnnotate Source Folder Structure]]
-
 [[Building and Deploying OpenAnnotate]]
-
-[[Using OpenAnnotate Collaboration Features]]
-
-[[Using Slide Viewer with OpenAnnotate]]
 
 [[OA Configuration Files]]
 
 [[Creating an OA Overlay]]
+
+[[OpenAnnotate Source Folder Structure]]
+
+[[Using OpenAnnotate Collaboration Features]]
+
+[[Using Slide Viewer with OpenAnnotate]]
 
 ## External Integrations
 [[Building the OpenAnnotate Alfresco and Share AMPs]]
