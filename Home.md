@@ -22,12 +22,10 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[OpenAnnotate Issue and Enhancement Management]]
 
-## Basics
+## Core
 [[OpenAnnotate Source Folder Structure]]
 
 [[Building and Deploying OpenAnnotate]]
-
-[[Building the OpenAnnotate Alfresco and Share AMPs]]
 
 [[Using OpenAnnotate Collaboration Features]]
 
@@ -36,6 +34,9 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 [[OA Configuration Files]]
 
 [[Creating an OA Overlay]]
+
+## External Integrations
+[[Building the OpenAnnotate Alfresco and Share AMPs]]
 
 ## Developers
 
