@@ -1,4 +1,20 @@
-The OpenAnnotate Alfresco Share AMP contains Share customizations that allow users to open a repository asset in OpenAnnotate directly from the Share web application. This page contains instructions on building the OpenAnnotate Share AMP from the SVN source code. Once the AMP is built, follow the [Alfresco Share Integration Installation](https://github.com/tsgrp/OpenAnnotate/wiki/Alfresco-Share-Integration-Installation) instructions for details on deploying the AMP.
+The OpenAnnotate Alfresco and Share AMPs contain customizations that allow users to open a repository asset in OpenAnnotate directly from the Share web application. This page contains instructions on building the OpenAnnotate Alfresco and Share AMPs from the SVN source code. Once the AMPs are built, follow the [Alfresco Share Integration Installation](https://github.com/tsgrp/OpenAnnotate/wiki/Alfresco-Share-Integration-Installation) instructions for details on deploying the AMPs.
+
+## Building the OpenAnnotate Alfresco AMP
+
+**NOTE:** There are currently no environment specific code updates that are required so no overlay folders need to be created.
+
+1. Pull down the Share AMP source code into a local directory (we'll call this `OA_ALFRESCO_ROOT`) from the following SVN location:
+
+    http://svn.tsgrp.com/repos/annotationtool/trunk/external-integrations/alfresco-share/alfresco-amp
+
+1. Open a command prompt in the `OA_ALFRESCO_ROOT` directory.
+
+1. Run the following command:
+
+        gradle clean amp
+
+1. Navigate to `OA_ALFRESCO_ROOT/build/distributions` to find the built `oa-alfresco.amp` file. 
 
 ## Building the OpenAnnotate Share AMP
 
