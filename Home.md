@@ -27,7 +27,7 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[Building and Deploying OpenAnnotate]]
 
-[[Building the OpenAnnotate Share AMP]]
+[[Building the OpenAnnotate Alfresco and Share AMPs]]
 
 [[Using OpenAnnotate Collaboration Features]]
 
