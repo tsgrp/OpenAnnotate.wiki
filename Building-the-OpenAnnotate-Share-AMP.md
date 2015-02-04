@@ -1,4 +1,4 @@
-The OpenAnnotate Alfresco Share AMP contains Share customizations that allow users to open a repository asset in OpenAnnotate directly from the Share web application.
+The OpenAnnotate Alfresco Share AMP contains Share customizations that allow users to open a repository asset in OpenAnnotate directly from the Share web application. This page contains instructions on building the OpenAnnotate Share AMP from the SVN source code. Once the AMP is built, follow the [Alfresco Share Integration Installation](https://github.com/tsgrp/OpenAnnotate/wiki/Alfresco-Share-Integration-Installation) instructions for details on deploying the AMP.
 
 ## Building the OpenAnnotate Share AMP
 
