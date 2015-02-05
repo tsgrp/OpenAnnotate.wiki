@@ -12,3 +12,5 @@ Once you've installed JSDoc, navigate to the following location: `OA_ROOT\node_m
     jsdoc ../../src/main/webapp/js/app -r -p -R ../../jsdoc/README.md -c ../../jsdoc/conf/conf.json -d ../../jsdoc/out
 
 For more information on what all the command line arguments above mean and for a full list of options, read [http://usejsdoc.org/about-commandline.html](http://usejsdoc.org/about-commandline.html).
+
+After running the above command, all the documentation will be generated in the form of HTML pages in the `OA_ROOT/jsdoc/out` directory. An `index.html` page will exist in that directory which can be opened in a browser to view the generated documentation.
