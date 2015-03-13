@@ -57,6 +57,11 @@ This property represents whether or not OpenAnnotate is being run in collaborati
 
 Default Value: `false`
 
+#### sidebarDefaultOpen
+This property represents whether or not OpenAnnotate should start up with its sidebar (which contains other modules like summary, search and collaboration) showing.
+
+Default Value: `true`
+
 #### helpUrl
 This URL points to a "help" website for using OpenAnnotate. **This is not recommended to be overriden.**
 
