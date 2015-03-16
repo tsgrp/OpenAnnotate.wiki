@@ -65,7 +65,7 @@ Default Value: `true`
 #### helpUrl
 This URL points to a "help" website for using OpenAnnotate. **This is not recommended to be overriden.**
 
-Default Value: `http://www.tsgrp.com/multimedia/TsgLearningZone/TsgLearningZone.html?itemName=OpenAnnotate&demoId=0`
+Default Value: `http://www.tsgrp.com/Open_Source/OpenAnnotate/open_annotate.jsp`
 
 #### printSummaryBaseType
 This is the base type to use when fetching the attributes for the print summary window. If the attributes specified are not attributes on this type, OpenAnnotate will fail to initialize properly.
