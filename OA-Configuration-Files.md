@@ -27,11 +27,6 @@ True if the password for the service account for the stored login endpoint is en
 
 Default Value: `false`
 
-#### oaUrl
-This URL points to the running instance of OpenAnnotate. It is used to locate proper resources such as CSS and JS files.
-
-Default Value: `http://localhost:8080/OpenAnnotate`
-
 #### emailInviteUrl
 This URL is the URL to use in the invitation to collaborate email. If the `[docId]` placeholder is specified, it will be replaced by the `objectId` of the document being viewed when the invitation is sent.
 
