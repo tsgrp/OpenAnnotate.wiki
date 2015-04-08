@@ -26,6 +26,8 @@ You must have environment variables set properly for the OA build to work.  Here
 * JAVA_HOME
 * GRADLE_HOME
 
+**Be sure that your Java version is 1.6x since many of our clients still use Java 6.**
+
 ## Client Libraries
 OpenAnnotate relies on the following OpenContent client libraries:
 
