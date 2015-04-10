@@ -9,7 +9,7 @@ To use JSDoc, you first need to install it through `npm`. To do so, open a comma
 
 Once you've installed JSDoc, navigate to the following location: `OA_ROOT\node_modules\.bin`. Inside that directory there is a `jsdoc.cmd` file that can be run to generate the documentation. Open a command prompt in this directory and run the following command:
 
-    jsdoc ../../src/main/webapp/js/app -r -p -R ../../jsdoc/README.md -c ../../jsdoc/conf/conf.json -d ../../jsdoc/out
+    jsdoc -p -R ../../jsdoc/README.md -c ../../jsdoc/conf/conf.json -d ../../jsdoc/out
 
 For more information on what all the command line arguments above mean and for a full list of options, read [http://usejsdoc.org/about-commandline.html](http://usejsdoc.org/about-commandline.html).
 
