@@ -1,7 +1,16 @@
-OpenAnnotate has support for real-time collaboration features including real-time annotations, chat functionality and presentation mode. In order to take advantage of these collaboration features, a web socket server must be installed and configured. Currently the only web socket implementation of OpenAnnotate is one that uses [Socket.IO](http://socket.io/) built on a Node server. A screen capture of the collaboration features can be seen [here](https://www.youtube.com/watch?v=yUOtGXHnxXo).
+OpenAnnotate has support for real-time collaboration features including real-time annotations, chat functionality and presentation mode. In order to take advantage of these collaboration features, a web socket server must be installed and configured. Currently the only web socket implementation of OpenAnnotate is one that uses [Socket.IO](http://socket.io/) built on a Node server (for more information on Node, visit their [website](https://nodejs.org/). A screen capture of the collaboration features can be seen [here](https://www.youtube.com/watch?v=yUOtGXHnxXo).
+
+## Installing Node
+In order to use the collaboration features, you must first install Node on the server that will act as the collaboration server. Download the appropriate installer from the [NodeJS website](https://nodejs.org/download/). Run the installer to completion. You must ensure that the path to your installed instance of Node is on the system PATH. To verify that Node was installed successfully and has been added to the system PATH, open a command prompt from any directory and type the following commands (pressing the ENTER key after each command):
+
+    node -v
+
+    npm -v
+
+After each command, the version of Node and npm should be output on the command line. `npm` is a command line tool for installing Node packages.
 
 ## Developing on Socket.IO with Node
-The only web socket implementation for OpenAnnotate uses socket.io on a Node server. The source code is located at the following SVN location:
+The only web socket implementation for OpenAnnotate uses Socket.io on a Node server. The source code is located at the following SVN location:
 
 [http://svn.tsgrp.com/repos/annotationtool/trunk/socket-servers/node](http://svn.tsgrp.com/repos/annotationtool/trunk/socket-servers/node)
 
@@ -13,7 +22,11 @@ This will install all of the dependencies listed in the `package.json` file and 
 
     node server.js
 
-The node server that is started is hardcoded to listen on port 3000 for connections. If you need to listen on a different port, modify the port in the `server.js` file.
+The node server that is started is hardcoded to listen on port 3000 for connections. If you need to listen on a different port, modify the port in the `server.js` file. For example, if the port to listen for connections needs to be 3030, update the following code section in `server.js`, replacing the appropriate port:
+
+    http.listen(3000, function() {
+        console.log('listening on *:3000');
+    });
 
 ## Configuring OpenAnnotate to Connect to the Node Server
 In order to utilize the Node server, you must configure OpenAnnotate to use it. The two properties that must be set are the `collaborationEndpoint` and `collaborationModeEnabled` properties. For more information on these properties and how to set these properties, read [OA Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files).
