@@ -3,9 +3,9 @@ When installing and setting up OpenAnnotate, it's important to understand how co
 ### Spring Properties Files
 Spring loads properties files into the system in a specific order to allow overriding.  Properties are loaded in the following order (last wins):
 
-1. defaults.properties (sensible defaults for every property)
-1. project-placeholders.properties (project specific properties)
-1. override-placeholders.properties (environment specific properties)
+1. `defaults.properties` (sensible defaults for every property)
+1. `project-placeholders.properties` (project specific properties)
+1. `override-placeholders.properties` (environment specific properties)
 
 Therefore, if you you want to override a default property, you should place the overridden value in the `override-placeholders.properties` file in your overlay (for more information on creating an overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay)).
 
@@ -38,7 +38,7 @@ This URL is the REST endpoint for the running instance of OpenContent. If OpenAn
 Default Value: `http://localhost:8080/OpenContent/rest`
 
 #### clientRequestUrl
-The URL that client requests from OpenAnnotate to OpenContent should be made to. This property is useful in a load balancing situation where client requests can go to any instance of OpenContent but internal OpenAnnotate requests need to go to the same OpenContent instance - this property is intended to be used with the `ocRestEndpointAddress` property.
+The URL that client requests from OpenAnnotate to OpenContent should be made to. This property is useful in a load balancing situation where client requests can go to any instance of OpenContent but internal OpenAnnotate requests need to go to the same OpenContent instance - this property is intended to be used with the `ocRestEndpointAddress` property. If you do not have a load-balancer set up, this property should contain the same value as the `ocRestEndpointAddress` property.
 
 Default Value: `http://localhost:8080/OpenContent/rest`
 
@@ -78,7 +78,7 @@ This is the resolution to use when transforming PDFs into PNGs for display in Op
 Default Value: `244`
 
 #### pageZoom
-The initial page zoom to use when loading a document. The allowed values are either `fitHeight` or `fitWidth`. Fit height will adjust the document so the entire height is visible (best suited for PDFs and other text documents). Fit width will adjust the document so the entire width is visible (best suited for images).
+The initial page zoom to use when loading a document. The allowed values are either `fitHeight` or `fitWidth`. Fit height will adjust the document so the entire height is visible. Fit width will adjust the document so the entire width is visible.
 
 Default Value: `fitWidth`
 
@@ -87,7 +87,7 @@ The number of pages to preload. Preloading works by making requests to fetch pag
 
 * `0`: This tells OA to preload all the pages of the document
 * `-1`: This tells OA to not use preloading at all
-* Any other positive integer: This integer specifies the total number of pages to preload, half will be pages forward from the current page and the other half will be behind the current page. **The configured value should therefore be a multiple of 2. Because the number of pages to preload is divided in half, specifying `1` and `2` accomplishes the same thing.** Once the number of preloaded pages equals the configured value, no more pages will be preloaded until the page is changed.
+* Any other positive integer: This integer specifies the total number of pages to preload - half will be pages forward from the current page and the other half will be behind the current page. **The configured value should therefore be a multiple of 2. Because the number of pages to preload is divided in half, specifying `1` and `2` accomplishes the same thing.** Once the number of preloaded pages equals the configured value, no more pages will be preloaded until the page is changed.
 
 Default Value: `10`
 
@@ -97,7 +97,7 @@ This flag controls the colors that are displayed and allowed to be chosen for an
 Default Value: `true`
 
 #### dateFormat
-The format to use when displaying dates in annotation dialog boxes. The formatting uses the Open Source library Moment.js, so any formats found on the Moment.js [formatting docs](http://momentjs.com/docs/#/displaying/format/) may be used.
+The format to use when displaying dates in annotation dialog boxes. The formatting uses the open source library Moment.js, so any formats found on the Moment.js [formatting docs](http://momentjs.com/docs/#/displaying/format/) may be used.
 
 Default Value: `MM/DD/YYYY`
 
@@ -106,7 +106,7 @@ This is the list of buttons that are enabled and will therefore appear on the Op
 
 Default Value:
 
-    prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,highlight,strikeout,insertText,help
+    prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,highlight,strikeout,insertText,help
 
 #### unsavedModificationsWarningMessage
 This is the message that appears to the user when they attempt to refresh or close the OpenAnnotate window while they have modifications to their annotations that have not yet been saved to the server.
@@ -114,7 +114,7 @@ This is the message that appears to the user when they attempt to refresh or clo
 Default Value: `You have unsaved annotations. Click the 'Save' button to save your annotations before exiting.`
 
 #### presenterExitWarningMessage
-This is the message to display to the presenter if they try to refresh / close the OA window. We want to make sure they really want to refresh / close the window since if they're the presenter they will lose their presenter privileges upon doing so.
+This is the message to display to the presenter if they try to refresh / close the OpenAnnotate window. We want to make sure they really want to refresh / close the window since if they're the presenter they will lose their presenter privileges upon doing so.
 
 Default Value: `WARNING: You are the presenter. If you refresh / close this browser window you will no longer be the presenter.`
 
@@ -131,6 +131,6 @@ Many of the OpenAnnotate error messages are configurable as well. The following 
 Each of the above properties takes a string as its value.
 
 #### slideViewerTileDirectoryRoot
-This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server.
+This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server. For more information on Slide viewer, see [Using Slide Viewer with OpenAnnotate](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate).
 
 Default Value: `http://localhost:8080/OpenAnnotate/images/seadragon/`
