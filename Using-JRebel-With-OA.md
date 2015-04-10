@@ -3,7 +3,7 @@ The steps for configuring JRebel for OpenAnnotate are the same as the steps for 
 
 ## Sample Rebel.xml Configuration
 
-This example shows mapping some Java classes as well as static resources.  Setup should be similar to any other project, the big advantage here being that we can reload static resources (html, js, and css) without restarting the server.
+This example shows mapping some Java classes as well as static resources.  Setup should be similar to any other project, the big advantage here being that we can reload static resources (HTML, JavaScript, CSS, etc.) without restarting the server.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
