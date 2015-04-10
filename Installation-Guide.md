@@ -16,24 +16,24 @@ Alfresco | 4.0.2.9 and above
 
 
 ### Java
-OpenAnnotate requires Java 1.5 or above.  Consult your repository of choice for more detailed requirements.  For example, Alfresco 4.0 and 4.1 require Java 1.6.  Alfresco 4.2 requires Java 1.7.
+OpenAnnotate requires Java 1.5 or above. Consult your repository of choice for more detailed requirements. For example, Alfresco 4.0 and 4.1 require Java 1.6.  Alfresco 4.2 requires Java 1.7.
 
 ## Download
-If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI), you already have the installation files for OpenAnnotate.  However, OpenAnnotate can also be downloaded from our downloads page here: http://www.tsgrp.com/misc/SourceCode.jsp
+If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI), you already have the installation files for OpenAnnotate. However, OpenAnnotate can also be downloaded from our downloads page here: http://www.tsgrp.com/misc/SourceCode.jsp
 
 ## Installation
 
 ##### Prerequisites 
-OpenContent is a prerequisite before OpenAnnotate can be installed. For OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide)). Note: you MUST install OpenContent before OpenAnnotate will function, so be sure to follow those steps before continuing.
+OpenContent is a prerequisite before OpenAnnotate can be installed. For OpenContent installation instructions, please see the [OpenContent Installation Guide](https://github.com/tsgrp/OpenContent/wiki/Installation-guide). Note: you MUST install OpenContent before OpenAnnotate will function, so be sure to follow those steps before continuing.
 
 ##### OpenAnnotate Installation
-Before installing OpenAnnotate, you must update configurations based on your environment.  Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file.  Alternatively, you can explode the war file, edit the file, and then re-create the war file.
+Before installing OpenAnnotate, you must update configurations based on your environment. Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file. Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
-We need to override the `endpointAddress` property to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
+We need to override the `ocRestEndpointAddress` property to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
 - Docuementum
-    - endpointAddress=http://${your-server}:${port}/OpenContent/rest
+    - `ocRestEndpointAddress=http://${your-server}:${port}/OpenContent/rest`
 - Alfresco
-    - endpointAddress=http://${your-server}:${port}/alfresco/OpenContent
+    - `ocRestEndpointAddress=http://${your-server}:${port}/alfresco/OpenContent`
 
 You must replace the tokens above as necessary.
 
@@ -47,20 +47,20 @@ After installing and starting your Java application server, visit the following 
 To save annotations in Alfresco, a new folder for holding annotation objects must be configured and/or created in which everybody has "CONTRIBUTOR" permissions. Choose one of the following:
 
 1. Create new folder manually
-    * Create a folder in the repository root named 'OpenAnnotate' and create a subfolder of that named 'Annotations'. Set the permissions on the root 'OpenAnnotate' folder so that everybody that will be annotating has at least "CONTRIBUTOR" permissions
+    * Create a folder in the repository root named 'OpenAnnotate' and create a sub-folder named 'Annotations'. Set the permissions on the root 'OpenAnnotate' folder so that everybody that will be annotating has at least "CONTRIBUTOR" permissions.
 1. Install the included ACP
     * The OpenAnnotate install distribution includes an 'OpenAnnotate.acp' that can be installed that automates the above process by creating the folders and setting the permissions automatically.
 1. Configure OpenContent with an existing folder (make sure all users have "CONTRIBUTOR" permissions on this folder)
-    * In your OpenContent installation edit the following file /alfresco/WEB-INF/classes/override-placeholders.properties
+    * In your OpenContent installation edit the following file `/alfresco/WEB-INF/classes/override-placeholders.properties`
     * Add the following property:
 
         ````properties
-        #substitute your folder path here
+        # Substitute your folder path here.
         annotation.annotationPath=/OpenAnnotate/Annotations 
         ```
 
 ## Understand Configuration Files
-Once you have finished installing, it's important that you understand how OA can be configured.  Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
+Once you have finished installing, it's important that you understand how OA can be configured. Please see the [OpenAnnotate Configuration Guide](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files) for more information.
 
 ## OpenAnnotate Integrations
 Also, don't forget to configure the integrations with Webtop/FirstDoc, HPI, D2, CARA:
