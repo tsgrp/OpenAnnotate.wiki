@@ -31,6 +31,7 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[OpenAnnotate Source Folder Structure]]
 
+## Features
 [[Using OpenAnnotate Collaboration Features]]
 
 [[Using Slide Viewer with OpenAnnotate]]
