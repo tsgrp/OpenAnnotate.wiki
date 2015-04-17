@@ -31,6 +31,8 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[OpenAnnotate Source Folder Structure]]
 
+[[High Level Architecture]]
+
 ## Features
 [[Using OpenAnnotate Collaboration Features]]
 
