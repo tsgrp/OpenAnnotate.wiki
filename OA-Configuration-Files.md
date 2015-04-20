@@ -102,7 +102,7 @@ The format to use when displaying dates in annotation dialog boxes. The formatti
 Default Value: `MM/DD/YYYY`
 
 #### enabledButtons
-This is the list of buttons that are enabled and will therefore appear on the OpenAnnotate toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled.
+This is the list of buttons that are enabled and will therefore appear on the OpenAnnotate toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled, except selectText which is not currently fully impelemented in trunk.
 
 Default Value:
 
