@@ -134,3 +134,8 @@ Each of the above properties takes a string as its value.
 This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server. For more information on Slide viewer, see [Using Slide Viewer with OpenAnnotate](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate).
 
 Default Value: `http://localhost:8080/OpenAnnotate/images/seadragon/`
+
+#### snapThreshold
+This value is the % of a highlight must overlap a word for it to be detected as a word.  Highlights will snap to the detected words and get the underlying text.  If no highlight snapping is desired, this should be set to a value over 100% (i.e. < 1.0).  The gifs below show the results of different values of snapThreshold:
+
+Default Value: 0.4
