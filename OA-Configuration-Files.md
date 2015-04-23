@@ -139,12 +139,12 @@ Default Value: `http://localhost:8080/OpenAnnotate/images/seadragon/`
 This value is the % of a highlight must overlap a word for it to be detected as a word.  Highlights will snap to the detected words and get the underlying text.  If no highlight snapping is desired, this should be set to a value over 100% (i.e. < 1.0).  The gifs below show the results of different values of snapThreshold:
 
 10% ( =0.1)
-!http://i.imgur.com/c8AhYLA.gif
+http://i.imgur.com/c8AhYLA.gif
 
 40% ( =0.4) 
-!http://i.imgur.com/JhNegB9.gif
+http://i.imgur.com/JhNegB9.gif
 
 > 100% (greater than 1.0)
-!http://i.imgur.com/N7ySDlT.gif
+http://i.imgur.com/N7ySDlT.gif
 
 Default Value: `0.4`
