@@ -135,6 +135,21 @@ This is the root directory on the server filesystem where the slide viewer "tile
 
 Default Value: `http://localhost:8080/OpenAnnotate/images/seadragon/`
 
+#### sessionCookieName
+The name of the session cookie which is used to track sticky sessions in load balanced environments.  For load balanced environments, sticky sessions are required to ensure OpenAnnotate always hits the correct correct OpenContent with all its internal requests.
+
+Default Value: `JSESSIONID`
+
+#### checkServletRequestForSessionId
+True if we should check for the sessionId on the Servlet requests from OpenAnnotate's frontend and append it to the requests to OC, false otherwise.  This sessionId is used to maintain sticky sessions in load balanced environemnts.  If both this property and checkServletCookieForSessionId are both set, the sessionId set on the Servlet request will override any sessionId set on the cookie. 
+
+Default Value: `true`
+
+#### checkServletCookieForSessionId
+True if we should check for the sessionId on a cookie and append it to the requests to OC, false otherwise.  This sessionId is used to maintain sticky sessions in load balanced environemnts.  If both this property and checkServletRequestForSessionId are both set, the sessionId set on the Servlet request will override any sessionId set on the cookie.   
+
+Default Value: `true`
+
 #### snapThreshold
 This value is the % of a highlight must overlap a word for it to be detected as a word.  Highlights will snap to the detected words and get the underlying text.  If no highlight snapping is desired, this should be set to a value over 100% (i.e. < 1.0).  The gifs below show the results of different values of snapThreshold:
 
