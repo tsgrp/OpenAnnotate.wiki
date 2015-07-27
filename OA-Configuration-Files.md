@@ -108,6 +108,19 @@ Default Value:
 
     prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,highlight,strikeout,insertText,help
 
+#### autosaveInterval
+The number of milliseconds OpenAnnotate will wait between each autosave.
+
+* `0`: This tells OA to NOT autosave.
+* Any other positive integer: The number of milliseconds OpenAnnotate will wait between each autosave.  This should not be set to a number below 5000 - 10000 (five to ten seconds), as it could cause undefined behavior.
+
+Default Value: `60000`
+
+#### autosaveBeforeExit
+True if OpenAnnotate should automatically save before exiting, false otherwise. 
+
+Default Value: `true`
+
 #### unsavedModificationsWarningMessage
 This is the message that appears to the user when they attempt to refresh or close the OpenAnnotate window while they have modifications to their annotations that have not yet been saved to the server.
 
