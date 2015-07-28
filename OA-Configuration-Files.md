@@ -143,6 +143,11 @@ Many of the OpenAnnotate error messages are configurable as well. The following 
 
 Each of the above properties takes a string as its value.
 
+#### enabledButtons
+This is the list of the Collaboration mode notifications that are enabled and will therefore appear on the on internal popups when the Participants tab is close. To disable a type of notification, remove it from the list of notification in this property.  The default is that all notification are enabled.
+
+Default Value: `chat,userJoined,userLeft,serverConnection`
+
 #### slideViewerTileDirectoryRoot
 This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server. For more information on Slide viewer, see [Using Slide Viewer with OpenAnnotate](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate).
 
