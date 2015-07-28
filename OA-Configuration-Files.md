@@ -52,6 +52,11 @@ This property represents whether or not OpenAnnotate is being run in collaborati
 
 Default Value: `false`
 
+#### singleAnnotationDialog
+True if only ever one annotation dialog should be open at a time, false otherwise.
+
+Default Value: `true`
+
 #### sidebarDefaultOpen
 This property represents whether or not OpenAnnotate should start up with its sidebar (which contains other modules like summary, search and collaboration) showing.
 
