@@ -113,6 +113,11 @@ Default Value:
 
     prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,highlight,strikeout,insertText,help
 
+#### initialDrawingTool
+A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
+
+Default Value: `mouse`
+
 #### autosaveInterval
 The number of milliseconds OpenAnnotate will wait between each autosave.
 
