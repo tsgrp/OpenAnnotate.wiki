@@ -31,6 +31,8 @@ The `oa-share.amp` and `oa-alfresco.amp` packages are designed to create an Alfr
         java -jar bin/alfresco-mmt.jar install amps/oa-alfresco.amp tomcat/webapps/alfresco.war -verbose
         java -jar bin/alfresco-mmt.jar install amps_share/oa-share.amp tomcat/webapps/share.war -verbose
 
+1. Remove the old alfresco and share folders located in the ${alfresco.home}/tomcat/webapps directory.
+
 1. Start up the Alfresco and Share server(s).
 
 1. To verify the AMPs have been installed correctly, open an asset in Share and look at the Document Actions panel on the right-hand side of the screen. Ensure that the asset has a PDF rendition or a suitable image rendition available for OpenAnnotate. The "OpenAnnotate" action should be available.
