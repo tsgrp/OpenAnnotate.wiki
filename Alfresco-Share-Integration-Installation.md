@@ -26,7 +26,7 @@ The `oa-share.amp` and `oa-alfresco.amp` packages are designed to create an Alfr
 
 1. If Alfresco and Share are running, shut them down.
 
-1. Using `alfresco.mmt`, install the `oa-alfresco.amp` file into the `alfresco.war` file and the `oa-share.amp` file into the `share.war` file by running the following commands:
+1. Using `alfresco.mmt`, install the `oa-alfresco.amp` file into the `alfresco.war` file and the `oa-share.amp` file into the `share.war` file by navigating to the ${alfresco.home} directory and running the following commands:
 
         java -jar bin/alfresco-mmt.jar install amps/oa-alfresco.amp tomcat/webapps/alfresco.war -verbose
         java -jar bin/alfresco-mmt.jar install amps_share/oa-share.amp tomcat/webapps/share.war -verbose
