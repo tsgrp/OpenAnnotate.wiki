@@ -37,7 +37,7 @@ We need to override the `ocRestEndpointAddress` property to point to the root RE
 
 You must replace the tokens above as necessary.
 
-Once the above configurations have been updated, simply deploy the updated OpenAnnotate.war file to the application server of your choice.
+Once the above configurations have been updated, simply deploy the updated OpenAnnotate.war file to the application server of your choice.  Example on an Apache Tomcat, simply place the OpenAnnotate.war in the ${tomcat_home}/webapps directory.
 
 After installing and starting your Java application server, visit the following URL to verify your installation:
 
