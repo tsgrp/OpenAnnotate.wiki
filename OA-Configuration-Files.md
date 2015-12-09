@@ -197,3 +197,8 @@ This value is the % of a highlight must overlap a word for it to be detected as 
 ![](http://i.imgur.com/N7ySDlT.gif)
 
 Default Value: `0.4`
+
+#### iePageResize
+True if we should send new requests to OC every time we zoom in or out in IE only. False otherwise.
+
+Default value: `true`
