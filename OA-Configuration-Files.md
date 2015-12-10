@@ -111,7 +111,7 @@ This is the list of buttons that are enabled and will therefore appear on the Op
 
 Default Value:
 
-    prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,highlight,selectText,strikeout,insertText,help
+    prevPage,pageEntry,nextPage,zoomOut,zoomEntry,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,toggleAnnotations,mouse,stickyNote,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,selectText,highlight,strikeout,insertText,help
 
 #### initialDrawingTool
 A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
