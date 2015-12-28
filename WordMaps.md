@@ -21,20 +21,20 @@ A word map is a controller that manages all the data regarding words in a docume
             }
         ]
 ### Object Parts
-**Word:** At the top of the object, we have an all lower case version of the word we are retrieving data about. In the example above, the word is "wordmaptest".
+**Word:** At the top of the object, we have an all lower case version of the word we are retrieving data about. In the example above, the word is "wordmaptest".  For each such word, there is an array of all the occurrences of that word on the page.  For each instance the following data exists:
 
-**Id:** An ID that for this word.
+**Id:** An ID that for this word, which can be used to retrieve the exact instance of the word.
 
-**Next:** The ID for the word which follows this one in the text if there is one.
+**Next:** The ID for the word which follows this one in the text, if there is one.
 
-**Previous:** The ID for the word which precedes this one in the text if there is one.
+**Previous:** The ID for the word which precedes this one in the text, if there is one.
 
-**Rect:** Rectangle which stores the internal position of the word.
+**Rect:** Rectangle which stores the position and bounds of this instance of the word on the page.
 
-**Extension:** Unicode value that stores information on special characters and capitalization in a word.
+**Extension:** One or more unicode characters that store encoded information on special characters and capitalization for this instance of the word.
 
 ## Word Map Extension
-The extension of a word has all the information about its capitalization and punctuation.  When we create a word's extension, we had to take the information and package it into unicode characters that we then unpackage in OA.
+The extension of a word has all the information about its capitalization and punctuation, encoded into a few characters.  When we create a word's extension, we had to take the information and package it into unicode characters that we then unpackage in OpenAnnotate's front-end.
 
 When looking at the code to create an extension, it's a little confusing how we got there.  This section is to help clarify how we get to the unicode values.
 
@@ -46,7 +46,7 @@ A good way to think of this is that each table represents a single unicode chara
 
 Here's some extra information to help explain the extension:
 
-_Capitalization Type:_
+**Capitalization Type:**
 
 **0:** No Capitalization [tacos, the]
 
@@ -57,6 +57,8 @@ _Capitalization Type:_
 **3:** First letter and a second (arbitrary) letter capitalized [McPherson, MacDonald]
 
 _Capitalization Extension:_ If the Cap. type is 3, then this holds the position of the next capitalized word.
+
+**Special Characters**
 
 _Character Code:_ The integer value of a special character.
 
