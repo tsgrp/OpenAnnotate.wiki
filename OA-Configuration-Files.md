@@ -52,6 +52,11 @@ This property represents whether or not OpenAnnotate is being run in collaborati
 
 Default Value: `false`
 
+#### forceNonModalNotifications
+This property represents whether or not OpenAnnotate will force non modal notifications.
+
+Default Value: `true`
+
 #### singleAnnotationDialog
 True if only ever one annotation dialog should be open at a time, false otherwise.
 
