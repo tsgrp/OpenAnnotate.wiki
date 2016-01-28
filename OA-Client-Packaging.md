@@ -39,7 +39,7 @@ Below are the steps that one should follow to package OA for a client.
 - To get the latest GhostScript executable, navigate to: 
 http://ghostscript.com/download/
 
--To get the latest Node.js executable, navigate to: 
+- To get the latest Node.js executable, navigate to: 
 https://nodejs.org/en/download/
 
 - To get the latest ImageMagick executable, navigate to: 
