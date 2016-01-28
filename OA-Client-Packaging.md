@@ -55,6 +55,12 @@ http://www.imagemagick.org/script/binary-releases.php
 
 - Add this zip file to your package folder.
 
-### Step 5 Webtop Customizations:
-### Step 6:
+### Step 5 Webtop/FirstDoc/D2 Customizations:
+
+
+
+### Step 6 IQ-TSG:
+
+- We give clients a detailed document that will help them with setting up 
+
 ### Step 7:
