@@ -57,7 +57,7 @@ http://www.imagemagick.org/script/binary-releases.php
 
 ### Step 5 Webtop/FirstDoc/D2 Customizations:
 
-
+- If using D2, pray to god Zach G. is still here!
 
 ### Step 6 IQ-TSG:
 
