@@ -16,7 +16,9 @@ Below are the steps that one should follow to package OA for a client.
 
 - Add the OpenAnnotate.war to your package folder.
 
-## Step 2 - Package OC:
+- Commit the files to your branch.
+
+### Step 2 - Package OC:
 
 - Do an SVN checkout of trunk or whichever version of OC you are going to package for the client.
 
@@ -28,8 +30,10 @@ Below are the steps that one should follow to package OA for a client.
 
 - Build OC and add the OpenContent.war/alfresco.war to your package folder.
 
-## Step 3:
-## Step 4:
-## Step 5:
-## Step 6:
-## Step 7:
+- Commit the files to your branch.
+
+### Step 3:
+### Step 4:
+### Step 5:
+### Step 6:
+### Step 7:
