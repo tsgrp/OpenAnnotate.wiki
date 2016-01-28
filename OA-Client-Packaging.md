@@ -73,4 +73,8 @@ http://www.imagemagick.org/script/binary-releases.php
 
 - Save the updates and add it to your package folder. 
 
-### Step 7:
+### Step 7 Final Packaging:
+
+- Once the steps are completed, go back through your package folder and make sure all of the necessary files are there (also making the assumption you tested both the OA and OC branches for the client).
+
+- Zip up the package folder for the client.
