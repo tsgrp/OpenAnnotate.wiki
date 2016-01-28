@@ -2,7 +2,7 @@
 
 Below are the steps that one should follow to package OA for a client.
 
-## Step 1 - Package OA:
+### Step 1 - Package OA:
 
 - Do an SVN checkout of trunk or whichever version of OA you are going to package for the client.
 
