@@ -42,7 +42,16 @@ http://ghostscript.com/download/
 - To get the latest ImageMagick executable, navigate to: 
 http://www.imagemagick.org/script/binary-releases.php
 
-### Step 4:
-### Step 5:
+### Step 4 Socket Server:
+
+- Navigate to the socket-servers/node folder in your checked out OA branch.
+
+- Open a command prompt and type npm install.
+
+- Zip up all the files in this folder into 'socket-server.zip'
+
+- Add this zip file to your package folder.
+
+### Step 5 Webtop Customizations:
 ### Step 6:
 ### Step 7:
