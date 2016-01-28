@@ -32,12 +32,15 @@ Below are the steps that one should follow to package OA for a client.
 
 - Commit the files to your branch.
 
-### Step 3 - ImageMagick and GhostScript:
+### Step 3 - ImageMagick, Node.js and GhostScript:
 
-- When we package for clients, we give them the ImageMagick and GhostScript executable files.
+- When we package for clients, we give them the ImageMagick, Node.js, and GhostScript executable files.
 
 - To get the latest GhostScript executable, navigate to: 
 http://ghostscript.com/download/
+
+-To get the latest Node.js executable, navigate to: 
+https://nodejs.org/en/download/
 
 - To get the latest ImageMagick executable, navigate to: 
 http://www.imagemagick.org/script/binary-releases.php
