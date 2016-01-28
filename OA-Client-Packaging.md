@@ -57,7 +57,7 @@ http://www.imagemagick.org/script/binary-releases.php
 
 ### Step 5 Webtop/FirstDoc/D2 Customizations:
 
-- If using D2, a GitHub article is being created.  Ask Zach G. for help if needed!
+- https://github.com/tsgrp/OpenAnnotate/wiki/Building-the-OpenAnnotate-D2-Plugin  Ask Zach G. for help if needed!
 
 - Webtop ** Information To Be Added **
 
