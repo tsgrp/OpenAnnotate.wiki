@@ -17,6 +17,17 @@ Below are the steps that one should follow to package OA for a client.
 - Add the OpenAnnotate.war to your package folder.
 
 ## Step 2 - Package OC:
+
+- Do an SVN checkout of trunk or whichever version of OC you are going to package for the client.
+
+- Create a UAT branch (if not already created) for the client.
+
+- Once checked out, navigate to the projects/clients folder.  Add a folder for this client and remove all the other client folders.
+
+- In the new client folder, add a build.properties file and setenv file for the client.  Make sure that you also have the necessary files for building (build.gradle, settings.gradle, classes, overlay, etc.) so you can build later on.  Use another project file as an example.
+
+- Build OC and add the OpenContent.war/alfresco.war to your package folder.
+
 ## Step 3:
 ## Step 4:
 ## Step 5:
