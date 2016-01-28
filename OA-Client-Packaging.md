@@ -36,9 +36,11 @@ Below are the steps that one should follow to package OA for a client.
 
 - When we package for clients, we give them the ImageMagick and GhostScript executable files.
 
-- To get the latest GhostScript executable, navigate to http://ghostscript.com/download/
+- To get the latest GhostScript executable, navigate to: 
+http://ghostscript.com/download/
 
-- TO get the latest ImageMagick executable, navigate to http://www.imagemagick.org/script/binary-releases.php
+- To get the latest ImageMagick executable, navigate to: 
+http://www.imagemagick.org/script/binary-releases.php
 
 ### Step 4:
 ### Step 5:
