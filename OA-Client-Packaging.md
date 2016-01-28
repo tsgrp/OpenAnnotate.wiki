@@ -57,10 +57,20 @@ http://www.imagemagick.org/script/binary-releases.php
 
 ### Step 5 Webtop/FirstDoc/D2 Customizations:
 
-- If using D2, pray to god Zach G. is still here!
+- If using D2, a GitHub article is being created.  Ask Zach G. for help if needed!
+
+- Webtop
+
+- FirstDoc
 
 ### Step 6 IQ-TSG:
 
-- We give clients a detailed document that will help them with setting up 
+- We give clients a detailed document that will help them with setting up OA in their environment.
+
+- Navigate to documentation/controlled in your OA branch and get hte IQ-TSG-OpenAnnotate document.
+
+- Go through the document and make any updates you need for your client (ie, Switch information so it's relevant to WebTop or FirstDoc).
+
+- Save the updates and add it to your package folder. 
 
 ### Step 7:
