@@ -59,9 +59,9 @@ http://www.imagemagick.org/script/binary-releases.php
 
 - If using D2, a GitHub article is being created.  Ask Zach G. for help if needed!
 
-- Webtop
+- Webtop ** Information To Be Added **
 
-- FirstDoc
+- FirstDoc ** Information To Be Added **
 
 ### Step 6 IQ-TSG:
 
