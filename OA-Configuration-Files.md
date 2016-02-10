@@ -207,3 +207,8 @@ Default Value: `0.4`
 True if we should send new requests to OC every time we zoom in or out in IE only. False otherwise.
 
 Default value: `true`
+
+#### quickSearch
+True if we want to allow the user to immediately search selected text when a user presses Ctrl+F. False otherwise.
+
+Default value: `false`
