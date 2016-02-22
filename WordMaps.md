@@ -135,7 +135,8 @@ _Status:_ The extension status.  Set to 1 if there are preceding special charact
 Once we get the values for the special characters and capitalization, we have to package them.  Based on the diagram above, we manipulate the bits so that we get three 16 bit integers.  Once we get the three integers, we convert them into unicode characters and add them onto the extension field of the word.
 
 **Bit Manipulation Code***
-    int firstChar = 0;
+
+                int firstChar = 0;
 		int secondChar = 0;
 		int thirdChar = 0;
 		int fourthChar = 0;
