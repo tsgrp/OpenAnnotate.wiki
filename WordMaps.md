@@ -23,15 +23,15 @@ A word map is a controller that manages all the data regarding words in a docume
 ### Object Parts
 **Word:** At the top of the object, we have an all lower case version of the word we are retrieving data about. In the example above, the word is "wordmaptest".  For each such word, there is an array of all the occurrences of that word on the page.  For each instance the following data exists:
 
-**Id:** An ID that for this word, which can be used to retrieve the exact instance of the word.
+**i:** An ID that for this word, which can be used to retrieve the exact instance of the word.
 
-**Next:** The ID for the word which follows this one in the text, if there is one.
+**n:** The ID for the word which follows this one in the text, if there is one.
 
-**Previous:** The ID for the word which precedes this one in the text, if there is one.
+**p:** The ID for the word which precedes this one in the text, if there is one.
 
-**Rect:** Rectangle which stores the position and bounds of this instance of the word on the page.
+**r:** Rectangle which stores the position and bounds of this instance of the word on the page.
 
-**Extension:** One or more unicode characters that store encoded information on special characters and capitalization for this instance of the word.
+**x:** This is our extension.  This can contain one or more unicode characters that store encoded information on special characters and capitalization for this instance of the word.
 
 ## Word Map Extension
 The extension of a word has all the information about its capitalization and punctuation, encoded into a few characters.  When we create a word's extension, we had to take the information and package it into unicode characters that we then unpackage in OpenAnnotate's front-end.
