@@ -136,7 +136,7 @@ Once we get the values for the special characters and capitalization, we have to
 
 **Bit Manipulation Code**
 
-            int firstChar = 0;
+        int firstChar = 0;
 		int secondChar = 0;
 		int thirdChar = 0;
 		int fourthChar = 0;
