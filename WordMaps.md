@@ -8,16 +8,16 @@ A word map is a controller that manages all the data regarding words in a docume
 ### Example Word Map JSON Object
     "wordmaptest": [
             {
-                "extension": "崀倓獌",
-                "id": -2147483645,
-                "next": -2147483644,
-                "previous": -2147483646,
-                "rect": {
-                    "b": 89.33593,
-                    "l": 250.68129,
-                    "r": 286.1539,
-                    "t": 82.32001
-                }
+                "i": -2147483637,
+                "n": -2147483636,
+                "p": -2147483638,
+                "r": {
+                    "b": 133.38545,
+                    "l": 136.96936,
+                    "r": 198.67116,
+                    "t": 127.31897
+                },
+                "x": "က耀અ"
             }
         ]
 ### Object Parts
