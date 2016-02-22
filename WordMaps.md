@@ -48,11 +48,11 @@ Here's some extra information to help explain the extension:
 
 **Capitalization Type:**
 
-**0:** No Capitalization [tacos, the]
+**0:** No Caps After [Tacos, MCDonalds, korea].  After a certain index in the word, there will be no capital letters.
 
-**1:** All Caps [IMPORTANT, CONSTANT]
+**1:** All Caps After [IMPORTANT, sleeT, rX].  After a certain index in the word, there will only be capital letters.
 
-**2:** First Letter Capitalized [Jim, Tuesday]
+**2:** Pattern Capitalization [JIMxPAM, BaNaNbO, aaAAaaAAa].  This word follows a capitalization pattern. With each pattern, there is an extension field (ext) which determines if the first letter is a capital letter, a letters affected field which determines how many letters in a row are of the first capitalization type, and a frequency field which determines how many letters are of the opposite capitalization type.
 
 **3:** First letter and a second (arbitrary) letter capitalized [McPherson, MacDonald]
 
