@@ -64,7 +64,7 @@ _Character Code:_ The integer value of a special character.
 
 _Repetitions:_ The number of times (up to 3 times) a special character repeats itself.
 
-_Status:_ The extension status.  Set to 1 if there are special characters before a word, 0 otherwise.
+_Status:_ The extension status.  Set to 1 if there are preceding special characters, 2 if there is a capitalization variation, 3 if there are preceding special characters and a capitalization variation, 0 otherwise.
 
 ## Special Characters Character Map
     characterMap = new HashMap<String, Integer>();
