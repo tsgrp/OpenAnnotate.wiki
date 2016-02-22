@@ -56,8 +56,6 @@ Here's some extra information to help explain the extension:
 
 **3:** First letter and a second (arbitrary) letter capitalized [McPherson, MacDonald]
 
-_Capitalization Extension:_ If the Cap. type is 3, then this holds the position of the next capitalized word.
-
 **Special Characters**
 
 _Character Code:_ The integer value of a special character.
@@ -140,42 +138,86 @@ Once we get the values for the special characters and capitalization, we have to
     int firstChar = 0;
 		int secondChar = 0;
 		int thirdChar = 0;
+		int fourthChar = 0;
 		
 		int adjustedByte;
 		
-		adjustedByte = byteList.get(0);
+		adjustedByte = wordExtension.getCapType();
 		firstChar = firstChar | adjustedByte;
-		adjustedByte = byteList.get(1) << 2;
+		adjustedByte = wordExtension.getExtension() << 2;
 		firstChar = firstChar | adjustedByte;
-		adjustedByte = byteList.get(2) << 6;
+		adjustedByte = wordExtension.getLettersAffected() << 3;
 		firstChar = firstChar | adjustedByte;
-		adjustedByte = byteList.get(3) << 12;
+		adjustedByte = wordExtension.getFrequency() << 5;
 		firstChar = firstChar | adjustedByte;
-		adjustedByte = (byteList.get(4) & 0x0003) << 14;
+		adjustedByte = wordExtension.getFirstSpecialChar() << 6;
 		firstChar = firstChar | adjustedByte;
-
-		adjustedByte = (byteList.get(4) & 0x003C) >> 2;
-		secondChar = secondChar | adjustedByte;
-		adjustedByte = byteList.get(5) << 4;
-		secondChar = secondChar | adjustedByte;
-		adjustedByte = byteList.get(6) << 6;
-		secondChar = secondChar | adjustedByte;
-		adjustedByte = byteList.get(7) << 12;
-		secondChar = secondChar | adjustedByte;
-		adjustedByte = byteList.get(8) << 14;
-		secondChar = secondChar | adjustedByte;
-
-		adjustedByte = byteList.get(9);
-		thirdChar = thirdChar | adjustedByte;
-		adjustedByte = byteList.get(10) << 6;
-		thirdChar = thirdChar | adjustedByte;
-		adjustedByte = byteList.get(11) << 8;
-		thirdChar = thirdChar | adjustedByte;
-		adjustedByte = byteList.get(12) << 14;
-		thirdChar = thirdChar | adjustedByte;
+		adjustedByte = wordExtension.getFirstSpecialCharRepeating() << 12;
+		firstChar = firstChar | adjustedByte;
+		adjustedByte = (wordExtension.getSecondSpecialChar() & 0x0003) << 14;
+		firstChar = firstChar | adjustedByte;
 		
+		// Second character byte manipulation
+		adjustedByte = (wordExtension.getSecondSpecialChar() & 0x003C) >> 2;
+		secondChar = secondChar | adjustedByte;
+		adjustedByte = wordExtension.getSecondSpecialCharRepeating() << 4;
+		secondChar = secondChar | adjustedByte;
+		adjustedByte = wordExtension.getThirdSpecialChar() << 6;
+		secondChar = secondChar | adjustedByte;
+		adjustedByte = wordExtension.getThirdSpecialCharRepeating() << 12;
+		secondChar = secondChar | adjustedByte;
+		adjustedByte = wordExtension.getStatus() << 14;
+		secondChar = secondChar | adjustedByte;
+		
+		if (wordExtension.getStatus() != STATUS_PATTERN_VARIATION) {
+			// Third character byte manipulation if there are preceding characters.
+			adjustedByte = wordExtension.getPrecFirstSpecialChar();
+			thirdChar = thirdChar | adjustedByte;
+			adjustedByte = wordExtension.getPrecFirstSpecialCharRepeating() << 6;
+			thirdChar = thirdChar | adjustedByte;
+			adjustedByte = wordExtension.getPrecSecondSpecialChar() << 8;
+			thirdChar = thirdChar | adjustedByte;
+			adjustedByte = wordExtension.getPrecSecondSpecialCharRepeating() << 14;
+			thirdChar = thirdChar | adjustedByte;
+		}
+		
+		if (wordExtension.getStatus() == STATUS_PATTERN_VARIATION) {
+			adjustedByte = wordExtension.getOffset(0);
+			thirdChar = thirdChar | adjustedByte;
+			adjustedByte = wordExtension.getOffset(1) << 4;
+			thirdChar = thirdChar | adjustedByte;
+			adjustedByte = wordExtension.getOffset(2) << 8;
+			thirdChar = thirdChar | adjustedByte;
+			adjustedByte = wordExtension.getOffset(3) << 12;
+			thirdChar = thirdChar | adjustedByte;
+		}
+		
+		if (wordExtension.getStatus() == STATUS_VARIATION_PRECEDING) {
+			adjustedByte = wordExtension.getOffset(0);
+			fourthChar = fourthChar | adjustedByte;
+			adjustedByte = wordExtension.getOffset(1) << 4;
+			fourthChar = fourthChar | adjustedByte;
+			adjustedByte = wordExtension.getOffset(2) << 8;
+			fourthChar = fourthChar | adjustedByte;
+			adjustedByte = wordExtension.getOffset(3) << 12;
+			fourthChar = fourthChar | adjustedByte;
+		}
+		
+		// Turn the integer values into unicode characters.
 		char firstUnicodeValue = (char)firstChar;
 		char secondUnicodeValue = (char)secondChar;
-		char thirdUnicodeValue = (char)thirdChar;
-		
-		return Character.toString(firstUnicodeValue) + Character.toString(secondUnicodeValue) + Character.toString(thirdUnicodeValue);
+
+		char thirdUnicodeValue = ' ';
+		char fourthUnicodeValue = ' ';
+		// We don't want to accidentally add a third or fourth unicode character to our extension if there are no preceding special characters and/or pattern variations.
+		if (fourthChar != 0) {
+			thirdUnicodeValue = (char)thirdChar;
+			fourthUnicodeValue = (char)fourthChar;
+			return Character.toString(firstUnicodeValue) + Character.toString(secondUnicodeValue) + Character.toString(thirdUnicodeValue) + Character.toString(fourthUnicodeValue);
+		} else if (thirdChar != 0) {
+			thirdUnicodeValue = (char)thirdChar;
+			return Character.toString(firstUnicodeValue) + Character.toString(secondUnicodeValue) + Character.toString(thirdUnicodeValue);
+		}
+		else {
+			return Character.toString(firstUnicodeValue) + Character.toString(secondUnicodeValue);
+		}
