@@ -40,7 +40,8 @@ When looking at the code to create an extension, it's a little confusing how we 
 
 ### Extension Diagram
 
-***** Add Image
+![](https://github.com/tsgrp/OpenAnnotate/blob/master/word_map_extension_1.PNG)
+![](https://github.com/tsgrp/OpenAnnotate/blob/master/word_map_extension_2.PNG)
 
 A good way to think of this is that each table represents a single unicode character.  We only store up to three special characters after a word and up to two special characters before a word.
 
