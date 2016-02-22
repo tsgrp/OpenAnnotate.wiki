@@ -133,7 +133,7 @@ _Status:_ The extension status.  Set to 1 if there are preceding special charact
 		characterMap.put("³", 63);
 
 ## Extension Packaging
-Once we get the values for the special characters and capitalization, we have to package them.  Based on the diagram above, we manipulate the bits so that we get three 16 bit integers.  Once we get up to four 16 bit integers, we convert them into unicode characters and add them onto the extension field of the word.
+Once we get the values for the special characters and capitalization, we have to package them.  Based on the diagram above, we manipulate the bits so that we get a maximum of four 16 bit integers.  Once we get up to four 16 bit integers, we convert them into unicode characters and add them onto the extension field of the word.
 
 **Bit Manipulation Code**
 
