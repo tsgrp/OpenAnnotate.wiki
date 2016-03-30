@@ -1,8 +1,8 @@
 ## Common Deployment Issues
 While deploying either locally to a client, there's a long list of issues that pop up simply due to environment issues.  This page is meant to be a quick reference guide for many of the those that pop up.  Everything here should be sorted by a telltale error message and offer solutions / causes.  Feel free to add any issues you work through!  And if nothing here solves your issue, be sure to take a look at: https://github.com/tsgrp/HPI/wiki/Development-Troubleshooting-and-Tips
-
-
-
+  
+  
+  
 
 
 ```
@@ -10,7 +10,8 @@ Caused by: java.io.NotSerializableException: com.tsgrp.oa.core.OAContext
 ```
 **Cause(s):** Some of our variables used in OpenAnnotate's middle-layer java can't be written to/from disc, which makes ehcache sad, and whiney.  Hopefully this will go away when OpenAnnotate's middle-layer does, but this entry should remain as memorial for all the times Jon and Marc needed to repeat themselves.
 **Solution(s):** None needed. This error is expected, and doesn't cause any actual issues.  Look elsewhere on this page for the true cause of your sorrows.  
-
+  
+  
 ```
 Error Loading Annotations -> ${OA_ROOT}/annotation/all (400 Bad Request)
 OR 
@@ -24,7 +25,8 @@ _B._ Compiled with a different version of Java than the corresponding JARs being
 `oc-transformation-client-2.x.jar`
 `oc-universal-client-2.x.jar`
 Overwrite the jars in {OA_HOME}\libs with the ones you just grabbed.  Grin at Natalia or do a little dance. Rebuild and deploy OA.
-
+  
+  
 ```
 Caused by: org.im4java.core.CommandException: org.im4java.core.CommandException: convert.exe: unable to load module `${MAGICK_HOME}\modules\coders\IM_MOD_RL_PNG_.dll': The specified module could not be found.
 ```
