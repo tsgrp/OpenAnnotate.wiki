@@ -33,12 +33,12 @@ This URL is the URL to use in the invitation to collaborate email. If the `[docI
 Default Value: `http://localhost:8080/OpenAnnotate/viewer.htm?docId=[docId]&presenterMode=true&readOnlyView=false`
 
 #### ocRestEndpointAddress
-This URL is the REST endpoint for the running instance of OpenContent. If OpenAnnotate is being used in a load balancing setup and the instances of OpenAnnotate and OpenContent are on the same server, this property ensures that the requests to OpenContent are always directed to the same OpenContent instance.
+This URL is the REST endpoint for the running instance of OpenContent. If OpenAnnotate is being used in a load balancing setup and the instances of OpenAnnotate and OpenContent are on the same server, this property should be the **non-load balanced url**, to ensure that the requests to OpenContent are always directed to the same OpenContent instance.
 
 Default Value: `http://localhost:8080/OpenContent/rest`
 
 #### clientRequestUrl
-The URL that client requests from OpenAnnotate to OpenContent should be made to. This property is useful in a load balancing situation where client requests can go to any instance of OpenContent but internal OpenAnnotate requests need to go to the same OpenContent instance - this property is intended to be used with the `ocRestEndpointAddress` property. If you do not have a load-balancer set up, this property should contain the same value as the `ocRestEndpointAddress` property.
+The URL that client requests from OpenAnnotate to OpenContent should be made to. This property is used in a load balancing situation where client requests can go to any instance of OpenContent but internal OpenAnnotate requests need to go to the same OpenContent instance.  In such cases, this should be set to the load balanced version of the OpenContent/rest root.  If you do not have a load-balancer set up, this property should contain the same value as the `ocRestEndpointAddress` property.
 
 Default Value: `http://localhost:8080/OpenContent/rest`
 
