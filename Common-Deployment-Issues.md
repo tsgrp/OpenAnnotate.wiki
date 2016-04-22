@@ -1,4 +1,3 @@
-## Common Deployment Issues
 While deploying either locally to a client, there's a long list of issues that pop up simply due to environment issues.  This page is meant to be a quick reference guide for many of the those that pop up.  Everything here should be sorted by a telltale error message and offer solutions / causes.  Feel free to add any issues you work through!  And if nothing here solves your issue, be sure to take a look at: https://github.com/tsgrp/HPI/wiki/Development-Troubleshooting-and-Tips  
   
 ***
