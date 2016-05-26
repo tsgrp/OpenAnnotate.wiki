@@ -15,7 +15,7 @@ Caused by: java.io.NotSerializableException: com.tsgrp.oa.core.OAContext
 ```
 Error Loading Annotations -> ${OA_ROOT}/annotation/all (400 Bad Request)
 OR 
-Error Loading Document Info ->  ${OA_ROOT}/annotation/documentInfo (500 Internal Server Error) ->  'Could not read JSON: Unrecognized field "someFieldName"'
+Error Loading Document Info -> 'Could not read JSON: Unrecognized field "someFieldName"'
 ```
 **Cause(s):** Both of these indicate a problem with the OC-client JARs that get built into the OA war.  Essentially they are either:
 _A._ Out of date with the corresponding JARs being used in OC.
