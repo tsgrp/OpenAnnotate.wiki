@@ -158,7 +158,7 @@ Many of the OpenAnnotate error messages are configurable as well. The following 
 
 Each of the above properties takes a string as its value.
 
-#### enabledButtons
+#### enabledPopupNotifications
 This is the list of the Collaboration mode notifications that are enabled and will therefore appear on the on internal popups when the Participants tab is close. To disable a type of notification, remove it from the list of notification in this property.  The default is that all notification are enabled.
 
 Default Value: `chat,userJoined,userLeft,serverConnection`
