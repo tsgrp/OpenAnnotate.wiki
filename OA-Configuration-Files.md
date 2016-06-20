@@ -212,3 +212,23 @@ Default value: `true`
 True if we want to allow the user to immediately search selected text when a user presses Ctrl+F. False otherwise.
 
 Default value: `false`
+
+#### enablePicklist
+True if picklist features are enabled for OpenAnnotate, false otherwise.  If picklists are enabled, picklistUrl MUST have a parameter to work.
+
+Default value: `false`
+
+#### asyncPicklist
+True if picklists used for OpenAnnotate are asynchronous, false otherwise.
+
+Default value: `false`
+
+#### picklistUrl
+The picklist information needed to retrieve picklist data. This will either be a picklist name to reference a configured picklist in OpenContent or this will be a URL to retrieve picklist data from an external source.
+
+Default value: `null`
+
+#### externalPicklist
+True if the picklist we are using is from an external source, false otherwise.
+
+Default value: `false`
