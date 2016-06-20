@@ -216,6 +216,8 @@ Default value: `false`
 #### enablePicklist
 True if picklist features are enabled for OpenAnnotate, false otherwise.  If picklists are enabled, picklistUrl MUST have a parameter to work.
 
+NOTE: Picklists are only used for annotation dialog boxes at this point in time.
+
 Default value: `false`
 
 #### asyncPicklist
