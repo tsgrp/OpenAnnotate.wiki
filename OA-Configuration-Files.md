@@ -226,7 +226,7 @@ Default value: `false`
 #### picklistUrl
 The picklist information needed to retrieve picklist data. This will either be a picklist name to reference a configured picklist in OpenContent or this will be a URL to retrieve picklist data from an external source.
 
-Default value: `null`
+Default value: `""`
 
 #### externalPicklist
 True if the picklist we are using is from an external source, false otherwise.
