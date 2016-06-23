@@ -234,3 +234,8 @@ Default value: `""`
 True if the picklist we are using is from an external source, false otherwise.
 
 Default value: `false`
+
+#### searchPagesPerRequest
+The number of pages we fetch search data for in a single request.
+
+Default value: `100`
