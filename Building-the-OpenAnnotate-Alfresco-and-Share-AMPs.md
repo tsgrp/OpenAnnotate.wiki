@@ -33,7 +33,7 @@ The OpenAnnotate Alfresco and Share AMPs contain customizations that allow users
 
 1. Return to the `OA_SHARE_EXTERNAL_LAUNCHER_ROOT` directory and open a command prompt.
 
-1. Run the following command (replace {ENV} with the new overlay directory you created in the `src` directory):
+1. Run the following command (replace {ENV} with the new overlay directory you created in the `overlay` directory):
 
         gradle clean amp -Poverlay={ENV}
 
@@ -57,7 +57,7 @@ The OpenAnnotate Alfresco and Share AMPs contain customizations that allow users
 
 1. Return to the `OA_SHARE_WEBPREVIEW_ROOT` directory and open a command prompt.
 
-1. Run the following command (replace {ENV} with the new overlay directory you created in the `src` directory):
+1. Run the following command (replace {ENV} with the new overlay directory you created in the `overlay` directory):
 
         gradle clean amp -Poverlay={ENV}
 
