@@ -3,6 +3,7 @@ This page contains instructions for installing the OpenAnnotate Alfresco and Sha
 1. `oa-alfresco.amp` - Required for either OpenAnnotate Share integration.
 
 __One (or more) of the following__
+
 1. `oa-share-external-launcher.amp` - OpenAnnotate action in Share
 1. `oa-share-webpreview.amp` - OpenAnnotate as Share's viewer
 
