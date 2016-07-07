@@ -67,10 +67,11 @@ _Status:_ The extension status.  Set to 1 if there are preceding special charact
 
 ## Special Characters Character Map
     characterMap = new HashMap<String, Integer>();
+		characterMap = new HashMap<String, Integer>();
 		characterMap.put(" ", 0);
 		characterMap.put("\n", 1);
-		characterMap.put("\t", 2);
-		characterMap.put("\r", 3);
+		characterMap.put("\t",2);
+		characterMap.put("\r",3);
 		characterMap.put("!", 4);
 		characterMap.put("@", 5);
 		characterMap.put("#", 6);
@@ -94,7 +95,11 @@ _Status:_ The extension status.  Set to 1 if there are preceding special charact
 		characterMap.put(";", 24);
 		characterMap.put(":", 25);
 		characterMap.put("'", 26);
+		characterMap.put("‘", 26);
+		characterMap.put("’", 26);
 		characterMap.put("\"", 27);
+		characterMap.put("“", 27);
+		characterMap.put("”", 27);
 		characterMap.put("\\", 28);
 		characterMap.put("|", 29);
 		characterMap.put(",", 30);
@@ -118,13 +123,15 @@ _Status:_ The extension status.  Set to 1 if there are preceding special charact
 		characterMap.put("¡", 48);
 		characterMap.put("•", 49);
 		characterMap.put("¨", 50);
-		characterMap.put("“", 51);
-		characterMap.put("”", 52);
+		characterMap.put("\u300C", 51);
+		characterMap.put("\u300D", 52);
+		characterMap.put("\u300E", 51);
+		characterMap.put("\u300F", 52);
 		characterMap.put("¦", 53);
 		characterMap.put("…", 54);
 		characterMap.put("™", 55);
-		characterMap.put("‘", 56);
-		characterMap.put("’", 57);
+		characterMap.put("\uFF62", 56);
+		characterMap.put("\uFF63", 57);
 		characterMap.put("¢", 58);
 		characterMap.put("©", 59);
 		characterMap.put("®", 60);
