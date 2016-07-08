@@ -238,4 +238,9 @@ Default value: `false`
 #### searchPagesPerRequest
 The number of pages we fetch search data for in a single request.
 
-Default value: `100`
+Default value: `200`
+
+#### textDataPagesPerRequest
+The number of pages we fetch text select data for in a single request.
+
+Default value: `200`
