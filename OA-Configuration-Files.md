@@ -116,12 +116,12 @@ This is the list of buttons that are enabled and will therefore appear on the Op
 
 Default Value:
 
-    pageEntry,zoomOut,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,offlineAnnotatedPDF,checkinOfflineAnnotatedPDF,toggleAnnotations,mouse,stickyNote,approvedStamp,acceptStamp,rejectStamp,reviewedStamp,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,selectText,highlight,strikeout,insertText,keepToolSelected,help
+    pageEntry,zoomOut,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,offlineAnnotatedPDF,checkinOfflineAnnotatedPDF,toggleAnnotations,mouse,stickyNote,signature,approvedStamp,acceptStamp,rejectStamp,reviewedStamp,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,selectText,highlight,strikeout,insertText,keepToolSelected,help
 
 #### initialDrawingTool
 A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
 
-Default Value: `mouse`
+Default Value: `drawRedaction, signature, mouse`
 
 #### autosaveInterval
 The number of milliseconds OpenAnnotate will wait between each autosave.
