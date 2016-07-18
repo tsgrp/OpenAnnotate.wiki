@@ -216,12 +216,12 @@ Default value: `false`
 #### numberOfPagesForLargeDocuments
 The number of pages needed to be considered a "large" document. If the value is 0, there is no bounds for large documents. Otherwise, if a document has more pages than the value here, a modal will appear to let the user know that their document is too large to open.
 
-Default value: 0
+Default value: `0`
 
 #### sizeOfLargeDocuments
 The size needed to be considered a "large" document. If the value is 0, there is no bounds for large documents. Otherwise, if a document's size is bigger than the value here, a modal will appear to let the user know that their document is too large to open.
 
-Default value: 100000000
+Default value: `100000000`
 
 #### enablePicklist
 True if picklist features are enabled for OpenAnnotate, false otherwise.  If picklists are enabled, picklistUrl MUST have a parameter to work.
