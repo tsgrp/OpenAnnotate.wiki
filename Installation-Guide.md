@@ -18,9 +18,6 @@ Alfresco | 4.0.2.9 and above
 ### Java
 OpenAnnotate requires Java 1.5 or above. Consult your repository of choice for more detailed requirements. For example, Alfresco 4.0 and 4.1 require Java 1.6.  Alfresco 4.2 requires Java 1.7.
 
-## Download
-If you are installing a TSG product that utilizes OpenAnnotate (for example, HPI), you already have the installation files for OpenAnnotate. However, OpenAnnotate can also be downloaded from our downloads page here: http://www.tsgrp.com/misc/SourceCode.jsp
-
 ## Installation
 
 ##### Prerequisites 
