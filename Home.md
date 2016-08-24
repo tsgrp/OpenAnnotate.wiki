@@ -1,6 +1,6 @@
 Welcome to the OpenAnnotate wiki!
 
-OpenAnnotate provides an Open Source alternative for annotating content stored in your ECM repository using a 100% web-based annotation tool. 
+OpenAnnotate provides a Visible Source alternative for annotating content stored in your ECM repository using a 100% web-based annotation tool. 
 
 OpenAnnotate is configured out of the box to allow Annotations on documents that have either their native content or a rendition in the following formats:
 
