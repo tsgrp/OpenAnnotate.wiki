@@ -25,11 +25,17 @@
     ```xml
     <openAnnotateServer>http://servername:8080/OpenAnnotate</openAnnotateServer>
     ```
-1. Edit/save the `/openannotate/config/library/annotate/viewAnnotatedPDF_component.xml` file and update the URL in the following section to point to your OpenContent instance:
+1. Edit/save the `/openannotate/config/library/annotate/exportAnnotatedPDF_component.xml` file and update the URL in the following section to point to your OpenContent instance:
 
     ```xml
-    <openAnnotateServer>http://servername:8080/OpenAnnotate</openAnnotateServer>
+    <openContentServer>http://servername:8080/OpenAnnotate</openContentServer>
     ```
+1. Edit/save the `/openannotate/config/library/annotate/importAnnotatedPDF_component.xml` file and update the URL in the following section to point to your OpenContent instance:
+
+    ```xml
+    <openContentServer>http://servername:8080/OpenAnnotate</openContentServer>
+    ```
+
 1. Restart your Application Server
 1. Right click on any document in your Webtop/FirstDoc instance and choose the new 'Annotate' action to launch OpenAnnotate:
     * User must have 'RELATE' permissions on the document to be able to annotate
