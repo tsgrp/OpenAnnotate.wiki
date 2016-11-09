@@ -128,7 +128,7 @@ This is the list of modes that are enabled and will therefore appear on the Open
 
 Default Value:
 
-annotationMode,signatureMode,redactMode
+`annotationMode,signatureMode,redactMode`
 
 #### initialDrawingTool
 A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
