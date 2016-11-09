@@ -30,7 +30,7 @@ Default Value: `false`
 #### emailInviteUrl
 This URL is the URL to use in the invitation to collaborate email. If the `[docId]` placeholder is specified, it will be replaced by the `objectId` of the document being viewed when the invitation is sent.
 
-Default Value: `http://localhost:8080/OpenAnnotate/viewer.htm?docId=[docId]&presenterMode=true&readOnlyView=false`
+Default Value: `http://localhost:8080/OpenAnnotate/viewer.htm?docId=[docId]&presenterMode=true&mode=readOnly`
 
 #### ocRestEndpointAddress
 This URL is the REST endpoint for the running instance of OpenContent. If OpenAnnotate is being used in a load balancing setup and the instances of OpenAnnotate and OpenContent are on the same server, this property should be the **non-load balanced url**, to ensure that the requests to OpenContent are always directed to the same OpenContent instance.
@@ -80,7 +80,12 @@ Default Value: `Document`
 #### oaLogoPath
 The path for the logo to display at the top left corner on the toolbar in the OpenAnnotate interface. Useful to override for different client logos. This path is relative to the `src/main/webapp` directory.
 
-Default Value: `images/logo.png`
+Default Value: `images/logos`
+
+#### oaIconPath
+The path for the icons to display in the OpenAnnotate interface. This path is relative to the `src/main/webapp` directory.
+
+Default Value: `images/icons`
 
 #### documentResolution
 This is the resolution to use when transforming PDFs into PNGs for display in OpenAnnotate.
@@ -116,7 +121,14 @@ This is the list of buttons that are enabled and will therefore appear on the Op
 
 Default Value:
 
-    pageEntry,zoomOut,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPDF,offlineAnnotatedPDF,checkinOfflineAnnotatedPDF,toggleAnnotations,mouse,stickyNote,signature,approvedStamp,acceptStamp,rejectStamp,reviewedStamp,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,selectText,highlight,strikeout,insertText,keepToolSelected,help
+    prevPage,pageEntry,nextPage,zoomOut,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPdf,offlineAnnotatedPdf,checkinOfflineAnnotatedPdf,extractPdfPages,toggleAnnotations,mouse,stickyNote,signature,approvedStamp,acceptStamp,rejectStamp,reviewedStamp,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,selectText,highlight,strikeout,insertText,keepToolSelected,help
+
+#### enabledModes
+This is the list of modes that are enabled and will therefore appear on the OpenAnnotate mode select dropdown for user interaction. To remove a mode from the dropdown, remove it from the list of modes in this property. The default is that annotation, signature and redact are all enabled.
+
+Default Value:
+
+annotationMode,signatureMode,redactMode
 
 #### initialDrawingTool
 A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
