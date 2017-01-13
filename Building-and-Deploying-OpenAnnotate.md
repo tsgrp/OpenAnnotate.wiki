@@ -32,8 +32,6 @@ You must have environment variables set properly for the OA build to work. Here 
 OpenAnnotate relies on the following OpenContent client libraries:
 
 * oc-core-client-2.3.jar
-* oc-transformation-client-2.3.jar
-* oc-universal-client-2.3.jar
 
 **Be sure to update these client JARs if changes have been made to the corresponding OpenContent files before building OpenAnnotate. Again, when these client JARs are built, they must be built using Java 6.** For information on where these JARs should be placed, see the [OpenAnnotate Source Folder Structure](https://github.com/tsgrp/OpenAnnotate/wiki/OpenAnnotate-Source-Folder-Structure) article.
 
