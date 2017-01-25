@@ -10,7 +10,7 @@ Below are the steps that one should follow to package OA for a client.
 
 - Once checked out, navigate to the code folder and remove all the build.properties and setenv files that are not your personal files.  Make sure your files have the correct information in them.
 
-- Navigate to the overlay folder and add an overlay for your machine (if it does not already exist) and for the client. The override-placeholders.properties file for the client should not have any of the properties set except for the dateFormat and collaborationModeEnabled.
+- Navigate to the overlay folder and add an overlay for your machine (if it does not already exist) and for the client. If the client had a previous UAT branch or provided config files (override-placeholders.properties, dfc.properties, etc.) use those in their overlay.  Otherwise, placeholder override-placeholders.properties files for the client should not have any of the properties set except for the dateFormat and collaborationModeEnabled.
 
 - Once these are set, build OA. Make sure that your .properties file is pointing to the client's overlay!
 
