@@ -2,7 +2,69 @@ Recommended OpenAnnotate deployments will separate the application server load a
 
 ## Apache example
 
-TODO
+The below configuration assumes that Alfresco is running on port 8080 and an OpenAnnotate Tomcat server is running on port 8081.
+
+- Navigate to `<Apache_home>/conf` and open up `httpd.conf`
+- Find the line that has ServerRoot on it  
+ - It should default to something like `ServerRoot "c:/Apache24"`
+ - Change the ServerRoot to where you installed Apache
+- Uncomment the following LoadModule lines:
+ - `LoadModule proxy_module modules/mod_proxy.so`
+ - `LoadModule proxy_http_module modules/mod_proxy_http.so`
+ - `LoadModule rewrite_module modules/mod_rewrite.so`
+- At the bottom of your httpd.conf add a VirtualHost and add all the needed ProxyPass and ProxPassReverses. See below for an example VirtualHosts.
+
+- VirtualHost for just OA/OC
+```
+<VirtualHost *:80>
+    ServerName localhost
+    AllowEncodedSlashes On
+ 
+    ErrorLog logs/APPLICATION_SERVER-error_log
+    CustomLog logs/APPLICATION_SERVER-access_log common
+
+    RewriteEngine on
+    ProxyRequests On
+
+    proxyPass /OpenContent http://localhost:<oc_port>/OpenContent
+    ProxyPassReverse /OpenContent http://localhost:<oc_port>/OpenContent
+
+    ProxyPass /OpenAnnotate http://localhost:8081/OpenAnnotate
+    ProxyPassReverse /OpenAnnotate http://localhost:8081/OpenAnnotate
+
+</VirtualHost>
+```
+
+- VirtualHost for OA,Alfresco,OC, and HPI (this is assuming OC is running within Alfresco also on port 8080)
+```
+<VirtualHost *:80>
+    ServerName localhost
+    AllowEncodedSlashes On
+ 
+    ErrorLog logs/APPLICATION_SERVER-error_log
+    CustomLog logs/APPLICATION_SERVER-access_log common
+ 
+    # Optionally forward all root requests (ex. http://foo.com redirects to http://foo.com/hpi
+    RewriteEngine on
+    RewriteRule ^/$ /hpi [PT]
+
+    ProxyRequests On
+    proxyPass /OpenContent http://localhost:8080/OpenContent
+    ProxyPassReverse /OpenContent http://localhost:8080/OpenContent
+
+    ProxyPass /alfresco http://localhost:8080/alfresco
+    ProxyPassReverse /alfresco http://localhost:8080/alfresco
+
+    ProxyPass /share http://localhost:8080/share
+
+    ProxyPass /hpi http://localhost:<hpi_port>
+    ProxyPassReverse /hpi http://localhost:<hpi_port>
+
+    ProxyPass /OpenAnnotate http://localhost:8081/OpenAnnotate
+    ProxyPassReverse /OpenAnnotate http://localhost:8081/OpenAnnotate
+
+</VirtualHost>
+```
 
 ## nginx example
 
