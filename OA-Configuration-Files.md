@@ -266,3 +266,8 @@ Default value: `200`
 The number of pages we fetch text select data for in a single request.
 
 Default value: `200`
+
+#### annotationSummaryDefaultSort
+The xfdf fields to sort the annotation summaries on, ordered from most important to least important.
+
+Default value: `page,!p4`
