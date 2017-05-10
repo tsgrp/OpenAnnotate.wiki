@@ -42,8 +42,8 @@ http://ghostscript.com/download/
 - To get the latest Node.js executable, navigate to: 
 https://nodejs.org/en/download/
 
-- To get the latest ImageMagick executable, navigate to: 
-http://www.imagemagick.org/script/binary-releases.php
+- To get the ImageMagick executable, navigate to the tsg snap server: 
+http://tsgsnapserver/install/ImageMagick/
 
 ### Step 4 Socket Server:
 
