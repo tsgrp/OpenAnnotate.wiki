@@ -271,3 +271,8 @@ Default value: `200`
 The xfdf fields to sort the annotation summaries on, ordered from most important to least important.
 
 Default value: `page,!p4`
+
+#### warnBeforeSaveModifications
+Whether or not the user wants a modal to appear asking them to confirm that they want to save page modifications when in edit mode.
+
+Default value: `false`
