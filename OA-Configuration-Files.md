@@ -87,10 +87,20 @@ The path for the icons to display in the OpenAnnotate interface. This path is re
 
 Default Value: `images/icons`
 
-#### documentResolution
-This is the resolution to use when transforming PDFs into PNGs for display in OpenAnnotate.
+#### fullDocumentResolution
+The final resolution to use when transforming PDF pages to PNG. Lower resolutions may be loaded first.
 
 Default Value: `244`
+
+#### minimumDocumentResolution
+The minimum resolution to load the image when progressively loading the image.
+
+Default Value: `64`
+
+#### progressiveReloadSteps
+The number of reloads to make between the minimum resolution image, and the full resolution.
+
+Default Value: `2`
 
 #### pageZoom
 The initial page zoom to use when loading a document. The allowed values are either `fitHeight` or `fitWidth`. Fit height will adjust the document so the entire height is visible. Fit width will adjust the document so the entire width is visible.
