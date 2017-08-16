@@ -62,6 +62,11 @@ True if only ever one annotation dialog should be open at a time, false otherwis
 
 Default Value: `true`
 
+#### excludeEmbeddedAnnotations
+True if annotations embedded on the pdf should not be fetched, false otherwise.
+
+Default Value: `false`
+
 #### sidebarDefaultOpen
 This property represents whether or not OpenAnnotate should start up with its sidebar (which contains other modules like summary, search and collaboration) showing.
 
