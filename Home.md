@@ -47,6 +47,8 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[Using JRebel With OA]]
 
+[[Localization]]
+
 ## Presentations
 
 [[Presentation to Managers]]
