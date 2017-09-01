@@ -45,7 +45,7 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[API and Javadoc]]
 
-[[[Localization](https://github.com/tsgrp/OpenAnnotate/wiki/Localizaton)]]
+[[Using JRebel With OA]]
 
 ## Presentations
 
