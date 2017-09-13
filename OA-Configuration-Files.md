@@ -291,3 +291,18 @@ Default value: `page,!p4`
 Whether or not the user wants a modal to appear asking them to confirm that they want to save page modifications when in edit mode.
 
 Default value: `false`
+
+#### newVersionOnModification
+True if the a new version of the document will be created when the document is modified. if false, the document in the repository will remain the same version when modified
+
+Default value: 'true'
+
+#### majorVersionOnModification
+True if the a major version of the document will be created when the document is modified. if false, the document in the repository will default to a minor version when modified
+
+Default value: 'false'
+
+#### keepToolSelectedDefault
+Whether the keep tool selected feature should be on by default
+
+Default value: 'false'
