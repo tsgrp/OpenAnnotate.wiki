@@ -41,13 +41,13 @@ The language bundle refers to the correct bundle per the browser locale, which s
 
 ## Adding a new language
 The following steps must be performed to add a new language to OpenAnnotate:
-1. Add a new `<language>.json` file to `src\main\webapp\localizations\locales`, translating all values from the other json files to your given language.
+1. Add a new `<language>.json` file to `\localizations\locales`, translating all values from the other json files to your given language.
 
-1. Add the new json file to `src\main\webapp\localizations\localizations.json`, following the format of previous languages.
+1. Add the new json file to `\localizations\localizations.json`, following the format of previous languages.
 
-1. Add a new `LocalizationBundle_<language>.properties.` file to `src\main\webapp\WEB-INF\classes\localizationBundles`, translating all values from the other properties files to your given language.
+1. Add a new `LocalizationBundle_<language>.properties.` file to `\WEB-INF\classes\localizationBundles`, translating all values from the other properties files to your given language.
 
-1. Override the `configuredLocales` spring property, which defaults to `en,fr`, to add in the additional language.
+1. Override the `configuredLocales` Spring property in `\WEB-INF\classes\override-placeholders.properties`, which defaults to `en,fr`, to add in the additional language.
 
 OpenAnnotate will now be configured to localize in that language.
 
