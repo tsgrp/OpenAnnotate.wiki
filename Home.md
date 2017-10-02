@@ -49,10 +49,10 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [Localization](https://github.com/tsgrp/OpenAnnotate/wiki/Localizaton)
 
-## Presentations
-
-[[Presentation to Managers]]
-
 ## FAQ
 
 [[FAQ]]
+
+## Release Notes
+
+[[Release Notes]]
