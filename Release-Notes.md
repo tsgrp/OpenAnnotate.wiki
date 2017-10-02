@@ -4,7 +4,7 @@
 - Localization: The OpenAnnotate interface’s text can now appear in the user’s native language!  Currently we English and French are supported, but support for more languages as more clients get hands-on with localization., and clients can easily localize to their chosen languages by creating a simple text file with the proper localizations. 
 - OpenViewer: Added a hyper-lightweight viewing mode to OpenAnnotate, OpenViewer, aimed at viewing documents lightning fast. It is comparable in speed to PDFJS and allows users to switch into OpenAnntoate’s various modes (Annotation, Redaction, etc.) [link]
 - Performance Updates: Along with the release of OpenViewer, we’ve done a lot of performance performance enhancements. tweaking with OpenAnnotate and it’s running faster than ever!
-- Automated Redaction: OpenRedact will now prompt users with suggested items for redaction, such as Social Security Numbers, or other PII that it identifies by scanning the document’s text, streamlining document redaction. [link] 
+- Suggested Redactios: OpenRedact will now prompt users with suggested items for redaction, such as Social Security Numbers, or other PII that it identifies by scanning the document’s text, streamlining document redaction. [link] 
 - Thumbnail View: Thumbnails of all of a document’s pages will now be shown in OpenAnnotate.  Users will now be able to navigate the document using these thumbnails. [screenshot]
 - Page Reordering: New to Edit mode is the ability to reorder a document’s pages.  Using Edit Mode, the new page order can be saved permanently to a new version.is saved as a new version.
 - Richtext Comments: Users can now make their comments in bold or italics in OpenAnnotate. [screenshot]
