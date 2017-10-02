@@ -47,7 +47,7 @@
 
 
 
-## 2016 – Q4 
+## 2016 – Q3 
 ### Added ###
 
 - Offline Review: Users are now allowed to download the annotated PDF, annotate it offline using Adobe Reader and reupload the PDF where the offline annotations will be integrated into the repository. [screenshot]
@@ -55,7 +55,7 @@
 - Signature Mode: Added a  new mode in OpenAnnotate that can be used to sign documents electronically.
 
 
-## 2016 – Q3 
+## 2016 – Q2 
 ### Added ###
 
 - Compare View: Added a Workshare Compare integration, which displays a Redline of the between the document currently being annotated and its previous version within OpenAnnotate. [screenshot]
@@ -67,7 +67,7 @@
 
 
 
-## 2016 – Q2 
+## 2016 – Q1 
 ### Added ###
 
 - D2 Integration: Added a D2 integration,that allows users to select documents in D2 for annotation in OpenAnnotate.
@@ -81,7 +81,7 @@
 
 
 
-## 2016 – Q1
+## 2015 – Q4
 ### Added ###
 
 - Creation Date Display: Annotation’s and Summary now display how long ago an annotation was created.
@@ -94,14 +94,14 @@
 
  
 
-## 2015 – Q4 
+## 2015 – Q3 
 ### Added ###
 
 - Annotation Autosave: Added configuration options for autosaving annotation, either every time interval, or on close. 
 - Cleanup: Various bug fixes for ViewOnlyMode, LoadBalancing, Annotation Dialog / comment box.
 
 
-## 2015 – Q3
+## 2015 – Q2
 ### Added ###
 
 - Status Annotations: Added Status annotations, which can be set on other user’s annotations to indicate progress. [Screenshot]
@@ -109,7 +109,7 @@
 - Bookmarks: Bookmarks on PDF Documents are now visible and available for navigation in OpenAnnotate [screenshot]
 
  
-## 2015 – Q2
+## 2015 – Q1
 ### Added ###
 
 - Document Redaction: OpenAnnotate can now be used to Redact Documents, with the option to save an Unredacted copy. [Screenshot]
