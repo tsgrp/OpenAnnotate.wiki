@@ -302,6 +302,12 @@ True if the a major version of the document will be created when the document is
 
 Default value: 'false'
 
+#### alertDocumentHasAnnotations
+True if the user will be alerted that the current document in OpenViewer has annotations
+
+
+Default value: 'true'
+
 #### keepToolSelectedDefault
 Whether the keep tool selected feature should be on by default
 
