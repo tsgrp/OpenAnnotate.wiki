@@ -38,9 +38,9 @@ This URL is the REST endpoint for the running instance of OpenContent. If OpenAn
 Default Value: `http://localhost:8080/OpenContent/rest`
 
 #### clientRequestUrl
-The URL that client requests from OpenAnnotate to OpenContent should be made to. This property is used in a load balancing situation where client requests can go to any instance of OpenContent but internal OpenAnnotate requests need to go to the same OpenContent instance.  In such cases, this should be set to the load balanced version of the OpenContent/rest root.  If you do not have a load-balancer set up, this property should contain the same value as the `ocRestEndpointAddress` property.
+The URL that client requests from OpenAnnotate to OpenContent should be made to. This generally will only be change if OpenContent has a different rest root, `/alfresco/OpenContent` for example used when OC is an Alfresco subsystem.
 
-Default Value: `http://localhost:8080/OpenContent/rest`
+Default Value: `/OpenContent/rest`
 
 #### collaborationEndpoint
 This URL is the endpoint on which the web socket server is listening for a connection. This should be used when OpenAnnotate is being run in collaboration mode. If collaboration mode is enabled but this property is not specified, collaboration mode will not work properly.
