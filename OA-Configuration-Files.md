@@ -312,3 +312,8 @@ Default value: 'true'
 Whether the keep tool selected feature should be on by default
 
 Default value: 'false'
+
+#### thumbnailWidth
+The width of the sidebar thumbnail previews
+
+Default value: 100
