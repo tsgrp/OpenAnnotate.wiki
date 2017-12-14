@@ -317,3 +317,8 @@ Default value: 'false'
 The width of the sidebar thumbnail previews
 
 Default value: 100
+
+#### serverAnnotationsEditable
+True if server annotations can be edited
+
+Default value: 'false'
