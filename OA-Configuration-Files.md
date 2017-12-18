@@ -316,7 +316,7 @@ Default value: 'false'
 #### thumbnailWidth
 The width of the sidebar thumbnail previews
 
-Default value: 100
+Default value: 135
 
 #### serverAnnotationsEditable
 True if server annotations can be edited
