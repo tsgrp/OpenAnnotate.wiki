@@ -295,37 +295,37 @@ Default value: `false`
 #### newVersionOnModification
 True if the a new version of the document will be created when the document is modified. if false, the document in the repository will remain the same version when modified
 
-Default value: 'true'
+Default value: `true`
 
 #### majorVersionOnModification
 True if the a major version of the document will be created when the document is modified. if false, the document in the repository will default to a minor version when modified
 
-Default value: 'false'
+Default value: `false`
 
 #### alertDocumentHasAnnotations
 True if the user will be alerted that the current document in OpenViewer has annotations
 
 
-Default value: 'true'
+Default value: `true`
 
 #### keepToolSelectedDefault
 Whether the keep tool selected feature should be on by default
 
-Default value: 'false'
+Default value: `false`
 
 #### thumbnailWidth
 The width of the sidebar thumbnail previews
 
-Default value: 150
+Default value: `150`
 
 #### serverAnnotationsEditable
 True if server annotations can be edited
 
-Default value: 'true'
+Default value: `true`
 
 #### checkRenditioningDelay
 The default time between checks for whether a document has a rendition
 
-Default value: 10000
+Default value: `10000`
 
 
