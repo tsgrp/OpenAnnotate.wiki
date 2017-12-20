@@ -321,4 +321,11 @@ Default value: 150
 #### serverAnnotationsEditable
 True if server annotations can be edited
 
-Default value: 'false'
+Default value: 'true'
+
+#### checkRenditioningDelay
+The default time between checks for whether a document has a rendition
+
+Default value: 10000
+
+
