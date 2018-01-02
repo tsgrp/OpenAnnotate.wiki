@@ -328,4 +328,7 @@ The default time between checks for whether a document has a rendition
 
 Default value: `10000`
 
+#### redactionType
+What type of redaction should be made when entering redaction mode via the dropdown
 
+Default value: `redactInPlace`
