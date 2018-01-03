@@ -257,6 +257,11 @@ NOTE: Picklists are only used for annotation dialog boxes at this point in time.
 
 Default value: `false`
 
+#### enableStatuses
+True if annotations can be statused and have previous statuses appear
+
+Default value: 'true'
+
 #### asyncPicklist
 True if picklists used for OpenAnnotate are asynchronous, false otherwise.
 
@@ -329,6 +334,6 @@ The default time between checks for whether a document has a rendition
 Default value: `10000`
 
 #### redactionType
-What type of redaction should be made when entering redaction mode via the dropdown
+What type of redaction should be made when entering redaction mode via the dropdown. In order to create it as a copy, set the value to 'redactAsCopy'
 
 Default value: `redactInPlace`
