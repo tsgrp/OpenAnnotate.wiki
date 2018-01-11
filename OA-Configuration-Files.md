@@ -131,7 +131,7 @@ The format to use when displaying dates in annotation dialog boxes. The formatti
 
 Default Value: `MM/DD/YYYY`
 
-### enabledActions...
+#### enabledActions & Modes
 Configuring what Buttons / Actions appear in OpenAnnotate is a little more in-depth than the average config option.  See 
 [Configuring OpenAnnotate Actions Buttons and Modes](https://github.com/tsgrp/OpenAnnotate/wiki/Configuring-OpenAnnotate-Actions-Buttons-and-Modes). For more details
 
