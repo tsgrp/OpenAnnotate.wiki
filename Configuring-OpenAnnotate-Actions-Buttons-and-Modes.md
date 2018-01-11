@@ -149,6 +149,9 @@ The Actions enabled in the quick document viewing mode.
 
 Default Value: `t:Mode,printAnnotatedPdf,mouse`
 
+
+
+
 ## Legacy Button Configuration
 
 Previous to OpenAnnotate, the button configuration was a simple Whitelist of the buttons that should be included for ALL modes.  Buttons can be added / remove by their id.
