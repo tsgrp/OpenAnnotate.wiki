@@ -10,7 +10,8 @@ Default Value `t:Navigation,t:Help`
 Notice that in the values listed here, types are prefixed with `"t:"`.  For Actions simply use the action ID, for types use the type name, prefixed with `"t:"`.  See the full list and description of Action Types below, taken from `baseAction.js`:
 
 ### OA.ActionTypes
-```/**
+```
+/**
  * Action which change the mode OpenAnnotate is currently in.
  */
 MODE: "Mode", 
