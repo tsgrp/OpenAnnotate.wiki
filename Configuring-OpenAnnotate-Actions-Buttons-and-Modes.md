@@ -17,6 +17,11 @@ Notice that in the values listed here, types are prefixed with `"t:"`.  For Acti
 MODE: "Mode", 
 
 /**
+ * Actions which require the document to have multiple pages.
+ */
+MULTI_PAGE: "MultiPage",
+
+/**
  * Actions which require the document being viewed to be a  PDF to function.
  */
 PDF: "Pdf",
