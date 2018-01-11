@@ -111,40 +111,40 @@ SMALL_DROPDOWN: "Smalldropdown",
 HELP: "Help"
 ```
 
-### enabledAnnotationActions
+#### enabledAnnotationActions
 The Actions enabled in annotation mode.
 
 Default Value: `t:Mode,t:Compare,t:Download,t:Annotation,t:AnnotationManipulation,selectText,t:Summary`
 
-### enabledRedactionActions
+#### enabledRedactionActions
 The Actions enabled in redaction mode.
 
 Default Value: `t:Mode,save,drawRedaction,mouse`
 
-### enabledIndexerActions
+#### enabledIndexerActions
 The Actions enabled in indexing mode.
 
 Default Value: `selectText`
 
-### enabledEditActions
+#### enabledEditActions
 The Actions enabled in document editing mode.
 
 Default Value: `t:Mode,save,t:DocumentManipulation,mouse`
 
 
-### enabledPageSelectActions
+#### enabledPageSelectActions
 The Actions enabled in document page selecting mode.  No additional actions are configured by default
 
 Default Value: ` `
 
 
-### enabledSignatureActions
+#### enabledSignatureActions
 The Actions enabled in document signing mode.
 
 Default Value: `t:Mode,save,signature,mouse`
 
 
-### enabledOpenViewerActions
+#### enabledOpenViewerActions
 The Actions enabled in the quick document viewing mode.
 
 Default Value: `t:Mode,printAnnotatedPdf,mouse`
