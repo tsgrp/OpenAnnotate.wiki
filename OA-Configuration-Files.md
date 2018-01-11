@@ -131,19 +131,10 @@ The format to use when displaying dates in annotation dialog boxes. The formatti
 
 Default Value: `MM/DD/YYYY`
 
-#### enabledButtons
-This is the list of buttons that are enabled and will therefore appear on the OpenAnnotate toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled.
+### enabledActions...
+Configuring what Buttons / Actions appear in OpenAnnotate is a little more in-depth than the average config option.  See 
+[Configuring OpenAnnotate Actions Buttons and Modes](https://github.com/tsgrp/OpenAnnotate/wiki/Configuring-OpenAnnotate-Actions-Buttons-and-Modes). For more details
 
-Default Value:
-
-    prevPage,pageEntry,nextPage,zoomOut,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPdf,offlineAnnotatedPdf,checkinOfflineAnnotatedPdf,extractPdfPages,toggleAnnotations,mouse,stickyNote,signature,approvedStamp,acceptStamp,rejectStamp,reviewedStamp,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,selectText,highlight,strikeout,insertText,keepToolSelected,help
-
-#### enabledModes
-This is the list of modes that are enabled and will therefore appear on the OpenAnnotate mode select dropdown for user interaction. To remove a mode from the dropdown, remove it from the list of modes in this property. The default is that annotation, signature and redact are all enabled.
-
-Default Value:
-
-`annotationMode,signatureMode,redactMode`
 
 #### initialDrawingTool
 A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
