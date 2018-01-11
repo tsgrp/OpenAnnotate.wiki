@@ -1,3 +1,5 @@
+## OpenAnnotate Action configuration for 2.6+ versions.
+
 As of OpenAnnotate 2.6,  we've changed the way Buttons (now called Actions) in OpenAnnotate are configured to be cleaner and more flexible.  As of 2.6 our configs have two major new features.  1) You can now configure what buttons should appear in each mode individually, and 2) You can add Action types to whitelist, rather than listing each button individually.  
 
 To accommodate individual configurations for each mode we now have more variables.
@@ -113,3 +115,47 @@ HELP: "Help"
 The Actions enabled in annotation mode.
 
 Default Value: `t:Mode,t:Compare,t:Download,t:Annotation,t:AnnotationManipulation,selectText,t:Summary`
+
+### enabledRedactionActions
+The Actions enabled in redaction mode.
+
+Default Value: `t:Mode,save,drawRedaction,mouse`
+
+### enabledIndexerActions
+The Actions enabled in indexing mode.
+
+Default Value: `selectText`
+
+### enabledEditActions
+The Actions enabled in document editing mode.
+
+Default Value: `t:Mode,save,t:DocumentManipulation,mouse`
+
+
+### enabledPageSelectActions
+The Actions enabled in document page selecting mode.  No additional actions are configured by default
+
+Default Value: ` `
+
+
+### enabledSignatureActions
+The Actions enabled in document signing mode.
+
+Default Value: `t:Mode,save,signature,mouse`
+
+
+### enabledOpenViewerActions
+The Actions enabled in the quick document viewing mode.
+
+Default Value: `t:Mode,printAnnotatedPdf,mouse`
+
+## Legacy Button Configuration
+
+Previous to OpenAnnotate, the button configuration was a simple Whitelist of the buttons that should be included for ALL modes.  Buttons can be added / remove by their id.
+
+#### enabledButtons
+This is the list of buttons that are enabled and will therefore appear on the OpenAnnotate toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled.
+
+Default Value:
+
+    prevPage,pageEntry,nextPage,zoomOut,zoomIn,fitWidth,fitHeight,save,undo,redo,refresh,annotatedPdf,offlineAnnotatedPdf,checkinOfflineAnnotatedPdf,extractPdfPages,toggleAnnotations,mouse,stickyNote,signature,approvedStamp,acceptStamp,rejectStamp,reviewedStamp,drawLine,drawArrow,drawEllipse,drawRect,drawRedaction,selectText,highlight,strikeout,insertText,keepToolSelected,help
