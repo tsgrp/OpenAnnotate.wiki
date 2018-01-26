@@ -111,6 +111,13 @@ SMALL_DROPDOWN: "Smalldropdown",
 HELP: "Help"
 ```
 
+
+### OA.ActionTypes
+
+Enabled configurations by mode.  A supplemental whitelist for each mode, that determines what ADDITIONAL actions should be included for that mode
+
+
+
 #### enabledAnnotationActions
 The Actions enabled in annotation mode.
 
