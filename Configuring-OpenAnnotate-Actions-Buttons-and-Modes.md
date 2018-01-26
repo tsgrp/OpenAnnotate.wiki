@@ -146,11 +146,19 @@ Actions that belong to this type: `mouse`, `stickyNote`, `keepToolSelected`
  * Actions that can permanently modify the document itself.
  */
 DOCUMENT_MANIPULATION: "DocumentManipulation",
+```
 
+Actions that belong to this type: `rotatePagerClockwise`, `rotatePageCounterClockwise`
+
+```
 /**
  * Actions relating to the annotation summary.
  */
 SUMMARY: "Summary",
+```
+
+
+Actions that belong to this type: `printSummary`, `exportSummary`
 
 /**
  * Actions that related to comparing the current document with another document within OpenAnnotate. 
