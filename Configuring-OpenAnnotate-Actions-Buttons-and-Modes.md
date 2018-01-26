@@ -12,22 +12,31 @@ Default Value `t:Navigation,t:Help`
 Notice that in the values listed here, types are prefixed with `"t:"`.  For Actions simply use the action ID, for types use the type name, prefixed with `"t:"`.  See the full list and description of Action Types below, taken from `baseAction.js`:
 
 ### OA.ActionTypes
+
 ```
 /**
  * Action which change the mode OpenAnnotate is currently in.
  */
 MODE: "Mode", 
+```
 
-/**
- * Actions which require the document to have multiple pages.
- */
-MULTI_PAGE: "MultiPage",
+Actions that belong to this type: `annotationMode`,`redactMode`,`editMode`,`signatureMode`
 
 /**
  * Actions which require the document being viewed to be a  PDF to function.
  */
 PDF: "Pdf",
 
+```
+/**
+ * Actions which require the document to have multiple pages.
+ */
+MULTI_PAGE: "MultiPage"
+```
+
+Actions that belong to this type: `extractPdfPages`,`nextPage`,`prevPage`
+
+```
 /**
  * Actions related to navigating the document.
  */
@@ -114,7 +123,7 @@ HELP: "Help"
 
 ### OA.ActionTypes
 
-Enabled configurations by mode.  A supplemental whitelist for each mode, that determines what ADDITIONAL actions should be included for that mode
+Enabled configurations by mode.  A supplemental whitelist for each mode, that determines what ADDITIONAL actions should be included for that mode:
 
 
 
