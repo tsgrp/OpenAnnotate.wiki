@@ -54,7 +54,11 @@ Actions that belong to this type: `zoomIn`,`zoomOut`,`fitWidth`,`fitHeight`, `ne
  * Actions related to changing the zoom level of the document being viewed.
  */
 ZOOM: "Zoom",
+```
 
+Actions that belong to this type: `zoomIn`,`zoomOut`,`fitWidth`,`fitHeight`
+
+```
 /**
  * Actions that once selected, remain active until the tool is used.  Currently these are all actions for 
  * creating annotations or annotation-like objects.  
