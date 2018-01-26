@@ -22,10 +22,14 @@ MODE: "Mode",
 
 Actions that belong to this type: `annotationMode`,`redactMode`,`editMode`,`signatureMode`
 
+```
 /**
  * Actions which require the document being viewed to be a  PDF to function.
  */
 PDF: "Pdf",
+```
+
+Actions that belong to this type: `drawRedaction`, `signature`, `rotatePageClockwise`, `rotatePageCounterClockwise`, `selectText`, `strikeout`, `insertText`, `replaceText`, `annotatedPdf`, `unannotatedPdf`, `extractPdfPages`, `controlledPrintAnnotatedPdf`, `checkinOfflineAnnotatedPdf`,
 
 ```
 /**
