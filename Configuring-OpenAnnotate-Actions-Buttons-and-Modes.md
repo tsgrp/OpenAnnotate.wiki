@@ -76,7 +76,7 @@ Actions that belong to this type: `mouse`, `drawRedaction`, `signature`, `sticky
 TOGGLE: "Toggle",
 ```
 
-Actions that belong to this type: `toggleAnnotations`,`keepToolSelected`,`extractPdfPages`,`compareDoc`, `syncScroll`
+Actions that belong to this type: `toggleAnnotations`, `keepToolSelected`, `extractPdfPages`, `compareDoc`, `syncScroll`
 
 ```
 /**
