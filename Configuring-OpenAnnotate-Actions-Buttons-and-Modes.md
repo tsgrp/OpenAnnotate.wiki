@@ -87,6 +87,7 @@ DOWNLOAD: "Download",
 
 Actions that belong to this type: `annotatedPdf`, `unannotatedPdf`, `offlineAnnotatedPdf`, `extractPdfPages`, `printAnnotatedPdf`, `controlledPrintAnnotatedPdf`
 
+```
 /**
  * Actions that create annotations on the document.
  */
