@@ -45,7 +45,11 @@ Actions that belong to this type: `extractPdfPages`,`nextPage`,`prevPage`
  * Actions related to navigating the document.
  */
 NAVIGATION: "Navigation",
+```
 
+Actions that belong to this type: `zoomIn`,`zoomOut`,`fitWidth`,`fitHeight`, `nextPage`, `prevPage`
+
+```
 /**
  * Actions related to changing the zoom level of the document being viewed.
  */
