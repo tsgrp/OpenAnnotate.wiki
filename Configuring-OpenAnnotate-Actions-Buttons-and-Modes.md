@@ -103,18 +103,25 @@ Actions that belong to this type: `stickyNote`, `drawLine`, `drawArrow`, `drawRe
 ANNOTATION_MANIPULATION: "AnnotationManipulation",
 ```
 
-Actions that belong to this type: `save, `undo`, `redo`, `refresh`, `toggleAnnotations`
+Actions that belong to this type: `save`, `undo`, `redo`, `refresh`, `toggleAnnotations`
 
 ```
 /**
  * Actions that create/draw annotations on the document using Raphael.
  */
 DRAWING: "Drawing",
+```
 
+Actions that belong to this type: `drawLine`, `drawArrow`, `drawRectangle`, `textbox`, `drawEllipse`, `freeDraw`, `drawRedaction`
+
+```
 /**
  * Actions that create/draw annotations that are attached to the document's text.
  */
 TEXT: "Text",
+```
+
+Actions that belong to this type: `selectText`, `highlight`, `strikeout`, `insertText`, `replaceText`
 
 /**
  * Actions that create annotations which are a static or dynmaic image on the doucment.
