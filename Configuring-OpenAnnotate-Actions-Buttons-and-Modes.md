@@ -157,25 +157,30 @@ Actions that belong to this type: `rotatePagerClockwise`, `rotatePageCounterCloc
 SUMMARY: "Summary",
 ```
 
-
 Actions that belong to this type: `printSummary`, `exportSummary`
 
+```
 /**
  * Actions that related to comparing the current document with another document within OpenAnnotate. 
  */
 COMPARE: "Compare",
+```
 
+Actions that belong to this type: `compareDoc`, `syncScroll`
+```
 /**
  * Actions that should be collapsed into the 'Tools' dropdown when the screen is a small size.
  */
 SMALL_DROPDOWN: "Smalldropdown",
+```
 
+```
 /**
  * Actions that refer the user to help or tutorials that show them how to use OpenAnnotate.
  */
 HELP: "Help"
 ```
-
+Actions that belong to this type: `help`
 
 ### OA.ActionTypes
 
