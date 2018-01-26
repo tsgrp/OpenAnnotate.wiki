@@ -68,16 +68,24 @@ TOOL: "Tool",
 
 Actions that belong to this type: `mouse`, `drawRedaction`, `signature`, `stickyNote`, `drawLine`, `drawArrow`, `drawRectangle`, `textbox`, `drawEllipse`, `freeDraw`, `selectText`, `highlight`, `strikeout`, `insertText`, `replaceText`, `acceptStamp`, `approvedStamp`, `pageSizedCheckmarkStamp`, `rejectStamp`, `reviewedStamp`
 
+```
 /**
  * Actions that once selected, remain active until the they are selected again.  Toggle actions might also
  * have different behaviors between when they are selected and de-selected.
  */
 TOGGLE: "Toggle",
+```
 
+Actions that belong to this type: `toggleAnnotations`,`keepToolSelected`,`extractPdfPages`,`compareDoc`, `syncScroll`
+
+```
 /**
  * Actions that in some form download or export the document being viewed.
  */
 DOWNLOAD: "Download",
+```
+
+Actions that belong to this type: `annotatedPdf`, `unannotatedPdf`, `offlineAnnotatedPdf`, `extractPdfPages`, `printAnnotatedPdf`, `controlledPrintAnnotatedPdf`
 
 /**
  * Actions that create annotations on the document.
