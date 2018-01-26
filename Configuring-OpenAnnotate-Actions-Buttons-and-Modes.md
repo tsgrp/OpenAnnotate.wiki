@@ -92,12 +92,20 @@ Actions that belong to this type: `annotatedPdf`, `unannotatedPdf`, `offlineAnno
  * Actions that create annotations on the document.
  */
 ANNOTATION: "Annotation",
+```
 
+Actions that belong to this type: `stickyNote`, `drawLine`, `drawArrow`, `drawRectangle`, `textbox`, `drawEllipse`, `freeDraw`, `highlight`, `strikeout`, `insertText`, `replaceText`, `acceptStamp`, `approvedStamp`, `pageSizedCheckmarkStamp`, `rejectStamp`, `reviewedStamp`, `undo`, `redo`, `checkinOfflineAnnotatedPdf`
+
+```
 /**
  * Actions that manipulate/related-to annotations but do not create then.
  */
 ANNOTATION_MANIPULATION: "AnnotationManipulation",
+```
 
+Actions that belong to this type: `save, `undo`, `redo`, `refresh`, `toggleAnnotations`
+
+```
 /**
  * Actions that create/draw annotations on the document using Raphael.
  */
