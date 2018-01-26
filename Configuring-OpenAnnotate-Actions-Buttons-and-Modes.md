@@ -123,16 +123,25 @@ TEXT: "Text",
 
 Actions that belong to this type: `selectText`, `highlight`, `strikeout`, `insertText`, `replaceText`
 
+```
 /**
  * Actions that create annotations which are a static or dynmaic image on the doucment.
  */
 STAMP: "Stamp",
+```
 
+Actions that belong to this type: `acceptStamp`, `approvedStamp`, `pageSizedCheckmarkStamp`, `rejectStamp`, `reviewedStamp`, `signature`
+
+```
 /**
  * Miscellaneous. Actions that create annotations and do not fit into any other type.
  */
 MISC: "Misc",
+```
 
+Actions that belong to this type: `mouse`, `stickyNote`, `keepToolSelected`
+
+```
 /**
  * Actions that can permanently modify the document itself.
  */
