@@ -16,19 +16,28 @@ The only web socket implementation for OpenAnnotate uses Socket.io on a Node ser
 
 After pulling down the source code, open a command prompt in the root directory where the source was pulled down and run the following command:
 
-    npm install
+   npm install
 
 This will install all of the dependencies listed in the `package.json` file and is the only step needed to install your node server. After installing the dependencies, there are two ways to start the node server:
 
-####1. Commandline execution
+1. Commandline execution
 This will launch the server in a command prompt window, which must remain open. If the server is restarted or the command prompt window is closed, the server is stopped and must manually be restarted. To launch node in commandline mode, execute the command:
     
-    node server.js
+    `node server.js`
 
-####2. Windows Service (Linux daemon coming soon...)
+2. Windows Service
 This will install the collaboration server as a windows service that can be maintained exactly like any other windows service from the services admin control panel. This is recommended for server installs since it will automatically start up if the server gets restarted for any reason. To install and start the windows service, execute the command:
     
-    node windows-service.js
+    `node windows-service.js`
+
+
+3. Linux daemon
+To install and start running the collaboration server on node in a linux environment, execute the commands:
+
+    `npm install -g forever`
+
+    `forever start server.js`
+
 
 ## Collaboration Server Port
 The node server that is started is hardcoded to listen on port 3000 for connections. If you need to listen on a different port, modify the port in the `server.js` file. For example, if the port to listen for connections needs to be 3030, update the following code section in `server.js`, replacing the appropriate port:
