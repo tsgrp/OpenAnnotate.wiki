@@ -49,7 +49,7 @@ I/O error on POST request for "http://localhost/alfresco/OpenContent/authenticat
 **Cause(s):** Either:
 _A._ There is an error due to cross-domain issues with OA trying to hit "http://localhost/alfresco/OpenContent/.." notice there is no port number after localhost. This is due to an improperly configured overlay file.
 **Solution(s):** 
-_A._ Go to your override-placeholders.properties file in C:\OpenAnnotate\code\overlay\COMPUTER_NAME\WEB-INF\classes and change both ocRestEndpointAddress=http://localhost:8080/alfresco/OpenContent and clientRequestUrl=http://localhost:8080/alfresco/OpenContent to include the proper port number.
+_A._ Go to your `override-placeholders.properties` file in `C:\OpenAnnotate\code\overlay\COMPUTER_NAME\WEB-INF\classes` and change both `ocRestEndpointAddress=http://localhost:8080/alfresco/OpenContent` and `clientRequestUrl=http://localhost:8080/alfresco/OpenContent` to include the proper port number.
 
 
 ***
