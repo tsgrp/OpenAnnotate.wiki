@@ -38,3 +38,18 @@ _B._ The ImageMagick directory is not present on the system's path variable.  Wh
 **Solution(s):** 
 _A._ Check that the ImageMagick directory and its files are not Read-Only and that the user account which will be running the OpenAnnotate Server.
 _B._ Add the same directory specified by ${MAGICK_HOME} to the beginning for the `path` environment variable.
+
+
+***
+
+
+```
+I/O error on POST request for "http://localhost/alfresco/OpenContent/authentication/validateSession?ticket=...." connection refused: connect; nested exception is java.net.ConnectException: Connection refused: connect
+```
+**Cause(s):** Either:
+_A._ There is an error due to cross-domain issues with OA trying to hit "http://localhost/alfresco/OpenContent/.." notice there is no port number after localhost. This is due to an improperly configured overlay file.
+**Solution(s):** 
+_A._ Go to your override-placeholders.properties file in C:\OpenAnnotate\code\overlay\COMPUTER_NAME\WEB-INF\classes and change both ocRestEndpointAddress=http://localhost:8080/alfresco/OpenContent and clientRequestUrl=http://localhost:8080/alfresco/OpenContent to include the proper port number.
+
+
+***
