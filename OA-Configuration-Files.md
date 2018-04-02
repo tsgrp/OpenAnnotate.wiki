@@ -328,3 +328,8 @@ Default value: `10000`
 What type of redaction should be made when entering redaction mode via the dropdown. In order to create it as a copy, set the value to 'redactAsCopy'
 
 Default value: `redactInPlace`
+
+#### loadAnnotationsWithDocInfo
+Load annotations simultaneous with document info. Do not let the user into the document until the annotations are loaded
+
+Default value: `false`
