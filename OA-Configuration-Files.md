@@ -5,9 +5,12 @@ Spring loads properties files into the system in a specific order to allow overr
 
 1. `defaults.properties` (sensible defaults for every property)
 1. `project-placeholders.properties` (project specific properties)
+1. `openannotate-override-placeholders.properties` (Optional. Tomcat Specific properties)
 1. `override-placeholders.properties` (environment specific properties)
 
 Therefore, if you you want to override a default property, you should place the overridden value in the `override-placeholders.properties` file in your overlay (for more information on creating an overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay)).
+
+Alternatively, to try and achieve environment agnostic wars , `openannotate-override-placeholders.properties` can be used.  This file is typically placed in `<TOMCAT_HOME>/shared/classes` folder, and will apply to all OpenAnnotate.war's in the tomcat.  Properties defined here can still be overridden by `override-placeholders.properties`, but if for example server urls are all that needs to be defined, these can be left in `openannotate-override-placeholders.properties`, allowing WARs to be promoted through various environments without needing to be re-built / configured.
 
 ## Default Properties
 The following are the configurable properties for OpenAnnotate:
