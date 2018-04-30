@@ -68,7 +68,7 @@ Default Value: `true`
 #### excludeEmbeddedAnnotations
 True if annotations embedded on the pdf should not be fetched, false otherwise.
 
-Default Value: `false`
+Default Value: `true`
 
 #### sidebarDefaultOpen
 This property represents whether or not OpenAnnotate should start up with its sidebar (which contains other modules like summary, search and collaboration) showing.
