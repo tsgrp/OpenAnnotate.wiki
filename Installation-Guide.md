@@ -27,7 +27,7 @@ OpenContent is a prerequisite before OpenAnnotate can be installed. For OpenCont
 Before installing OpenAnnotate, you must update configurations based on your environment. Open the OpenAnnotate.war file using a Zip viewer such as 7-zip and edit the `WEB-INF/classes/override-placeholders.properties` file. Alternatively, you can explode the war file, edit the file, and then re-create the war file.
 
 We need to override the `ocRestEndpointAddress` property to point to the root REST endpoint URL for OpenContent.  Add or modify the following line to `override-placeholders.properties`:
-- Docuementum
+- Documentum
     - `ocRestEndpointAddress=http://${your-server}:${port}/OpenContent/rest`
 - Alfresco
     - `ocRestEndpointAddress=http://${your-server}:${port}/alfresco/OpenContent`
