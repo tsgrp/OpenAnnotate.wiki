@@ -24,7 +24,6 @@ _A._ Out of date with the corresponding JARs being used in OC.
 _B._ Compiled with a different version of Java than the corresponding JARs being used in OC.
 **Solution(s):** Recompile yo JARs.  Build OC, and grab the following three JARs from the exploded build directory:
 `oc-core-client-2.x.jar`
-`oc-transformation-client-2.x.jar`
 `oc-universal-client-2.x.jar`
 Overwrite the jars in {OA_HOME}\libs with the ones you just grabbed.  Grin at Natalia or do a little dance. Rebuild and deploy OA.
   
