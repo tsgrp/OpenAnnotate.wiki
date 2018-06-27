@@ -75,6 +75,11 @@ True if annotations embedded on the pdf should not be fetched, false otherwise.
 
 Default Value: `true`
 
+#### serverAnnotationsEditable
+True if server annotations can be edited
+
+Default value: `true`
+
 #### sidebarDefaultOpen
 This property represents whether or not OpenAnnotate should start up with its sidebar (which contains other modules like summary, search and collaboration) showing.
 
@@ -191,32 +196,10 @@ True if OpenAnnotate should automatically save before exiting, false otherwise.
 
 Default Value: `true`
 
-#### unsavedModificationsWarningMessage
-This is the message that appears to the user when they attempt to refresh or close the OpenAnnotate window while they have modifications to their annotations that have not yet been saved to the server.
-
-Default Value: `You have unsaved annotations. Click the 'Save' button to save your annotations before exiting.`
-
-#### presenterExitWarningMessage
-This is the message to display to the presenter if they try to refresh / close the OpenAnnotate window. We want to make sure they really want to refresh / close the window since if they're the presenter they will lose their presenter privileges upon doing so.
-
-Default Value: `WARNING: You are the presenter. If you refresh / close this browser window you will no longer be the presenter.`
-
-#### errorMessages
-Many of the OpenAnnotate error messages are configurable as well. The following is a list of configurable error messages:
-
-* `loadPageImageErrorMessage`: Error to show if a page image fails to load
-* `loadAnnotationsErrorMessage`: Error to show if annotations fail to load
-* `loadObjectInfoErrorMessage`: Error to show if fetching the object's meta-data fails
-* `noObjectIdErrorMessage`: Error to show if no objectId is provided
-* `ticketNotFoundErrorMessage`: Error to show if an invalid ticket is used
-* `saveAnnotationsErrorMessage`: Error to show if saving annotations fails
-
-Each of the above properties takes a string as its value.
-
 #### enabledPopupNotifications
 This is the list of the Collaboration mode notifications that are enabled and will therefore appear on the on internal popups when the Participants tab is close. To disable a type of notification, remove it from the list of notification in this property.  The default is that all notification are enabled.
 
-Default Value: `chat,userJoined,userLeft,serverConnection`
+Default Value: `chat,userJoined,userLeft,serverConnection,checkInAnnotations,checkInAnnotationsFailed,checkinAnnotationsFinished,pageSelectMode,welcomeBackPage,save,loadedAnnotations,saveFinished,copyPaste,tooLargeForThumbnails,closeSave,closeCopyPaste`
 
 #### slideViewerTileDirectoryRoot
 This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server. For more information on Slide viewer, see [Using Slide Viewer with OpenAnnotate](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate).
@@ -256,7 +239,7 @@ This value is the % of a highlight must overlap a word for it to be detected as 
 
 ![](http://i.imgur.com/N7ySDlT.gif)
 
-Default Value: `0.4`
+Default Value: `0.15`
 
 #### iePageResize
 True if we should send new requests to OC every time we zoom in or out in IE only. False otherwise.
@@ -271,12 +254,17 @@ Default value: `false`
 #### numberOfPagesForLargeDocuments
 The number of pages needed to be considered a "large" document. If the value is 0, there is no bounds for large documents. Otherwise, if a document has more pages than the value here, a modal will appear to let the user know that their document is too large to open.
 
-Default value: `0`
+Default value: `200`
 
 #### sizeOfLargeDocuments
 The size needed to be considered a "large" document. If the value is 0, there is no bounds for large documents. Otherwise, if a document's size is bigger than the value here, a modal will appear to let the user know that their document is too large to open.
 
 Default value: `100000000`
+
+#### enableCommentBox
+True if the comment box is enabled in the annotation dialog box, false otherwise.
+
+Default value: `true`
 
 #### enablePicklist
 True if picklist features are enabled for OpenAnnotate, false otherwise.  If picklists are enabled, picklistUrl MUST have a parameter to work.
@@ -286,7 +274,12 @@ NOTE: Picklists are only used for annotation dialog boxes at this point in time.
 Default value: `false`
 
 #### enableStatuses
-True if annotations can be statused and have previous statuses appear
+True if annotations can be statused and have previous statuses appear.
+
+Default value: 'true'
+
+#### showSmallActionName
+True if the actions dropdown shown at small resolutions should reflected the currently selected tool, false otherwise.
 
 Default value: 'true'
 
@@ -315,6 +308,28 @@ The number of pages we fetch text select data for in a single request.
 
 Default value: `200`
 
+
+#### enableMacroMetadataFetching
+
+**NOTE: UNIMPLEMENTED - DO NOT USE - **
+
+Gets all PDF MetaData (wordmaps, text select, bookmarks, etc.) in a sinlge request if set to true.  Otherwise each will be fetched via its own server request.
+
+Default value: `false`
+
+#### macroMetadataFetchingBatchSize
+
+**NOTE: UNIMPLEMENTED - DO NOT USE - **
+
+Number of pages to fetch ALL pdf metadata for  per request.  REQUIRES 'enableMacroMetadataFetching' to be set to 'true', or does nothing.
+
+Default value: `200`
+
+#### maxUserPageCookieSize
+The maximum number of user page cookie objects to store.
+
+Default value: `50`
+
 #### annotationSummaryDefaultSort
 The xfdf fields to sort the annotation summaries on, ordered from most important to least important.
 
@@ -325,46 +340,73 @@ Whether or not the user wants a modal to appear asking them to confirm that they
 
 Default value: `false`
 
+#### controlledPrint
+Whether or not we want a controlled print to be enabled. Controlled print only allows certain people to print a document, and controls the number of times it can be printed.
+
+Default value: `false`
+
+#### thumbnailResolution
+The minimum resolution to load the thumbnail images for the document.
+
+Default value: `32`
+
+#### initialThumbnailLoad
+Amount of thumbnails to initially load.
+
+Default value: `25`
+
 #### newVersionOnModification
 True if the a new version of the document will be created when the document is modified. if false, the document in the repository will remain the same version when modified
 
 Default value: `true`
 
 #### majorVersionOnModification
-True if the a major version of the document will be created when the document is modified. if false, the document in the repository will default to a minor version when modified
+True if the a major version of the document will be created when the document is modified. If false, the document in the repository will default to a minor version when modified.
 
 Default value: `false`
 
 #### alertDocumentHasAnnotations
-True if the user will be alerted that the current document in OpenViewer has annotations
-
+True if the user will be alerted that the current document in OpenViewer has annotations.
 
 Default value: `true`
 
 #### keepToolSelectedDefault
-Whether the keep tool selected feature should be on by default
+Whether the keep tool selected feature should be on by default.
 
 Default value: `false`
 
+#### annotationTypesToShowDialogForWithKeepToolSelected
+Which annotation type(s) dialogs that we wish to show when the annotation is created. 
+
+Different annotation types:
+Line,Oval,Rectangle,Highlight,Cross-Out,Inserted Text,Replacement Text,Reply,Sticky Note,Signature,Approved Stamp,Accept Stamp,Reject Stamp,Reviewed Stamp,PageSizedCheckmark Stamp,Status,Freetext,File Attachment,Free Draw,Redaction,Signature
+
+Default value: `""`
+
+#### thumbnailBatchSize
+The number of thumbnails to load for every subsequent batch after the first.
+
+Default value: `200`
+
 #### thumbnailWidth
-The width of the sidebar thumbnail previews
+The width of the sidebar thumbnail previews.
 
 Default value: `150`
 
-#### serverAnnotationsEditable
-True if server annotations can be edited
+#### configuredLocales
+All locales we currently have configured. German is actually "half" configured currently. We have a localization json file, but are missing the bundle.
 
-Default value: `true`
+Default value: `en,fr,de`
+
+#### defaultLocale
+The default locale we will go to if the user has no configured locales. This value must be in the configured locales.
+
+Default value: `en`
 
 #### checkRenditioningDelay
 The default time between checks for whether a document has a rendition
 
 Default value: `10000`
-
-#### redactionType
-What type of redaction should be made when entering redaction mode via the dropdown. In order to create it as a copy, set the value to 'redactAsCopy'
-
-Default value: `redactInPlace`
 
 #### loadAnnotationsWithDocInfo
 Load annotations simultaneous with document info. Do not let the user into the document until the annotations are loaded
