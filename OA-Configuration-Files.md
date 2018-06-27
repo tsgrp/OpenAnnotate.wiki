@@ -30,6 +30,11 @@ True if the password for the service account for the stored login endpoint is en
 
 Default Value: `false`
 
+#### serviceAccountDocbase
+The docbase the service account should login to
+
+Default Value: `""`
+
 #### emailInviteUrl
 This URL is the URL to use in the invitation to collaborate email. If the `[docId]` placeholder is specified, it will be replaced by the `objectId` of the document being viewed when the invitation is sent.
 
@@ -95,20 +100,30 @@ The path for the icons to display in the OpenAnnotate interface. This path is re
 
 Default Value: `images/icons`
 
-#### fullDocumentResolution
+#### imageFullResolution
+The final resolution to use when transforming image pages to PNG. Lower resolutions may be loaded first.
+
+Default Value: `64`
+
+#### imageMinimumResolution
+The minimum resolution to load the image when progressively loading the image
+
+Default Value: `16`
+
+#### pdfFullResolution
 The final resolution to use when transforming PDF pages to PNG. Lower resolutions may be loaded first.
 
 Default Value: `244`
 
-#### minimumDocumentResolution
-The minimum resolution to load the image when progressively loading the image.
+#### pdfMinimumResolution
+The minimum resolution to load the image when progressively loading the image
 
 Default Value: `64`
 
 #### progressiveReloadSteps
 The number of reloads to make between the minimum resolution image, and the full resolution.
 
-Default Value: `2`
+Default Value: `1`
 
 #### pageZoom
 The initial page zoom to use when loading a document. The allowed values are either `fitHeight` or `fitWidth`. Fit height will adjust the document so the entire height is visible. Fit width will adjust the document so the entire width is visible.
@@ -136,8 +151,27 @@ Default Value: `MM/DD/YYYY`
 
 #### enabledActions & Modes
 Configuring what Buttons / Actions appear in OpenAnnotate is a little more in-depth than the average config option.  See 
-[Configuring OpenAnnotate Actions Buttons and Modes](https://github.com/tsgrp/OpenAnnotate/wiki/Configuring-OpenAnnotate-Actions-Buttons-and-Modes). For more details
+[Configuring OpenAnnotate Actions Buttons and Modes](https://github.com/tsgrp/OpenAnnotate/wiki/Configuring-OpenAnnotate-Actions-Buttons-and-Modes) for more details.
 
+#### quillEnabledButons
+A comma separated list of buttons that are visible in the quill toolbar. Currently, only Italic and Bold are supported. All currently supported quill buttons are bold, italic, and underline.
+
+Default Value: `bold,italic`
+
+#### leftSidebarModules
+A comma separated list of views to be enabled in the left sidebar.
+
+Default Value: `bookmarks,attachedDocs,thumbnails`
+
+#### rightSidebarModules
+A comma separated list of views to be enabled in the right sidebar.
+
+Default Value: `summary,search,participants,suggestedRedactions`
+
+#### redactionType
+What type of redaction should be made when entering redaction mode via the dropdown.
+
+Default Value: `redactInPlace`
 
 #### initialDrawingTool
 A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
