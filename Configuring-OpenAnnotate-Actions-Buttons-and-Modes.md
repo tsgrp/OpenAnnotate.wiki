@@ -191,7 +191,7 @@ Enabled configurations by mode.  A supplemental whitelist for each mode, that de
 #### enabledAnnotationActions
 The Actions enabled in annotation mode.
 
-Default Value: `t:Mode,t:Compare,t:Download,t:Annotation,t:AnnotationManipulation,selectText,t:Summary`
+Default Value: `t:Mode,t:Compare,t:Download,t:Annotation,t:AnnotationManipulation,selectText,t:Summary,mouse`
 
 #### enabledRedactionActions
 The Actions enabled in redaction mode.
@@ -212,7 +212,7 @@ Default Value: `t:Mode,save,t:DocumentManipulation,mouse`
 #### enabledPageSelectActions
 The Actions enabled in document page selecting mode.  No additional actions are configured by default
 
-Default Value: ` `
+Default Value: `""`
 
 
 #### enabledSignatureActions
