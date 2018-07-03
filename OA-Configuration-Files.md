@@ -412,3 +412,8 @@ Default value: `10000`
 Load annotations simultaneous with document info. Do not let the user into the document until the annotations are loaded
 
 Default value: `false`
+
+#### displayAnnotationModifyDate
+Display an annotations modified date instead of its creation date throughout OA
+
+Default value: `false`
