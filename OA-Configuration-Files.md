@@ -241,8 +241,8 @@ This value is the % of a highlight must overlap a word for it to be detected as 
 
 Default Value: `0.15`
 
-#### iePageResize
-True if we should send new requests to OC every time we zoom in or out in IE only. False otherwise.
+#### rerenderPageOnResize
+True if we should send new requests to OC every time we zoom in or out on a page. False otherwise.
 
 Default value: `true`
 
