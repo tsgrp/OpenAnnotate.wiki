@@ -106,12 +106,12 @@ The path for the icons to display in the OpenAnnotate interface. This path is re
 Default Value: `images/icons`
 
 #### targetMimetype
-The target mimetype to use when transforming documents. Defaulted to png, but support jpg (image/jpeg) as well.
+The target mimetype to use when transforming documents. Defaulted to PNG, but support JPG (image/jpeg) as well.
 
 Default Value: `image/png`
 
 #### imageFullResolution
-The final resolution to use when transforming image pages to PNG. Lower resolutions may be loaded first.
+The final resolution to use when transforming image pages to PNG or JPG. Lower resolutions may be loaded first.
 
 Default Value: `64`
 
@@ -121,7 +121,7 @@ The minimum resolution to load the image when progressively loading the image
 Default Value: `16`
 
 #### pdfFullResolution
-The final resolution to use when transforming PDF pages to PNG. Lower resolutions may be loaded first.
+The final resolution to use when transforming PDF pages to PNG or JPG. Lower resolutions may be loaded first.
 
 Default Value: `244`
 
