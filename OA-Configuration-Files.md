@@ -163,7 +163,7 @@ Default Value: `MM/DD/YYYY`
 Configuring what Buttons / Actions appear in OpenAnnotate is a little more in-depth than the average config option.  See 
 [Configuring OpenAnnotate Actions Buttons and Modes](https://github.com/tsgrp/OpenAnnotate/wiki/Configuring-OpenAnnotate-Actions-Buttons-and-Modes) for more details.
 
-#### quillEnabledButons
+#### quillEnabledButtons
 A comma separated list of buttons that are visible in the quill toolbar. Currently, only Italic and Bold are supported. All currently supported quill buttons are bold, italic, and underline.
 
 Default Value: `bold,italic`
