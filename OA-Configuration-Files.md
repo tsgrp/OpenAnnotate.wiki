@@ -180,6 +180,7 @@ Default Value: `summary,search,participants,suggestedRedactions`
 
 #### redactionType
 What type of redaction should be made when entering redaction mode via the dropdown.
+Possible values include `redactInPlace`, `redactedAsCopy`, and `unredactedAsCopy`
 
 Default Value: `redactInPlace`
 
