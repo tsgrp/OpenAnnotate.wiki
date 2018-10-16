@@ -11,6 +11,7 @@ To configure your build environment, follow these steps:
 
 1. Create a build properties for your machine in the format: `build-<COMPUTERNAME>.properties` (more details below).
 1. Create an overlay folder for your machine (or project) in the `overlay` directory. For more information on creating your overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay).
+(Optional) If you need to change Java versions, you'll also need to create a `setenv-{COMPUTERNAME}.bat` file, to change your Java Home.
 
 ### Build Properties
 Write your own `build-{COMPUTERNAME}.properties` and `setenv-{COMPUTERNAME}.bat` files using your computer’s given name (e.g., CLIFTON, NEWPORT, OHARE, WOLFRAM). The only required property is the `overlay` property.  Set this value to the overlay you would like to use during the build. If you do not define an overlay, you must do so at build time with an `-Poverlay` switch in the gradle build command.
