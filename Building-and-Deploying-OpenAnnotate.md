@@ -10,9 +10,6 @@ This guide overviews how to build OpenAnnotate from source into an `OpenAnnotate
 To configure your build environment, follow these steps:
 
 1. Create a build properties for your machine in the format: `build-<COMPUTERNAME>.properties` (more details below).
-1. Create a setenv for your machine in the format: `setenv-<COMPUTERNAME>.bat` (more details below). This file is not needed if you have the environment variables configured elsewhere. The following must be on your PATH:
-    * JAVA_HOME - **NOTE: Make sure to build OpenAnnotate using Java 6 as we still have clients using Java 6!**
-    * GRADLE_HOME
 1. Create an overlay folder for your machine (or project) in the `overlay` directory. For more information on creating your overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay).
 
 ### Build Properties
