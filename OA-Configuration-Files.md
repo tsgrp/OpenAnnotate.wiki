@@ -259,7 +259,7 @@ True if we want to allow the user to immediately search selected text when a use
 Default value: `false`
 
 #### numberOfPagesForLargeDocuments
-The number of pages needed to be considered a "large" document. If the value is 0, there is no bounds for large documents. Otherwise, if a document has more pages than the value here, a modal will appear to let the user know that their document is too large to open.
+The number of pages needed to be considered a "large" document. If the value is 0, there is no bounds for large documents. If a document has more pages than the value here, text search data will not be loaded initially, and thumbnails will be disabled.  Text Search data can still be manually loaded by the user later, after they answer 'yes' to a modal informing them of the delay.
 
 Default value: `200`
 
