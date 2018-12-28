@@ -1,6 +1,6 @@
 ## OpenAnnotate Action configuration for 2.6+ versions.
 
-As of OpenAnnotate 2.6,  we've changed the way Buttons (now called Actions) in OpenAnnotate are configured to be cleaner and more flexible.  As of 2.6 our configs have two major new features.  1) You can now configure what buttons should appear in each mode individually, and 2) You can add Action types to whitelist, rather than listing each button individually.  
+As of OpenAnnotate 2.6,  we've changed the way Buttons (now called Actions) in OpenAnnotate are configured to be cleaner and more flexible.  As of 2.6 our configs have two major new features.  1) You can now configure what buttons should appear in each mode individually, as well as the order they appear in the toolbar, and 2) You can add Action types to whitelist, rather than listing each button individually.  
 
 To accommodate individual configurations for each mode we now have more variables.
 
@@ -226,9 +226,27 @@ The Actions enabled in the quick document viewing mode.
 
 Default Value: `t:Mode,printAnnotatedPdf,mouse`
 
+## Configuring Toolbar/Action Groups
 
+The order and grouping of actions is controlled by enclosing each group of actions or types within parenthesis.  A comma separated list of these groups determines how the toolbar appears in OA.  The OA logo, load time, and color picker are currently not configurable and will always appear in set positions.  
 
+Dropdowns are configured by adding dropdown specific properties within the group.  For example, the type `Download` can be set as a dropdown using the following: `(t:Download,d:isDropdown,d:dropdownLabel=Downloads,d:dropdownIcon=download-alt)` 
 
+Properties relating to dropdowns: 
+* d:isDropdown - this tells OA that this property is a dropdown. Defaults to false.
+* d:dropdownLabel - sets the dropdownLabel to the specified value. Defaults to an empty string.
+* d:dropdownIcon - sets the dropdownIcon to the specified value. Defaults to chevron-down.
+* d:isWebIcon - use if setting a custom OA icon. Defaults to false.
+
+Other properties relating to toolbar groups include:
+
+* c:isSmallScreen - ensures the group will appear in small screen mode only. Defaults to false.
+* c:showAtAllSizes - ensures the group will appear in both large and small screens. Defaults to false. 
+
+(Note: true/false properties are true if they exist in the group configuration, false otherwise.)
+
+Example redaction mode configuration: `(t:Mode),(save,c:showAtAllSizes),(mouse),(drawRedaction)` 
+Would result in four groups in the toolbar when using redaction mode, in the same order as they appear above.  The second group has one action (save) that will appear in all size modes.  
 ## Legacy Button Configuration
 
 Previous to OpenAnnotate, the button configuration was a simple Whitelist of the buttons that should be included for ALL modes.  Buttons can be added / remove by their id.
