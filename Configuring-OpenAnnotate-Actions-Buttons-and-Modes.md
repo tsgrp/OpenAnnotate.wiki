@@ -234,7 +234,7 @@ Dropdowns are configured by adding dropdown specific properties within the group
 
 Properties relating to dropdowns: 
 * --dropdownLabel - sets the dropdownLabel to the specified value. Defaults to an empty string.
-* --dropdownIcon - sets the dropdownIcon to the specified value. Defaults to chevron-down.
+* --dropdownIcon - sets the dropdownIcon to the specified value. Defaults to chevron-down. These refers to glyphicon values which can be found at https://getbootstrap.com/docs/3.3/components/#glyphicons-glyphs
 
 Other properties relating to toolbar groups include:
 
