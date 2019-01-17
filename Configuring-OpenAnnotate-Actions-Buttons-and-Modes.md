@@ -230,7 +230,7 @@ Default Value: `t:Mode,printAnnotatedPdf,mouse`
 
 The order and grouping of actions is controlled by enclosing each group of actions or types within parenthesis.  A comma separated list of these groups determines how the toolbar appears in OA.  The OA logo, load time, and color picker are currently not configurable and will always appear in set positions.  
 
-Dropdowns are configured by adding dropdown specific properties within the group.  For example, the type `Download` can be set as a dropdown using the following: `d(t:Download,--dropdownLabel=Downloads,--dropdownIcon=download-alt)`. The 'd' surrounding the group configures it to be a dropdown. 
+Dropdowns are configured by adding dropdown specific properties within the group.  For example, the type `Download` can be set as a dropdown using the following: `d(t:Download,--dropdownLabel-Downloads,--dropdownIcon-download-alt)`. The 'd' surrounding the group configures it to be a dropdown. 
 
 Properties relating to dropdowns: 
 * --dropdownLabel - sets the dropdownLabel to the specified value. Defaults to an empty string.
