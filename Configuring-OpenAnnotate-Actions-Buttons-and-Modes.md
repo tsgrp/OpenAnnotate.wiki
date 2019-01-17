@@ -230,18 +230,16 @@ Default Value: `t:Mode,printAnnotatedPdf,mouse`
 
 The order and grouping of actions is controlled by enclosing each group of actions or types within parenthesis.  A comma separated list of these groups determines how the toolbar appears in OA.  The OA logo, load time, and color picker are currently not configurable and will always appear in set positions.  
 
-Dropdowns are configured by adding dropdown specific properties within the group.  For example, the type `Download` can be set as a dropdown using the following: `(t:Download,d:isDropdown,d:dropdownLabel=Downloads,d:dropdownIcon=download-alt)` 
+Dropdowns are configured by adding dropdown specific properties within the group.  For example, the type `Download` can be set as a dropdown using the following: `d(t:Download,d:isDropdown,d:dropdownLabel=Downloads,d:dropdownIcon=download-alt)`. The 'd' surrounding the group configures it to be a dropdown. 
 
 Properties relating to dropdowns: 
-* d:isDropdown - this tells OA that this property is a dropdown. Defaults to false.
-* d:dropdownLabel - sets the dropdownLabel to the specified value. Defaults to an empty string.
-* d:dropdownIcon - sets the dropdownIcon to the specified value. Defaults to chevron-down.
-* d:isWebIcon - use if setting a custom OA icon. Defaults to false.
+* --dropdownLabel - sets the dropdownLabel to the specified value. Defaults to an empty string.
+* --dropdownIcon - sets the dropdownIcon to the specified value. Defaults to chevron-down.
 
 Other properties relating to toolbar groups include:
 
-* c:isSmallScreen - ensures the group will appear in small screen mode only. Defaults to false.
-* c:showAtAllSizes - ensures the group will appear in both large and small screens. Defaults to false. 
+* --isSmallScreen - ensures the group will appear in small screen mode only. Defaults to false.
+* --showAtAllSizes - ensures the group will appear in both large and small screens. Defaults to false. 
 
 (Note: true/false properties are true if they exist in the group configuration, false otherwise.)
 
