@@ -243,7 +243,7 @@ Other properties relating to toolbar groups include:
 
 (Note: true/false properties are true if they exist in the group configuration, false otherwise.)
 
-Example redaction mode configuration: `(t:Mode),(save,c:showAtAllSizes),(mouse),(drawRedaction)` 
+Example redaction mode configuration: `(t:Mode),(save,--showAtAllSizes),(mouse),(drawRedaction)` 
 Would result in four groups in the toolbar when using redaction mode, in the same order as they appear above.  The second group has one action (save) that will appear in all size modes.  
 ## Legacy Button Configuration
 
