@@ -4,6 +4,8 @@ In order to display pages in the browser, OpenAnnotate rasterizes PDFs into PNGs
 
 [[OAT Architecture Diagram]]
 
+[[OAT Development Guide]]
+
 [[OAT Configuration Guide]]
 
 [[OAT Deployment Guide]]
