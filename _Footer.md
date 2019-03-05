@@ -1,1 +1,1 @@
-**OpenAnnotate &nbsp;&nbsp; &copy; 2014 Technology Services Group**
+**OpenAnnotate &nbsp;&nbsp; &copy; Technology Services Group**
