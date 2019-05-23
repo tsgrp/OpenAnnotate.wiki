@@ -52,6 +52,7 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 ## FAQ
 
 [[FAQ]]
+[[Performance]]
 
 ## Release Notes
 
