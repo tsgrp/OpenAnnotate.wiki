@@ -1,15 +1,62 @@
-## OpenAnnotate Action configuration for 2.6+ versions.
+## OpenAnnotate Action configuration for 2.6.5350+ versions.
 
-As of OpenAnnotate 2.6,  we've changed the way Buttons (now called Actions) in OpenAnnotate are configured to be cleaner and more flexible.  As of 2.6 our configs have two major new features.  1) You can now configure what buttons should appear in each mode individually, as well as the order they appear in the toolbar, and 2) You can add Action types to whitelist, rather than listing each button individually.  
+As of OpenAnnotate 2.6.5350,  we've changed the way Buttons (now called Actions) in OpenAnnotate are configured to be cleaner and more flexible.  As of 2.6.5350 our configs have three major new features.  1) You can now configure what buttons should appear in each mode individually, as well as the order they appear in the toolbar, 2) You can add Action types to whitelist, rather than listing each button individually, and 3) You can configure where actions appear and what they look like  
 
 To accommodate individual configurations for each mode we now have more variables.
 
-#### enabledActionsAllModes
-The Actions and Types whitelisted in this property will be available in ALL OpenAnnotate modes.
+### OA.ActionTypes
 
-Default Value `t:Navigation,t:Help`
+Enabled configurations by mode.  A supplemental whitelist for each mode, that determines what ADDITIONAL actions should be included for that mode:
 
-Notice that in the values listed here, types are prefixed with `"t:"`.  For Actions simply use the action ID, for types use the type name, prefixed with `"t:"`.  See the full list and description of Action Types below, taken from `baseAction.js`:
+
+
+#### enabledAnnotationActions
+The Actions enabled in annotation mode.
+
+Default Value: `(t:Navigation),(prevPage,nextPage, zoomIn,zoomOut,--isSmallScreen),
+(t:Mode),d(t:Download,--dropdownLabel-Downloads,--dropdownIcon-download-alt),(t:AnnotationManipulation),
+(t:Misc),d(t:Text,--dropdownLabel-Text Annotations,--dropdownIcon-text-background),
+d(drawLine,drawArrow,drawEllipse,drawRectangle,drawBox,textbox,freeDraw,--dropdownLabel-Drawing Tools,--dropdownIcon-pencil),
+d(approvedStamp,reviewedStamp,acceptStamp,rejectStamp,pageSizedCheckmarkStamp,--dropdownLabel-Stamps,--dropdownIcon-OA-Stamp),(t:Compare),
+(save,--isSmallScreen),(stickyNote,--isSmallScreen),(highlight,--isSmallScreen),(t:Help),(t:Collaboration,t:Summary,--sidebar)`
+
+#### enabledRedactionActions
+The Actions enabled in redaction mode.
+
+Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),
+(t:Mode),(save,--showAtAllSizes),(mouse),(drawRedaction,textRedaction,--showAtAllSizes),(t:Help)`
+
+#### enabledIndexerActions
+The Actions enabled in indexing mode.
+
+Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),(selectText),(t:Help)`
+
+#### enabledEditActions
+The Actions enabled in document editing mode.
+
+Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),
+(t:Mode),(save,--showAtAllSizes),(t:DocumentManipulation,--showAtAllSizes),(sectionPdfDocument,--showAtAllSizes),(t:Help)`
+
+#### enabledPageSelectActions
+The Actions enabled in document page selecting mode.  No additional actions are configured by default
+
+Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),(t:Help)`
+
+
+#### enabledSignatureActions
+The Actions enabled in document signing mode.
+
+Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),
+(t:Mode),(save,--showAtAllSizes),(mouse),(signature),(t:Help)`
+
+
+#### enabledOpenViewerActions
+The Actions enabled in the quick document viewing mode.
+
+Default Value: `(t:Navigation),(prevPage,nextPage, zoomIn,zoomOut,--isSmallScreen),
+(t:Mode),(printAnnotatedPdf),(t:DocumentManipulation,--showAtAllSizes),(mouse),(t:Help)`
+
+Notice that in the values listed here, types are prefixed with "t:". For Actions simply use the action ID, for types use the type name, prefixed with "t:". See the full list and description of Action Types below, taken from baseAction.js:
 
 ### OA.ActionTypes
 
@@ -181,50 +228,6 @@ SMALL_DROPDOWN: "Smalldropdown",
 HELP: "Help"
 ```
 Actions that belong to this type: `help`
-
-### OA.ActionTypes
-
-Enabled configurations by mode.  A supplemental whitelist for each mode, that determines what ADDITIONAL actions should be included for that mode:
-
-
-
-#### enabledAnnotationActions
-The Actions enabled in annotation mode.
-
-Default Value: `t:Mode,t:Compare,t:Download,t:Annotation,t:AnnotationManipulation,selectText,t:Summary,mouse`
-
-#### enabledRedactionActions
-The Actions enabled in redaction mode.
-
-Default Value: `t:Mode,save,drawRedaction,mouse`
-
-#### enabledIndexerActions
-The Actions enabled in indexing mode.
-
-Default Value: `selectText`
-
-#### enabledEditActions
-The Actions enabled in document editing mode.
-
-Default Value: `t:Mode,save,t:DocumentManipulation,mouse`
-
-
-#### enabledPageSelectActions
-The Actions enabled in document page selecting mode.  No additional actions are configured by default
-
-Default Value: `""`
-
-
-#### enabledSignatureActions
-The Actions enabled in document signing mode.
-
-Default Value: `t:Mode,save,signature,mouse`
-
-
-#### enabledOpenViewerActions
-The Actions enabled in the quick document viewing mode.
-
-Default Value: `t:Mode,printAnnotatedPdf,mouse`
 
 ## Configuring Toolbar/Action Groups
 
