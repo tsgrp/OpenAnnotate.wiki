@@ -18,20 +18,20 @@ After pulling down the source code, open a command prompt in the root directory 
 
    npm install
 
-This will install all of the dependencies listed in the `package.json` file and is the only step needed to install your node server. After installing the dependencies, there are two ways to start the node server:
+This will install all of the dependencies listed in the `package.json` file and is the only step needed to install your node server. After installing the dependencies, there are multiple ways to start the node server:
 
 1. Commandline execution
 This will launch the server in a command prompt window, which must remain open. If the server is restarted or the command prompt window is closed, the server is stopped and must manually be restarted. To launch node in commandline mode, execute the command:
     
     `node server.js`
 
-2. Windows Service
+1. Windows Service
 This will install the collaboration server as a windows service that can be maintained exactly like any other windows service from the services admin control panel. This is recommended for server installs since it will automatically start up if the server gets restarted for any reason. To install and start the windows service, execute the command:
     
     `node windows-service.js`
 
 
-3. Linux daemon
+1. Linux daemon
 To install and start running the collaboration server on node in a linux environment, execute the commands:
 
     `npm install -g forever`
@@ -40,12 +40,23 @@ To install and start running the collaboration server on node in a linux environ
 
 
 ## Collaboration Server Port
-The node server that is started is hardcoded to listen on port 3000 for connections. If you need to listen on a different port, modify the port in the `server.js` file. For example, if the port to listen for connections needs to be 3030, update the following code section in `server.js`, replacing the appropriate port:
+The node server port is configured in the `config/collaborationConfig.js` file.  By default, the collaboration server listens for HTTP requests on port 3000 and does not listen on an HTTPS port.
 
-    http.listen(3000, function() {
-        console.log('listening on *:3000');
-    });
+The HTTP port can be configured by modifying the following line:
 
+```javascript
+config.httpPort = 3000;
+```
+
+The collaboration server can support listening on an HTTPS port as well.  Note that you can configure HTTP _and_ HTTPS, as well as one or the other.  To listen on a port with SSL, configure the following properties (example values shown):
+
+```javascript
+config.httpsPort = 3000;
+config.sslKeyPath = "../../../Apache/Apache24/conf/certificates/{my-key}.key";
+config.sslCertPath = "../../../Apache/Apache24/conf/certificates/{my-cert}.crt";
+```
+
+Note that the file path properties are relative to wherever the `server.js` file is located.
 
 ## Configuring OpenAnnotate to Connect to the Node Server
 In order to utilize the Node server, you must configure OpenAnnotate to use it. The two properties that must be set are the `collaborationEndpoint` and `collaborationModeEnabled` properties. For more information on these properties and how to set these properties, read [OA Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files).
