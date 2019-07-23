@@ -1,29 +1,26 @@
+# Enabling OAT
+
+## Configure OpenContent to Pass the contentPath
+OAT is enabled by setting up a property in OpenContent that tells OC to pass back the contentPath of the file on the getDocumentInfo call that OA makes. The property in OpenContent to enable is `annotation.useContentFilepathForTransformations=true`. Once that property is enabled, the OA frontend has access to the contentPath since it will be returned in the getDocumentInfo call (ex: `/mnt/nas/alf_data/contentstore/2019/05/15/8/3/26/d38b7e22-816e-4bbd-b7ff-f9b164edcfee.bin)`. 
+
+## Proxy calls to go to OAT
+Once `useContentFilepathForTransformations` is enabled, the next step is to tell Apache that you are going to proxy calls that would be going to `/OpenContent/openannotate/transform?` before, but should now send the calls to OAT instead.
+
+Below is the example of the Apache ProxyPass/forwarding rule:
+
+```
+TODO
+```
+
+Request from OA:
+
+`/OpenContent/openannotate/transform?id=workspace://SpacesStore/82b15c11-b09a-4ab5-8b3a-058029296969&pageNum=3&resolution=64&lastModified=1560972048092&imageWidth=843&docWidth=612&docHeight=792&contentPath=/mnt/nas/alf_data/contentstore/2019/05/15/8/3/26/d38b7e22-816e-4bbd-b7ff-f9b164edcfee.bin`
+
+Is proxied to:
+
+`/oat/optimus/transform?id=workspace://SpacesStore/82b15c11-b09a-4ab5-8b3a-058029296969&pageNum=3&resolution=64&lastModified=1560972048092&imageWidth=843&docWidth=612&docHeight=792&contentPath=/mnt/nas/alf_data/contentstore/2019/05/15/8/3/26/d38b7e22-816e-4bbd-b7ff-f9b164edcfee.bin`
+
+
+
 # application.properties
-Your deployment must include an `application.properties` file to specify the following properties. See the included `application.properties.sample` included in the code for more information. Typically we will place this in the /tomcat/shared directory to allow for the file to be environment specific.
-
-```
-# for ghostscript configurations
-gs-configs.ghostscriptPath=/opt/gs9.23/bin
-gs-configs.commandSuffix=
-gs-configs.ghostscriptOptions=-dGraphicsAlphaBits=4,-dTextAlphaBits=4,-dShowAnnots=false,-dInterpolateControl=-1,-sstdout=%stderr,-dShowAcroForm=true,-q,-dNOPAUSE
-gs-configs.ghostscriptUseTempFiles=false
-gs-configs.ghostscriptDebugMode=false
-gs-configs.ghostscriptThreadTimeout=5s
-gs-configs.ghostscriptThreadKillAfter=5s
-
-gs-configs.tempDirForFilesCachedFromNas=/shm/dev
-
-########### TRANSFORMER -- MUPDF
-mu-configs.muPath=/opt/mupdf-1.14.0
-mu-configs.muCommandSuffix=
-mu-configs.muOptions=
-mu-configs.muUseTempFiles=false
-mu-configs.muDebugMode=false
-mu-configs.muThreadTimeout=5s
-mu-configs.muThreadKillAfter=5s
-
-mu-configs.tempDirForFilesCachedFromNas=/shm/dev
-
-#optionally can use ehcache to keep items cached for longer periods of time
-#spring.cache.ehcache.config=classpath:ehcache.xml
-```
+Your deployment must include an `application.properties`. See the included `application.properties.sample` included in the code for more information. Typically we will place this file in the /tomcat/shared directory to allow for the file to be environment specific. If there is no /tomcat/shared classpath configured that is 'outside' of the war, an application.properties file can also be included inside of the war in `WEB-INF/classes`
