@@ -6,7 +6,7 @@ OAT is enabled by setting up a property in OpenContent that tells OC to pass bac
 ## Proxy calls to go to OAT
 Once `useContentFilepathForTransformations` is enabled, the next step is to tell Apache that you are going to proxy calls that would be going to `/OpenContent/openannotate/transform?` before, but should now send the calls to OAT instead.
 
-Below is the example of the Apache ProxyPass/forwarding rule:
+Below is the example of the Apache ProxyPass/forwarding rule. IT IS IMPORTANT that this proxy pass occur BEFORE any other rules that reference the same host (since a rule with /alfresco will match and overrule any rules under it that are more specific).
 
 ```
 #Proxy all requests for OAT
