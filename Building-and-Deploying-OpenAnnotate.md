@@ -18,7 +18,7 @@ Follow the DIY installation instructions here (https://github.com/marcelklehr/no
 Run the following commands:
 
 `npm install -g grunt-cli`
-NOTE: if you have multiple versions of OCMS on your machine, you may want to run npm install grunt-cli to avoid anything clashing with your global npm loaded libraries.
+NOTE: if you have multiple versions of OpenAnnotate on your machine, you may want to run npm install grunt-cli to avoid anything clashing with your global npm loaded libraries.
 Verify that you can run the commmand: grunt -version (it should just spit out the version number)
 
 #### Project Builds
@@ -28,7 +28,7 @@ Navigate to your OpenAnnotate code folder (dir with Gruntfile.js) and run the fo
 ```
 npm install
 ```
-This will download build dependencies for OCMS and place them into the `node_modules` folder
+This will download build dependencies for OpenAnnotate and place them into the `node_modules` folder
 
 ##### Having issues?
 * if you are having problems downloading some packages due to SSL errors, run the following command: `npm config set strict-ssl false` - or better yet, update the npm version you are using.
