@@ -20,7 +20,7 @@ Run the following commands:
 
 `npm install -g grunt-cli`
 NOTE: if you have multiple versions of OpenAnnotate on your machine, you may want to run npm install grunt-cli to avoid anything clashing with your global npm loaded libraries.
-Verify that you can run the commmand: grunt -version (it should just spit out the version number)
+Verify that you can run the command: grunt -version (it should just spit out the version number)
 
 #### Project Builds
 
@@ -59,7 +59,7 @@ Write your own `build-{COMPUTERNAME}.properties` and `setenv-{COMPUTERNAME}.bat`
 You can also define a `deployDir` here which is an absolute path to your application server where OpenAnnotate should be deployed (for example, `deployDir=C:/servers/apache-tomcat-6.0.37-myServer/webapps`). This will tell the build to deploy the built `OpenAnnotate.war` file to the specified location.
 
 ### Environment Variables
-You must have the JAVA_HOME environment variables set properly for the OA build to work. (can ignore if these are on your PATH already)
+You must have the JAVA_HOME and svn environment variables set properly for the OA build to work. (can ignore if these are on your PATH already)
 
 **Be sure that your Java version is 1.6x since many of our clients still use Java 6.**
 
