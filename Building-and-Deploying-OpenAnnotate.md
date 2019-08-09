@@ -7,6 +7,7 @@ In order to run OpenAnnotate, the following need to be installed on your system:
 * Node Package Manager (NPM) - Manages node packages - typically installed when installing a version of NodeJS
 * Grunt.js - Task Runner for building, minifying, testing, etc - http://gruntjs.com
 * Git (optional) - Allows you to pull github repos, which some node modules require. Also makes the installation of nodist easier. http://git-scm.com/download/win
+* SVN - Used to create the unique hash for OA
 
 #### Installing Nodist and NodeJS
 Follow the DIY installation instructions here (https://github.com/marcelklehr/nodist) - note the git command will install it to the directory the command is run in). The build is validated to work with NodeJS versions 7.x - 9.x (9.3 is latest, 8.9 is stable LTS). As of the time of this post, it is recommended to install the latest stable version (8.9). Make it your "global" node version.
