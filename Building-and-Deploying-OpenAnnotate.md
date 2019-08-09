@@ -80,3 +80,12 @@ This will build OpenAnnotate and deploy the built war file to the location speci
     grunt war
 
 This will build OpenAnnotate and you can find the war file in the `OA_HOME/build/libs` directory.
+
+## Options When Building OpenAnnotate
+    overlay : Specifies what overlay you would like to use when building
+    deployDir : Specifies what directory you would like to deploy the OA war to when it has finished building
+    tsgUtilsBranch : Specifies what branch of tsgUtils to pull down from git
+    ignoreGit : Specifies that OA should be built with the current tsgUtils code saved in SVN. NOTE: tsgUtils only gets committed to SVN when a release occurs. Having this flag set may not give you the most up to date tsgUtils
+    unminified : Specifies that OA should be unminified when built
+    sourceMaps : Specifies that OA should not generate source maps when building"
+    noisy : Specifies that any logging available should be logged in the command line"
