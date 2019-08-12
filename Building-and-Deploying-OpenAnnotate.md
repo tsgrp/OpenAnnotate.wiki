@@ -83,6 +83,7 @@ This will build OpenAnnotate and you can find the war file in the `OA_HOME/build
 
 ## Options When Building OpenAnnotate
     overlay : Specifies what overlay you would like to use when building
+    project : Specifies what project you would like to use when building
     deployDir : Specifies what directory you would like to deploy the OA war to when it has finished building
     tsgUtilsBranch : Specifies what branch of tsgUtils to pull down from git
     ignoreGit : Specifies that OA should be built with the current tsgUtils code saved in SVN. NOTE: tsgUtils only gets committed to SVN when a release occurs. Having this flag set may not give you the most up to date tsgUtils
