@@ -229,6 +229,23 @@ HELP: "Help"
 ```
 Actions that belong to this type: `help`
 
+```
+/**
+ * Actions that should be used only if the document has sections.
+ */
+SECTIONED: "Sectioned"
+```
+Actions that belong to this type: `printSectionAction`.
+
+```
+/**
+ * Actions that can be used by non-sectioned documents. 
+ */
+NONSECTIONED: "NonSectioned"
+```
+Actions that belong to this type: `printAnnotatedPdf`.
+
+
 ## Configuring Toolbar/Action Groups
 
 The order and grouping of actions is controlled by enclosing each group of actions or types within parenthesis.  A comma separated list of these groups determines how the toolbar appears in OA.  The OA logo, load time, and color picker are currently not configurable and will always appear in set positions.  
