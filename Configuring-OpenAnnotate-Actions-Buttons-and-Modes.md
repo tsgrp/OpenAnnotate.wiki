@@ -235,7 +235,9 @@ Actions that belong to this type: `help`
  */
 SECTIONED: "Sectioned"
 ```
-Actions that belong to this type: `printSectionAction`.
+Actions that belong to this type: `printSectionsAction`.
+
+**Note** : The `printSectionsAction` action and the `SECTIONED` action type was developed alongside a new property, `determineSectionsFromProperty` that can allow you to parse sections automatically for your document based on a document property. `determineSectionsFromProperty` defaults to `false`, but should be equal to the name of the property if you want to turn on the feature. As of revision 6028, setting the property to a value other than false will land the *value* of that document property (if it exists) on `SessionInfo.sectionsFromProperty`. From there, you will need to provide extra code to build up the actual section objects, through a project override or another mechanism. An example of this can be found in revision 6029.
 
 ```
 /**
