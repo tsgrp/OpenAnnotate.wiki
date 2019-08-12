@@ -90,3 +90,7 @@ This will build OpenAnnotate and you can find the war file in the `OA_HOME/build
     unminified : Specifies that OA should be unminified when built
     sourceMaps : Specifies that OA should not generate source maps when building"
     noisy : Specifies that any logging available should be logged in the command line"
+
+## Building for JBoss Servers
+When building OpenAnnotate for JBoss, set the `targetApacheServerType` build property to `jboss` in your `build-<COMPUTERNAME>.properties` file. This will omit the Jackson mapper jar and add a `jboss-deployment-structure.xml` file to the OpenAnnotate.war. 
+    
