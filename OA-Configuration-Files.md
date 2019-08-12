@@ -52,7 +52,7 @@ Default Value: `/OpenContent/rest`
 
 #### collaborationEndpoint
 This URL is the endpoint on which the web socket server is listening for a connection. This should be used when OpenAnnotate is being run in collaboration mode. If collaboration mode is enabled but this property is not specified, collaboration mode will not work properly.
-For load balanced setups, this url should also use the same base url as clientRequestUrl, meaning it should use the load balanced / proxied url.
+For load balanced setups, there should only be a single collaboration server. So this should point to the **single, non-load balanced url**.
 
 Default Value: `http://localhost:3000`
 
