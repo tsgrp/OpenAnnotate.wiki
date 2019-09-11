@@ -172,7 +172,7 @@ Default Value: `bold,italic`
 #### leftSidebarModules
 A comma separated list of views to be enabled in the left sidebar.
 
-Default Value: `bookmarks,attachedDocs,thumbnails`
+Default Value: `bookmarks,attachedDocs,thumbnails`,`sections`
 
 #### rightSidebarModules
 A comma separated list of views to be enabled in the right sidebar.
@@ -206,7 +206,7 @@ Default Value: `true`
 #### enabledPopupNotifications
 This is the list of the Collaboration mode notifications that are enabled and will therefore appear on the on internal popups when the Participants tab is close. To disable a type of notification, remove it from the list of notification in this property.  The default is that all notification are enabled.
 
-Default Value: `chat,userJoined,userLeft,serverConnection,checkInAnnotations,checkInAnnotationsFailed,checkinAnnotationsFinished,pageSelectMode,welcomeBackPage,save,loadedAnnotations,saveFinished,copyPaste,tooLargeForThumbnails,closeSave,closeCopyPaste`
+Default Value: `chat,userJoined,userLeft,serverConnection,checkInAnnotations,checkInAnnotationsFailed,burnInRedactionFailed,checkinAnnotationsFinished,pageSelectMode,welcomeBackPage,save,loadedAnnotations,saveFinished,copyPaste,copyPasteNotReady,tooLargeForThumbnails,closeSave,closeCopyPaste,pageRangeInvalid,logstashFailed,portfolioContainsNonPdf,docHasAnnotations,afterPageLoad,textLocationDataFailed,enterSectioningMode,sectionNameInvalid`
 
 #### slideViewerTileDirectoryRoot
 This is the root directory on the server filesystem where the slide viewer "tiles" should be served from. It is commonly a URL that is redirected through Apache to request files from the server. For more information on Slide viewer, see [Using Slide Viewer with OpenAnnotate](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate).
@@ -424,3 +424,15 @@ Default value: `false`
 Display an annotations modified date instead of its creation date throughout OA
 
 Default value: `false`
+
+#### minPagesToDefafultSectionModeOn
+The minimum number of pages to default into sectionining mode. Override this to 0 to never default into sectioning mode.
+Default value: `10`
+
+#### determineSectionsFromProperty
+Whether we want to determine sections automatically from a property ("false" by default, should be the property name if you want to use it).
+Default value: `false`
+
+#### saveSectionsAsBookmarks
+Whether or not to save sections as bookmarks. Overriding this to false will ONLY save the page reordering and rotating when done sectioning.
+Default value: `true`
