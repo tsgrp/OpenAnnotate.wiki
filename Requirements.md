@@ -1,10 +1,10 @@
-# Introduction
+## Introduction
 OpenAnnotate is a tool that allows a user to create, share, and view annotations on a document.  The tool integrates with rendering software to convert the pages of a document into PNG images that can be viewed and annotated though any web browser, eliminating the dependency on specific client viewing applications.  This tool can run as a standalone tool, or can be launched via existing client interfaces such as TSG’s OpenContent Management Suite, OpenText (Documentum) interfaces and Alfresco interfaces.
 
-# Purpose and Scope
+## Purpose and Scope
 This document will describe the requirements and constraints to follow in building this system. The intended audience for this document includes the application owner, the project manager, development team, and clients.
 
-# Application Interface
+## Application Interface
 The user interfaces can be accessed through Microsoft Internet Explorer 11+, Mozilla Firefox, and Google Chrome browsers.
 * OpenAnnotate can be configured to interface with the following software:
 * OpenContent Management Suite
@@ -16,19 +16,21 @@ The user interfaces can be accessed through Microsoft Internet Explorer 11+, Moz
 * Alfresco Development Framework (ADF)
 * Custom application
 
-# Functional Requirements 
-## Document and Annotation View
-Req ID	Requirement Text
-OA-DA-1	The system shall allow a user to view a document
-OA-DA-2	The system shall display the first page of document by default
-OA-DA-3	The system shall allow a user to view the next page of a document
-OA-DA-4	The system shall allow a user to view the previous page of a document
-OA-DA-5	The system shall allow a user to scroll between pages of a document.
-OA-DA-6	The system shall allow a user to enter a document page number and display that page upon entry
-OA-DA-7	The system shall display the current page number of a document
-OA-DA-8	The system shall display the total number of pages in a document
-OA-DA-9	The system shall allow a user to zoom in to a document page
-OA-DA-10	The system shall allow a user to zoom out of a document page
+## Functional Requirements 
+### Document and Annotation View
+### Form Controls
+Req ID| Requirement Text
+--- | ---
+OA-DA-1	| The system shall allow a user to view a document
+OA-DA-2	| The system shall display the first page of document by default
+OA-DA-3	| The system shall allow a user to view the next page of a document
+OA-DA-4	| The system shall allow a user to view the previous page of a document
+OA-DA-5	| The system shall allow a user to scroll between pages of a document.
+OA-DA-6	| The system shall allow a user to enter a document page number and display that page upon entry
+OA-DA-7	| The system shall display the current page number of a document
+OA-DA-8	| The system shall display the total number of pages in a document
+OA-DA-9	| The system shall allow a user to zoom in to a document page
+OA-DA-10 | The system shall allow a user to zoom out of a document page
 OA-DA-11	The system shall allow a user to zoom to fit the document page width to the frame
 OA-DA-12	The system shall allow a user to zoom to fit the document page height to the frame
 OA-DA-13	The system shall allow a user to view document annotations
