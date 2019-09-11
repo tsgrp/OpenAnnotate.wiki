@@ -85,7 +85,7 @@ Actions that belong to this type: `drawRedaction`, `signature`, `rotatePageClock
 MULTI_PAGE: "MultiPage"
 ```
 
-Actions that belong to this type: `extractPdfPages`,`nextPage`,`prevPage`
+Actions that belong to this type: `extractPdfPages`,`nextPage`,`prevPage`,`sectionPdfDocument`
 
 ```
 /**
@@ -123,7 +123,7 @@ Actions that belong to this type: `mouse`, `drawRedaction`, `signature`, `sticky
 TOGGLE: "Toggle",
 ```
 
-Actions that belong to this type: `toggleAnnotations`, `keepToolSelected`, `extractPdfPages`, `compareDoc`, `syncScroll`
+Actions that belong to this type: `toggleAnnotations`, `keepToolSelected`, `extractPdfPages`, `compareDoc`, `syncScroll`, `sectionPdfDocument`
 
 ```
 /**
@@ -132,7 +132,7 @@ Actions that belong to this type: `toggleAnnotations`, `keepToolSelected`, `extr
 DOWNLOAD: "Download",
 ```
 
-Actions that belong to this type: `annotatedPdf`, `unannotatedPdf`, `offlineAnnotatedPdf`, `extractPdfPages`, `printAnnotatedPdf`, `controlledPrintAnnotatedPdf`
+Actions that belong to this type: `annotatedPdf`, `unannotatedPdf`, `offlineAnnotatedPdf`, `extractPdfPages`, `printAnnotatedPdf`, `controlledPrintAnnotatedPdf`, `sectionPdfDocument`
 
 ```
 /**
@@ -220,6 +220,7 @@ Actions that belong to this type: `compareDoc`, `syncScroll`
  */
 SMALL_DROPDOWN: "Smalldropdown",
 ```
+Actions that belong to this type: `sectionPdfDocument`
 
 ```
 /**
