@@ -427,12 +427,15 @@ Default value: `false`
 
 #### minPagesToDefafultSectionModeOn
 The minimum number of pages to default into sectionining mode. Override this to 0 to never default into sectioning mode.
+
 Default value: `10`
 
 #### determineSectionsFromProperty
 Whether we want to determine sections automatically from a property ("false" by default, should be the property name if you want to use it).
+
 Default value: `false`
 
 #### saveSectionsAsBookmarks
 Whether or not to save sections as bookmarks. Overriding this to false will ONLY save the page reordering and rotating when done sectioning.
+
 Default value: `true`
