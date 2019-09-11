@@ -72,3 +72,120 @@ OA-DA-48 | The system shall contain the ability to display document load time in
 OA-DA-49 | The system will alert the user if there are PDF widgets that it cannot display.
 OA-DA-50 | OpenAnnotate interface will display in the language specified by the operating system, provided the appropriate localization file is created and installed.
 
+### Annotating
+Req ID| Requirement Text
+-------- | ----
+OA-A-1	| The system shall allow a user to create an annotation on the page(s) that are being currently displayed
+OA-A-2	| The system shall capture the name of the user who created an annotation
+OA-A-3	| The system shall capture the date and time the annotation was created. Date and time will be based on server settings
+OA-A-4	| The system shall capture the date and time the annotation was last modified. Date and time will be based on server settings
+OA-A-5	| The system shall allow a user to edit an annotation that they created
+OA-A-6	| The system shall prevent a user from editing an annotation created by another user
+OA-A-7	| The system shall allow a user to delete an annotation that they created
+OA-A-8	| The system will delete all annotation replies, including those created by other users, when the annotation is deleted.
+OA-A-9	| The system shall prevent a user from deleting an annotation created by another user
+OA-A-10	| The system shall automatically save annotations  
+OA-A-11	| The system shall allow a user to forcibly save the annotations created by them
+OA-A-12	| The system shall allow a user to refresh the annotations created by them (only applies when collaboration mode is not enabled).
+OA-A-13	| The system shall allow a user to undo the last change they created on the document
+OA-A-14	| The system shall allow a user to redo the last change they created on the document
+OA-A-15	| The system shall allow a user to create a sticky note annotation
+OA-A-16	| The system shall allow the user to create an attachment annotation supporting the uploading of one or more documents 
+OA-A-17	| The system shall allow a user to create an approved stamp annotation
+OA-A-18	| The “Approved” stamp includes the user’s name and date/time the stamp was added on the document.
+OA-A-19	| The system shall allow a user to create an accepted stamp annotation
+OA-A-20	| The system shall allow a user to create a rejected stamp annotation
+OA-A-21	| The system shall allow a user to create a reviewed stamp annotation
+OA-A-22	| The system shall allow a user to create a checkmark stamp annotation
+OA-A-23	| The system shall allow a user to create a line annotation
+OA-A-24	| The system shall allow a user to create an arrow annotation
+OA-A-25	| The system shall allow a user to create an ellipse annotation
+OA-A-26	| The system shall allow a user to create a rectangle annotation
+OA-A-27	| The system shall allow a user to create a text box annotation, displaying the annotation comment in the text box
+OA-A-28	| The system shall allow a user to create a free draw annotation
+OA-A-29	| The system shall allow a user to select text from a document
+OA-A-30	| The system shall allow a user to copy selected text from a document
+OA-A-31	| The system shall allow a user to create a highlight annotation
+OA-A-32	| The system shall allow a user to create a strikethrough annotation
+OA-A-33	| The system shall allow a user to create an insert text annotation
+OA-A-34	| The system shall allow a user to create an underline annotation
+OA-A-35	| The system shall allow a user to create an replace text annotation
+OA-A-36	| The system shall allow a user to select the color of an annotation
+OA-A-37	| The system shall allow a user to specify a default color for annotations created by that user (color selection will be persisted if user opens new sessions using the same computer and browser)
+OA-A-38	| The system shall allow a user to enter the comment for each annotation created
+OA-A-39	| The system shall allow for words in a comment to be bolded or italicized. 
+OA-A-40	| The system shall allow a user to edit the comment of an annotation that they created
+OA-A-41	| The system shall allow a user to reply to an annotation that they created
+OA-A-42	| The system shall allow a user to reply to an annotation that another user created
+OA-A-43	| The system shall allow a user to reply to a reply. Comments are limited to 3 levels deep. 
+OA-A-44	| The system shall allow a user to select the status of an annotation that they created
+OA-A-45	| The system shall allow a user to select the status of a annotation that another user created
+
+### Document Transformation
+Req ID| Requirement Text
+-------- | ----
+OA-T-1 | The system shall automatically transform a PDF document into PNG images
+OA-T-2 | The system shall automatically create a PNG image of each document page
+OA-T-3 | The system shall automatically create a PNG thumbnail image of each document page
+OA-T-4 | The system shall provide a visual indication that the system is processing while the document is being transformed
+OA-T-5 | The system shall display an error message to the user if a document fails to render within a configured timeout period 
+
+### Document Export & Offline Annotations
+Req ID| Requirement Text
+-------- | ----
+OA-E-1	| The system shall allow the user to download a document and its annotations in a PDF format 
+OA-E-2	| The system shall allow the user to print a document and its PDF renditions
+OA-E-3	| The system shall allow the user to download the native content (without annotations), if OpenAnnotate has access to the native content file
+OA-E-4	| The system shall allow the user to download/export the PDF rendition for offline annotating.
+OA-E-5	| The system shall not prevent other users from adding annotations (online or offline) when a user has a document exported for offline annotations
+OA-E-6	| The system shall allow a user to upload a document that was annotated offline
+OA-E-7	| When uploading an offline annotated document, the system shall replace all annotations previously created by that user
+OA-E-8	| The system shall not modify annotations created or modified by other users when uploading a document that was annotated offline 
+
+### Image Editing
+Req ID| Requirement Text
+-------- | ----
+OA-IE-1	| The system shall allow the user to rotate a page clockwise 
+OA-IE-2	| The system shall allow the user to rotate a page counter- clockwise
+OA-IE-3	| The system shall allow the user to reorder pages in a document.
+OA-IE-4	| The system shall allow the user to save the document edits (page rotation and reorder), provided the user has the appropriate permissions.
+OA-IE-5	| The system shall allow the user to create a document section consisting of a subset of pages
+OA-IE-6	| The system shall prompt the user to enter a section name and page range when creating a document section
+OA-IE-7	| The system shall allow the user to view a document section
+OA-IE-8	| The system shall create a bookmark for each document section, once the document sectioning is saved.
+OA-IE-9	| The system shall allow the user to reorder the document sections.
+OA-IE-10 | The system shall allow a user to edit the document sectioning
+OA-IE-11 | The system shall allow the user to delete the sections created for a document
+OA-IE-12 | The system shall indicate the pages that are not included in a document section
+
+### Redaction
+Req ID| Requirement Text
+-------- | ----
+OA-RED-1 | The system shall allow the user to redact image and text.
+OA-RED-2 | The system shall remove the redacted text from the document’s full-text index 
+OA-RED-3 | The system shall be configurable to create a copy of the redacted document or replace the original content file.
+OA-RED-4 | The system shall be configurable to provide suggested redactions based on a pattern match (i.e. Social Security Number).
+
+### Integrations
+Req ID| Requirement Text
+-------- | ----
+OA-I-1	| The system shall have the ability to retrieve document annotations from Documentum
+OA-I-2	| The system shall have the ability save document annotations to Documentum
+OA-I-3	| The system shall display supported annotation types originally created through any tool that creates XFDF/FDF annotations such as Adobe and Documentum PDF Annotation Services
+OA-I-4	| The system shall support the viewing of embedded annotations that exist in the document (not as annotation existing in the repository).
+OA-I-5	| The system shall have the ability to retrieve document annotations from Alfresco
+OA-I-6	| The system shall have the ability save document annotations to Alfresco
+OA-I-7	| The system shall have the ability to retrieve document annotations from Hadoop
+OA-I-8	| The system shall have the ability save document annotations to Hadoop
+OA-I-9	| The system shall have the ability to retrieve document annotations from DynamoDB
+OA-I-10	| The system shall have the ability save document annotations to DynamoDB
+OA-I-11	| The system shall allow a user to launch a document in OpenAnnotate from OpenContent Management Suite
+OA-I-12	| The system shall allow a user to launch a document in OpenAnnotate from Documentum Webtop
+OA-I-13	| The system shall allow a user to launch a document in OpenAnnotate from FirstDoc
+OA-I-14	| The system shall allow a user to launch a document in OpenAnnotate from CARA
+OA-I-15	| The system shall allow a user to launch a document in OpenAnnotate from D2
+OA-I-16	| The system shall allow a user to launch a document in OpenAnnotate from Alfresco Share
+OA-I-17	| The system shall allow for integration with Workshare Compare, which is a third-party tool that displays a redline between the document currently being annotated and its previous version within OpenAnnotate.
+
+
+
