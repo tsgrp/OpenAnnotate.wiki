@@ -1,7 +1,7 @@
 The Traceability Matrix below verifies that all requirements have been covered by associating the requirement to individual test cases to demonstrate testing. The test scripts are and test script results are stored within TSG's internal Subversion instance.
 
 ## Document and Annotation View
-FRS ID | Requirement Description | Test Script Mapping
+Requirement ID | Requirement Description | Test Script Mapping
 -------|-------|-------|
 OA-DA-1	| The system shall allow a user to view a document | STS007
 OA-DA-2	| The system shall display the first page of document by default | STS007
