@@ -144,10 +144,6 @@ OA-IE-12 | The system shall indicate the pages that are not included in a docume
 ## Redaction
 Requirement ID | Requirement Description | Test Script Mapping
 -------|-------|-------|
-
-## Redaction
-Requirement ID | Requirement Description | Test Script Mapping
--------|-------|-------|
 OA-RED-1 | The system shall allow the user to redact image and text | STS015
 OA-RED-2 | The system shall remove the redacted text from the document’s full-text index | STS015
 OA-RED-3 | The system shall be configurable to create a copy of the redacted document or replace the original content file | STS015
