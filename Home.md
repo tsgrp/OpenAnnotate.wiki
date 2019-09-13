@@ -20,9 +20,11 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[Alfresco Share Integration Installation]]
 
-[[OpenAnnotate Issue and Enhancement Management]]
 
+## Quality Documentation
 [[Feature Matrix]]
+
+[[OpenAnnotate Issue and Enhancement Management]]
 
 ## Core
 [[Building and Deploying OpenAnnotate]]
