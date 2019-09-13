@@ -19,7 +19,7 @@ The user interfaces can be accessed through Microsoft Internet Explorer 11+, Moz
 ## Functional Requirements 
 ### Document and Annotation View
 ### Form Controls
-Req ID| Requirement Text
+Requirement ID| Requirement Text
 -------- | ----
 OA-DA-1	| The system shall allow a user to view a document
 OA-DA-2	| The system shall display the first page of document by default
