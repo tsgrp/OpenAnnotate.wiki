@@ -22,7 +22,7 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 
 [[OpenAnnotate Issue and Enhancement Management]]
 
-[[Requirements]]
+[[Feature Matrix]]
 
 ## Core
 [[Building and Deploying OpenAnnotate]]
