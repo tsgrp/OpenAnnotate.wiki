@@ -24,6 +24,8 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 ## Quality Documentation
 [[Feature Matrix]]
 
+[[Treability]]
+
 [[OpenAnnotate Issue and Enhancement Management]]
 
 ## Core
