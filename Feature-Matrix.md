@@ -73,7 +73,7 @@ OA-DA-49 | The system will alert the user if there are PDF widgets that it canno
 OA-DA-50 | OpenAnnotate interface will display in the language specified by the operating system, provided the appropriate localization file is created and installed.
 
 ### Annotating
-Req ID| Requirement Text
+Requirement ID| Requirement Text
 -------- | ----
 OA-A-1	| The system shall allow a user to create an annotation on the page(s) that are being currently displayed
 OA-A-2	| The system shall capture the name of the user who created an annotation
@@ -122,7 +122,7 @@ OA-A-44	| The system shall allow a user to select the status of an annotation th
 OA-A-45	| The system shall allow a user to select the status of a annotation that another user created
 
 ### Document Transformation
-Req ID| Requirement Text
+Requirement ID| Requirement Text
 -------- | ----
 OA-T-1 | The system shall automatically transform a PDF document into PNG images
 OA-T-2 | The system shall automatically create a PNG image of each document page
@@ -131,7 +131,7 @@ OA-T-4 | The system shall provide a visual indication that the system is process
 OA-T-5 | The system shall display an error message to the user if a document fails to render within a configured timeout period 
 
 ### Document Export & Offline Annotations
-Req ID| Requirement Text
+Requirement ID| Requirement Text
 -------- | ----
 OA-E-1	| The system shall allow the user to download a document and its annotations in a PDF format 
 OA-E-2	| The system shall allow the user to print a document and its PDF renditions
@@ -143,7 +143,7 @@ OA-E-7	| When uploading an offline annotated document, the system shall replace 
 OA-E-8	| The system shall not modify annotations created or modified by other users when uploading a document that was annotated offline 
 
 ### Image Editing
-Req ID| Requirement Text
+Requirement ID| Requirement Text
 -------- | ----
 OA-IE-1	| The system shall allow the user to rotate a page clockwise 
 OA-IE-2	| The system shall allow the user to rotate a page counter- clockwise
@@ -159,7 +159,7 @@ OA-IE-11 | The system shall allow the user to delete the sections created for a 
 OA-IE-12 | The system shall indicate the pages that are not included in a document section
 
 ### Redaction
-Req ID| Requirement Text
+Requirement ID| Requirement Text
 -------- | ----
 OA-RED-1 | The system shall allow the user to redact image and text.
 OA-RED-2 | The system shall remove the redacted text from the document’s full-text index 
@@ -167,7 +167,7 @@ OA-RED-3 | The system shall be configurable to create a copy of the redacted doc
 OA-RED-4 | The system shall be configurable to provide suggested redactions based on a pattern match (i.e. Social Security Number).
 
 ### Integrations
-Req ID| Requirement Text
+Requirement ID| Requirement Text
 -------- | ----
 OA-I-1	| The system shall have the ability to retrieve document annotations from Documentum
 OA-I-2	| The system shall have the ability save document annotations to Documentum
