@@ -208,6 +208,15 @@ Actions that belong to this type: `printSummary`, `exportSummary`
 
 ```
 /**
+ *  Actions relating to readct all search button in the readction mode.
+ */
+SEARCH: "Search",
+```
+
+Actions that belong to this type: `redactSearchResults`
+
+```
+/**
  * Actions that related to comparing the current document with another document within OpenAnnotate. 
  */
 COMPARE: "Compare",
