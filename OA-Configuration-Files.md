@@ -77,7 +77,7 @@ True if annotations embedded on the pdf should not be fetched, false otherwise.
 Default Value: `true`
 
 #### serverAnnotationsEditable
-True if server annotations can be edited
+True if server annotations can be edited. Setting this to false prevents users from editing their annotations after their session ends.
 
 Default value: `true`
 
