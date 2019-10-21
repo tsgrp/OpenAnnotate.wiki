@@ -40,3 +40,9 @@
 1. Right click on any document in your Webtop/FirstDoc instance and choose the new 'Annotate' action to launch OpenAnnotate:
     * User must have 'RELATE' permissions on the document to be able to annotate
     * Document must have a PDF rendition or suitable image rendition
+
+## Install on D2
+1. Coming Soon...
+
+## Install on CARA
+1. Coming Soon...
