@@ -63,7 +63,7 @@ Once you have finished installing, it's important that you understand how OA can
 Also, don't forget to configure the integrations with Webtop/FirstDoc, HPI, D2, CARA:
 
 * [[Webtop/FirstDoc Integration Installation]]
-* [HPI] (https://github.com/tsgrp/hpi/wiki/Installation-guide)
+* [OCMS] (https://github.com/tsgrp/hpi/wiki/Installation-guide)
 * D2
 * CARA
 * [Alfresco Share] (https://github.com/tsgrp/OpenAnnotate/wiki/Alfresco-Share-Integration-Installation)
