@@ -16,9 +16,9 @@ The guides below offer details on how to install OpenAnnotate into your reposito
 ## Official Documentation
 [[Installation Guide]]
 
-[[Webtop/FirstDoc Integration Installation]]
+[[Documentum Integration Installation]]
 
-[[Alfresco Share Integration Installation]]
+[[Alfresco Integration Installation]]
 
 
 ## Quality Documentation
