@@ -51,9 +51,11 @@
 1. Select the element you want Annotate to go underneath. For example, if you want the action to go underneath “View”, select “View”.
 1. Select the “Add Menu item” button from the top row.
 1. For the action, input the following: 
+
 ```launchIE('window', 'http://server:port/OpenAnnotate/login/ticket.htm', 'height=600,width=800,resizable=yes,status=no,toolbar=no,location=yes,directories=no,menubar=no')```
 where the server and the port are the server and port for the Tomcat application server, respectively. 
 For example,
+
 ```launchIE('window', 'http://tsgdevserver30:8110/OpenAnnotate/login/ticket.htm', 'height=600,width=800,resizable=yes,status=no,toolbar=no,location=yes,directories=no,menubar=no')```
 In this instance, “tsgdevserver” is the server URL, and “8110” is the port that tomcat is running on.
 1. Select “Save” from the above menu.
