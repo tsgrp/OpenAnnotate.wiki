@@ -12,13 +12,13 @@ If you are a developer looking to build these AMP packages from the SVN source c
 
 If you are looking to install similar AMPs that use OpenAnnotate as a Service, see the page [Installing OpenAnnotate Service Alfresco and Share AMPs](https://github.com/tsgrp/OpenAnnotate/wiki/Installing-OpenAnnotate-Service-Alfresco-and-Share-AMPs).
 
-##The Share Customizations##
+## The Share Customizations##
 The OpenAnnotate Share customizations add additional functionality to Alfresco share for launching OpenAnnotate. The customizations are extensions to Alfresco share that follow the Alfresco SURF conventions for extending share. They do not impact other customizations, and do NOT extend/overwrite components that we typically see clients customize (like object models, security, folder structure).
 
-###oa-share-external-launcher.amp###
+### oa-share-external-launcher.amp###
 The `oa-share-external-launcher.amp` package is designed to create an Alfresco Share customization that allow the user to open a repository asset in OpenAnnotate directly from the Share web application. It adds an additional action named "OpenAnnotate" that shows up in Share's document actions when viewing a document. 
 
-###oa-share-webpreview.amp###
+### oa-share-webpreview.amp###
 The `oa-share-webpreview.amp` package is designed to create an Alfresco Share customization that replaces Share's viewer for certain documents viewed in Share with OpenAnnotate.
 
 ## Installing the OpenAnnotate Alfresco and Share AMPs
