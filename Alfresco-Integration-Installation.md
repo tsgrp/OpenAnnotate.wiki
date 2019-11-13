@@ -21,6 +21,8 @@ The `oa-share-external-launcher.amp` package is designed to create an Alfresco S
 #### oa-share-webpreview.amp
 The `oa-share-webpreview.amp` package is designed to create an Alfresco Share customization that replaces Share's viewer for certain documents viewed in Share with OpenAnnotate.  You can see a video of the integration working here : http://www.tsgrp.com/video/openannotate-alfresco-share-integration/
 
+Here you can see a video of both integrations working : http://www.tsgrp.com/video/openannotate-alfresco-share-integration/
+
 ## Installing the OpenAnnotate Alfresco and Share AMPs
 
 1. Copy the `oa-alfresco.amp` file to your `ALFRESCO_HOME/amps` folder.
