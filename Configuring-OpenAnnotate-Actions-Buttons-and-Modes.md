@@ -186,7 +186,7 @@ Actions that belong to this type: `acceptStamp`, `approvedStamp`, `pageSizedChec
 MISC: "Misc",
 ```
 
-Actions that belong to this type: `mouse`, `stickyNote`, `keepToolSelected`
+Actions that belong to this type: `mouse`, `stickyNote`, `keepToolSelected, `addAttachment`
 
 ```
 /**
