@@ -1,6 +1,7 @@
 The path annotation objects get saved to, as well as those annotation object's names can be configured using placeholders.  The two configuration variables in OpenContent handle annotation path and annotation name respectively:
 
 `annotation.annotationPath=`
+
 `annotation.annotationObjectNameParams=`
 
 The path property itself can be set to a static path, such as:
