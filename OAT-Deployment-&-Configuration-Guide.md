@@ -28,7 +28,7 @@ Is proxied to:
 
 
 # Configuration
-Your deployment must include an `application.properties`. See the included `application.properties.sample` included in the code for more information. 
+Your deployment must include an `application.properties`. See the included `application.properties.sample` included in the code a the path `oat.war\WEB-INF\classes\` for more information. 
 
 Typically we will place this file in the `/tomcat/shared` directory to allow for the file to be environment specific. If there is no `/tomcat/shared` classpath configured that is 'outside' of the war, an `application.properties` file can also be included inside of the war in `WEB-INF/classes`
 
