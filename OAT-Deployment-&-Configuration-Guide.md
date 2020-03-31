@@ -28,4 +28,12 @@ Is proxied to:
 
 
 # application.properties
-Your deployment must include an `application.properties`. See the included `application.properties.sample` included in the code for more information. Typically we will place this file in the /tomcat/shared directory to allow for the file to be environment specific. If there is no /tomcat/shared classpath configured that is 'outside' of the war, an application.properties file can also be included inside of the war in `WEB-INF/classes`
+Your deployment must include an `application.properties`. See the included `application.properties.sample` included in the code for more information. 
+
+Typically we will place this file in the `/tomcat/shared` directory to allow for the file to be environment specific. If there is no `/tomcat/shared` classpath configured that is 'outside' of the war, an `application.properties` file can also be included inside of the war in `WEB-INF/classes`
+
+It is recommended you start with the sample `application.properties` already packaged in the deployment, or the `application.properties.sample` mentioned above.  The two properties that will need configuration as they typically change between environments are 👍 
+
+`mu-configs.muPath=` - Which points to the installation of MuPDF in a given environment.
+
+`mu-configs.tempDirForFilesCachedFromNas` - The filesystem location used for temp files.
