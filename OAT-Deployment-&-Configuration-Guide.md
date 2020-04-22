@@ -42,7 +42,7 @@ Then create a new `rewrite.config` file in your `conf/Catalina/localhost` direct
 RewriteRule ^/alfresco/OpenContent/openannotate/(.*)$ /oat/optimus/$1 [L]
 ```
 
-This will call all incoming to calls from `/alfresco/OpenContent/openannotate` to get mapped to `/oat/optimus`. Thus both the OpenContent and OAT servers can accept calls to `/alfresco/OpenContent/openannotate`. URL rewriting is no longer neccesary at the Proxy/Load Balancer level.
+This will cause all incoming to calls from `/alfresco/OpenContent/openannotate` to get mapped to `/oat/optimus`. Thus both the OpenContent and OAT servers can accept calls to `/alfresco/OpenContent/openannotate`. URL rewriting is no longer neccesary at the Proxy/Load Balancer level.
 
 If you are not on Tomcat 8+, setting up the Tuckey UrlRewriteFilter may be an option (https://tuckey.org/urlrewrite). Or you can setup an additional proxy on the OAT server. 
 
