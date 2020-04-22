@@ -10,11 +10,8 @@ Below is the example of the Apache ProxyPass/forwarding rule. IT IS IMPORTANT th
 
 ```
 #Proxy all requests for OAT
-ProxyPass /alfresco/OpenContent/openannotate/transform http://oat-servername:8080/oat/optimus/transform
-ProxyPassReverse /alfresco/OpenContent/openannotate/transform http://oat-servername:8080/oat/optimus/transform
-    
-ProxyPass /alfresco/OpenContent/openannotate/getThumbnails http://oat-servername:8080/oat/optimus/transformThumbnail
-ProxyPassReverse /alfresco/OpenContent/openannotate/getThumbnails http://oat-servername:8080/oat/optimus/transformThumbnail
+ProxyPass /alfresco/OpenContent/openannotate http://oat-servername:8080/oat/optimus
+ProxyPassReverse /alfresco/OpenContent/openannotate http://oat-servername:8080/oat/optimus
 ```
 
 Request from OA:
