@@ -37,7 +37,7 @@ On the OAT tomcat, add the following line to your `conf/server.xml` file:
 </Host>
 ```
 
-Then create a new `rewrite.config` file in your `conf\Catalina\localhost` directory. Create this directory if it does not yet exist. The file should contain:
+Then create a new `rewrite.config` file in your `conf/Catalina/localhost` directory. Create this directory if it does not yet exist. The file should contain:
 ```
 RewriteRule ^/alfresco/OpenContent/openannotate/(.*)$ /oat/optimus/$1 [L]
 ```
