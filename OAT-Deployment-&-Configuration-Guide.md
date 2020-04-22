@@ -22,7 +22,29 @@ Is proxied to:
 
 `/oat/optimus/transform?id=workspace://SpacesStore/82b15c11-b09a-4ab5-8b3a-058029296969&pageNum=3&resolution=64&lastModified=1560972048092&imageWidth=843&docWidth=612&docHeight=792&contentPath=/mnt/nas/alf_data/contentstore/2019/05/15/8/3/26/d38b7e22-816e-4bbd-b7ff-f9b164edcfee.bin`
 
+## Map calls between OpenContent and OAT
+Sometimes in may be benefitial to map the calls between OpenContent and OAT, so the same calls can be made to the OpenContent and OAT server. This can be accomplished on Tomcat 8+ through extra configuration, without having to install an additional proxy.
 
+On the OAT tomcat, add the following line to your `conf/server.xml` file:
+
+```
+...
+<Host name="localhost"  appBase="webapps" unpackWARs="true" autoDeploy="true">
+...
+    <!-- The following will alow native tomcat url rewriting -->
+    <Valve className="org.apache.catalina.valves.rewrite.RewriteValve" />
+...
+</Host>
+```
+
+Then create a new `rewrite.config` file in your `conf\Catalina\localhost` directory. Create this directory if it does not yet exist. The file should contain:
+```
+RewriteRule ^/alfresco/OpenContent/openannotate/(.*)$ /oat/optimus/$1 [L]
+```
+
+This will call all incoming to calls to `/alfresco/OpenContent/openannotate` to get mapped to `/oat/optimus`. Thus both the OpenContent and OAT servers can accept calls to `/alfresco/OpenContent/openannotate`. URL rewriting is no longer neccesary at the Proxy/Load Balancer level.
+
+If you are not on Tomcat 8+, setting up the Tuckey UrlRewriteFilter may be an option (https://tuckey.org/urlrewrite). Or you can setup an additional proxy on the OAT server. 
 
 # Configuration
 Your deployment must include an `application.properties`. See the included `application.properties.sample` included in the code a the path `oat.war\WEB-INF\classes\` for more information. 
