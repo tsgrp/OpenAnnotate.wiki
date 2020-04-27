@@ -1,4 +1,4 @@
-When installing and setting up OpenAnnotate, it's important to understand how configuration settings work.
+When installing and setting up Alfresco Enterprise Viewer, formerly OpenAnnotate, it's important to understand how configuration settings work.
 
 ### Spring Properties Files
 Spring loads properties files into the system in a specific order to allow overriding.  Properties are loaded in the following order (last wins):
@@ -13,7 +13,7 @@ Therefore, if you you want to override a default property, you should place the 
 Alternatively, to try and achieve environment agnostic wars , `openannotate-override-placeholders.properties` can be used.  This file is typically placed in `<TOMCAT_HOME>/shared/classes` folder, and will apply to all OpenAnnotate.war's in the tomcat.  Properties defined here can still be overridden by `override-placeholders.properties`, but if for example server urls are all that needs to be defined, these can be left in `openannotate-override-placeholders.properties`, allowing WARs to be promoted through various environments without needing to be re-built / configured.
 
 ## Default Properties
-The following are the configurable properties for OpenAnnotate:
+The following are the configurable properties for Alfresco Enterprise Viewer:
 
 #### serviceAccountUsername
 This is the service account username to use when logging in using the "stored" endpoint. The stored endpoint allows you to log in using the configured service account and provide a displayName to identify the user you are logging in for. **NOTE: This property must be overridden if you're using the "stored" endpoint.**
@@ -41,28 +41,28 @@ This URL is the URL to use in the invitation to collaborate email. If the `[docI
 Default Value: `http://localhost:8080/OpenAnnotate/viewer.htm?docId=[docId]&presenterMode=true&mode=readOnly`
 
 #### ocRestEndpointAddress
-This URL is the REST endpoint for the running instance of OpenContent. If OpenAnnotate is being used in a load balancing setup and the instances of OpenAnnotate and OpenContent are on the same server, this property should be the **non-load balanced url**, to ensure that the requests to OpenContent are always directed to the same OpenContent instance.
+This URL is the REST endpoint for the running instance of OpenContent. If Alfresco Enterprise Viewer is being used in a load balancing setup and the instances of Alfresco Enterprise Viewer and OpenContent are on the same server, this property should be the **non-load balanced url**, to ensure that the requests to OpenContent are always directed to the same OpenContent instance.
 
 Default Value: `http://localhost:8080/OpenContent/rest`
 
 #### clientRequestUrl
-The URL that client requests from OpenAnnotate to OpenContent should be made to. This generally will only be change if OpenContent has a different rest root, `/alfresco/OpenContent` for example used when OC is an Alfresco subsystem.
+The URL that client requests from Alfresco Enterprise Viewer to OpenContent should be made to. This generally will only be change if OpenContent has a different rest root, `/alfresco/OpenContent` for example used when OC is an Alfresco subsystem.
 
 Default Value: `/OpenContent/rest`
 
 #### collaborationEndpoint
-This URL is the endpoint on which the web socket server is listening for a connection. This should be used when OpenAnnotate is being run in collaboration mode. If collaboration mode is enabled but this property is not specified, collaboration mode will not work properly.
+This URL is the endpoint on which the web socket server is listening for a connection. This should be used when Alfresco Enterprise Viewer is being run in collaboration mode. If collaboration mode is enabled but this property is not specified, collaboration mode will not work properly.
 For load balanced setups, there should only be a single collaboration server. So this should point to the **single, non-load balanced url**.
 
 Default Value: `http://localhost:3000`
 
 #### collaborationModeEnabled
-This property represents whether or not OpenAnnotate is being run in collaboration mode to take advantage of features like real-time annotations and chat functionality.
+This property represents whether or not Alfresco Enterprise Viewer is being run in collaboration mode to take advantage of features like real-time annotations and chat functionality.
 
 Default Value: `false`
 
 #### forceNonModalNotifications
-This property represents whether or not OpenAnnotate will force non modal notifications.
+This property represents whether or not Alfresco Enterprise Viewer will force non modal notifications.
 
 Default Value: `true`
 
@@ -82,27 +82,27 @@ True if server annotations can be edited. Setting this to false prevents users f
 Default value: `true`
 
 #### sidebarDefaultOpen
-This property represents whether or not OpenAnnotate should start up with its sidebar (which contains other modules like summary, search and collaboration) showing.
+This property represents whether or not Alfresco Enterprise Viewer  should start up with its sidebar (which contains other modules like summary, search and collaboration) showing.
 
 Default Value: `true`
 
 #### helpUrl
-This URL points to a "help" website for using OpenAnnotate. **This is not recommended to be overriden.**
+This URL points to a "help" website for using Alfresco Enterprise Viewer. **This is not recommended to be overridden.**
 
 Default Value: `http://www.tsgrp.com/Open_Source/OpenAnnotate/open_annotate.jsp`
 
 #### printSummaryBaseType
-This is the base type to use when fetching the attributes for the print summary window. If the attributes specified are not attributes on this type, OpenAnnotate will fail to initialize properly.
+This is the base type to use when fetching the attributes for the print summary window. If the attributes specified are not attributes on this type, Alfresco Enterprise Viewer will fail to initialize properly.
 
 Default Value: `Document`
 
 #### oaLogoPath
-The path for the logo to display at the top left corner on the toolbar in the OpenAnnotate interface. Useful to override for different client logos. This path is relative to the `src/main/webapp` directory.
+The path for the logo to display at the top left corner on the toolbar in the Alfresco Enterprise Viewer interface. Useful to override for different client logos. This path is relative to the `src/main/webapp` directory.
 
 Default Value: `images/logos`
 
 #### oaIconPath
-The path for the icons to display in the OpenAnnotate interface. This path is relative to the `src/main/webapp` directory.
+The path for the icons to display in the Alfresco Enterprise Viewer interface. This path is relative to the `src/main/webapp` directory.
 
 Default Value: `images/icons`
 
@@ -161,7 +161,7 @@ The format to use when displaying dates in annotation dialog boxes. The formatti
 Default Value: `MM/DD/YYYY`
 
 #### enabledActions & Modes
-Configuring what Buttons / Actions appear in OpenAnnotate is a little more in-depth than the average config option.  See 
+Configuring what Buttons / Actions appear in Alfresco Enterprise Viewer is a little more in-depth than the average config option.  See 
 [Configuring OpenAnnotate Actions Buttons and Modes](https://github.com/tsgrp/OpenAnnotate/wiki/Configuring-OpenAnnotate-Actions-Buttons-and-Modes) for more details.
 
 #### quillEnabledButtons
@@ -186,20 +186,20 @@ Possible values include `redactInPlace`, `redactedAsCopy`, and `unredactedAsCopy
 Default Value: `redactInPlace`
 
 #### initialDrawingTool
-A comma separated list of drawing buttons that should be selected when OpenAnnotate loads.  The first valid button on the list will be selected when OpenAnnotate first loads.
+A comma separated list of drawing buttons that should be selected when Alfresco Enterprise Viewer loads.  The first valid button on the list will be selected when Alfresco Enterprise Viewer first loads.
 
 Default Value: `drawRedaction, signature, mouse`
 
 #### autosaveInterval
-The number of milliseconds OpenAnnotate will wait between each autosave.
+The number of milliseconds Alfresco Enterprise Viewer will wait between each autosave.
 
 * `0`: This tells OA to NOT autosave.
-* Any other positive integer: The number of milliseconds OpenAnnotate will wait between each autosave.  This should not be set to a number below 5000 - 10000 (five to ten seconds), as it could cause undefined behavior.
+* Any other positive integer: The number of milliseconds Alfresco Enterprise Viewer will wait between each autosave.  This should not be set to a number below 5000 - 10000 (five to ten seconds), as it could cause undefined behavior.
 
 Default Value: `60000`
 
 #### autosaveBeforeExit
-True if OpenAnnotate should automatically save before exiting, false otherwise. 
+True if Alfresco Enterprise Viewer should automatically save before exiting, false otherwise. 
 
 Default Value: `true`
 
@@ -214,17 +214,17 @@ This is the root directory on the server filesystem where the slide viewer "tile
 Default Value: `http://localhost:8080/OpenAnnotate/images/seadragon/`
 
 #### sessionCookieName
-The name of the session cookie which is used to track sticky sessions in load balanced environments.  For load balanced environments, sticky sessions are required to ensure OpenAnnotate always hits the correct correct OpenContent with all its internal requests.
+The name of the session cookie which is used to track sticky sessions in load balanced environments.  For load balanced environments, sticky sessions are required to ensure Alfresco Enterprise Viewer always hits the correct correct OpenContent with all its internal requests.
 
 Default Value: `JSESSIONID`
 
 #### checkServletRequestForSessionId
-True if we should check for the sessionId on the Servlet requests from OpenAnnotate's frontend and append it to the requests to OC, false otherwise.  This sessionId is used to maintain sticky sessions in load balanced environemnts.  If both this property and checkServletCookieForSessionId are both set, the sessionId set on the Servlet request will override any sessionId set on the cookie. 
+True if we should check for the sessionId on the Servlet requests from Alfresco Enterprise Viewer's frontend and append it to the requests to OC, false otherwise.  This sessionId is used to maintain sticky sessions in load balanced environment.  If both this property and checkServletCookieForSessionId are both set, the sessionId set on the Servlet request will override any sessionId set on the cookie. 
 
 Default Value: `true`
 
 #### checkServletCookieForSessionId
-True if we should check for the sessionId on a cookie and append it to the requests to OC, false otherwise.  This sessionId is used to maintain sticky sessions in load balanced environemnts.  If both this property and checkServletRequestForSessionId are both set, the sessionId set on the Servlet request will override any sessionId set on the cookie.   
+True if we should check for the sessionId on a cookie and append it to the requests to OC, false otherwise.  This sessionId is used to maintain sticky sessions in load balanced environment.  If both this property and checkServletRequestForSessionId are both set, the sessionId set on the Servlet request will override any sessionId set on the cookie.   
 
 Default Value: `true`
 
@@ -274,7 +274,7 @@ True if the comment box is enabled in the annotation dialog box, false otherwise
 Default value: `true`
 
 #### enablePicklist
-True if picklist features are enabled for OpenAnnotate, false otherwise.  If picklists are enabled, picklistUrl MUST have a parameter to work.
+True if picklist features are enabled for Alfresco Enterprise Viewer, false otherwise.  If picklists are enabled, picklistUrl MUST have a parameter to work.
 
 NOTE: Picklists are only used for annotation dialog boxes at this point in time.
 
@@ -291,7 +291,7 @@ True if the actions dropdown shown at small resolutions should reflected the cur
 Default value: 'true'
 
 #### asyncPicklist
-True if picklists used for OpenAnnotate are asynchronous, false otherwise.
+True if picklists used for Alfresco Enterprise Viewer are asynchronous, false otherwise.
 
 Default value: `false`
 
