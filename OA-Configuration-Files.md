@@ -144,8 +144,8 @@ Default Value: `fitWidth`
 #### numPreloadPages
 The number of pages to preload. Preloading works by making requests to fetch pages close to the current page the user is viewing in order to cache the image, which results in shorter load times when the page is changed. The allowed values are the following:
 
-* `0`: This tells OA to preload all the pages of the document
-* `-1`: This tells OA to not use preloading at all
+* `0`: This tells AEV to preload all the pages of the document
+* `-1`: This tells AEV to not use preloading at all
 * Any other positive integer: This integer specifies the total number of pages to preload - half will be pages forward from the current page and the other half will be behind the current page. **The configured value should therefore be a multiple of 2. Because the number of pages to preload is divided in half, specifying `1` and `2` accomplishes the same thing.** Once the number of preloaded pages equals the configured value, no more pages will be preloaded until the page is changed.
 
 Default Value: `10`
@@ -193,7 +193,7 @@ Default Value: `drawRedaction, signature, mouse`
 #### autosaveInterval
 The number of milliseconds Alfresco Enterprise Viewer will wait between each autosave.
 
-* `0`: This tells OA to NOT autosave.
+* `0`: This tells AEV to NOT autosave.
 * Any other positive integer: The number of milliseconds Alfresco Enterprise Viewer will wait between each autosave.  This should not be set to a number below 5000 - 10000 (five to ten seconds), as it could cause undefined behavior.
 
 Default Value: `60000`
@@ -421,7 +421,7 @@ Load annotations simultaneous with document info. Do not let the user into the d
 Default value: `false`
 
 #### displayAnnotationModifyDate
-Display an annotations modified date instead of its creation date throughout OA
+Display an annotations modified date instead of its creation date throughout AEV
 
 Default value: `false`
 
