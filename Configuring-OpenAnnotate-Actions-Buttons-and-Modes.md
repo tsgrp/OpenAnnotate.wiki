@@ -1,10 +1,10 @@
-## OpenAnnotate Action configuration for 2.6.5350+ versions.
+## Alfresco Enterprise Viewer Action configuration for 2.6.5350+ versions.
 
-As of OpenAnnotate 2.6.5350,  we've changed the way Buttons (now called Actions) in OpenAnnotate are configured to be cleaner and more flexible.  As of 2.6.5350 our configs have three major new features.  1) You can now configure what buttons should appear in each mode individually, as well as the order they appear in the toolbar, 2) You can add Action types to whitelist, rather than listing each button individually, and 3) You can configure where actions appear and what they look like  
+As of Alfresco Enterprise Viewer 2.6.5350,  we've changed the way Buttons (now called Actions) in Alfresco Enterprise Viewer, formerly OpenAnnotate, are configured to be cleaner and more flexible.  As of 2.6.5350 our configs have three major new features.  1) You can now configure what buttons should appear in each mode individually, as well as the order they appear in the toolbar, 2) You can add Action types to whitelist, rather than listing each button individually, and 3) You can configure where actions appear and what they look like  
 
 To accommodate individual configurations for each mode we now have more variables.
 
-### OA.ActionTypes
+### AEV.ActionTypes
 
 Enabled configurations by mode.  A supplemental whitelist for each mode, that determines what ADDITIONAL actions should be included for that mode:
 
@@ -58,11 +58,11 @@ Default Value: `(t:Navigation),(prevPage,nextPage, zoomIn,zoomOut,--isSmallScree
 
 Notice that in the values listed here, types are prefixed with "t:". For Actions simply use the action ID, for types use the type name, prefixed with "t:". See the full list and description of Action Types below, taken from baseAction.js:
 
-### OA.ActionTypes
+### AEV.ActionTypes
 
 ```
 /**
- * Action which change the mode OpenAnnotate is currently in.
+ * Action which change the mode Alfresco Enterprise Viewer is currently in.
  */
 MODE: "Mode", 
 ```
@@ -217,7 +217,7 @@ Actions that belong to this type: `redactSearchResults`
 
 ```
 /**
- * Actions that related to comparing the current document with another document within OpenAnnotate. 
+ * Actions that related to comparing the current document with another document within Alfresco Enterprise Viewer. 
  */
 COMPARE: "Compare",
 ```
@@ -233,7 +233,7 @@ Actions that belong to this type: `sectionPdfDocument`
 
 ```
 /**
- * Actions that refer the user to help or tutorials that show them how to use OpenAnnotate.
+ * Actions that refer the user to help or tutorials that show them how to use Alfresco Enterprise Viewer.
  */
 HELP: "Help"
 ```
@@ -260,7 +260,7 @@ Actions that belong to this type: `printAnnotatedPdf`.
 
 ## Configuring Toolbar/Action Groups
 
-The order and grouping of actions is controlled by enclosing each group of actions or types within parenthesis.  A comma separated list of these groups determines how the toolbar appears in OA.  The OA logo, load time, and color picker are currently not configurable and will always appear in set positions.  
+The order and grouping of actions is controlled by enclosing each group of actions or types within parenthesis.  A comma separated list of these groups determines how the toolbar appears in AEV.  The AEV logo, load time, and color picker are currently not configurable and will always appear in set positions.  
 
 Dropdowns are configured by adding dropdown specific properties within the group.  For example, the type `Download` can be set as a dropdown using the following: `d(t:Download,--dropdownLabel-Downloads,--dropdownIcon-download-alt)`. The 'd' surrounding the group configures it to be a dropdown. 
 
@@ -279,10 +279,10 @@ Example redaction mode configuration: `(t:Mode),(save,--showAtAllSizes),(mouse),
 Would result in four groups in the toolbar when using redaction mode, in the same order as they appear above.  The second group has one action (save) that will appear in all size modes.  
 ## Legacy Button Configuration
 
-Previous to OpenAnnotate, the button configuration was a simple Whitelist of the buttons that should be included for ALL modes.  Buttons can be added / remove by their id.
+Previous to Alfresco Enterprise Viewer, the button configuration was a simple Whitelist of the buttons that should be included for ALL modes.  Buttons can be added / remove by their id.
 
 #### enabledButtons
-This is the list of buttons that are enabled and will therefore appear on the OpenAnnotate toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled.
+This is the list of buttons that are enabled and will therefore appear on the Alfresco Enterprise Viewer toolbar for user interaction. To remove a button from the toolbar, remove it from the list of buttons in this property. The default is that all buttons are enabled.
 
 Default Value:
 
