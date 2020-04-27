@@ -1,6 +1,6 @@
-Is OpenAnnotate based on OpenAnnotation (http://www.openannotation.org/)?
+Is Alfresco Enterprise Viewer, formerly OpenAnnotate, based on OpenAnnotation (http://www.openannotation.org/)?
 
-* No, OpenAnnotate is based on the open Adobe XFDF standard for annotating PDFs (https://partners.adobe.com/public/developer/en/xml/XFDF_Spec_3.0.pdf)
+* No, Alfresco Enterprise Viewer is based on the open Adobe XFDF standard for annotating PDFs (https://partners.adobe.com/public/developer/en/xml/XFDF_Spec_3.0.pdf)
 
 Where are annotations stored?
 
@@ -8,10 +8,10 @@ Where are annotations stored?
 
 I use old versions of web browsers. Is it compatible?
 
-* The front end utilizes jQuery and Dojo. Previous versions of OpenAnnotate support all the way back to IE6. Contact TSG with questions if you need OpenAnnotate for these legacy browsers.
+* The front end utilizes jQuery and Dojo. Previous versions of Alfresco Enterprise Viewer support all the way back to IE6. Contact TSG with questions if you need Alfresco Enterprise Viewer for these legacy browsers.
 
-Does OpenAnnotate allow concurrent access to annotate the same document by several users?
-* OpenAnnotate allows any number of users to concurrently annotate a document since each users' annotations are stored as separate objects.
+Does Alfresco Enterprise Viewer allow concurrent access to annotate the same document by several users?
+* Alfresco Enterprise Viewer allows any number of users to concurrently annotate a document since each users' annotations are stored as separate objects.
 
-How does OpenAnnotate scale for large deployments?
-* OpenAnnotate easily scales to multiple instances with load balancing to allow scaling to any number of users.
+How does Alfresco Enterprise Viewer scale for large deployments?
+* Alfresco Enterprise Viewer easily scales to multiple instances with load balancing to allow scaling to any number of users.
