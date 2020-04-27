@@ -1,7 +1,7 @@
 # Enabling OAT
 
 ## Configure OpenContent to Pass the contentPath
-OAT is enabled by setting up a property in OpenContent that tells OC to pass back the contentPath of the file on the getDocumentInfo call that OA makes. The property in OpenContent to enable is `annotation.useContentFilepathForTransformations=true`. Once that property is enabled, the OA frontend has access to the contentPath since it will be returned in the getDocumentInfo call (ex: `/mnt/nas/alf_data/contentstore/2019/05/15/8/3/26/d38b7e22-816e-4bbd-b7ff-f9b164edcfee.bin)`. 
+OAT is enabled by setting up a property in OpenContent that tells OC to pass back the contentPath of the file on the getDocumentInfo call that Alfresco Enterprise Viewer, formerly OpenAnnotate, makes. The property in OpenContent to enable is `annotation.useContentFilepathForTransformations=true`. Once that property is enabled, the AEV frontend has access to the contentPath since it will be returned in the getDocumentInfo call (ex: `/mnt/nas/alf_data/contentstore/2019/05/15/8/3/26/d38b7e22-816e-4bbd-b7ff-f9b164edcfee.bin)`. 
 
 ## Proxy calls to go to OAT
 Once `useContentFilepathForTransformations` is enabled, the next step is to tell Apache that you are going to proxy calls that would be going to `/OpenContent/openannotate/transform?` before, but should now send the calls to OAT instead.
@@ -14,7 +14,7 @@ ProxyPass /alfresco/OpenContent/openannotate http://oat-servername:8080/oat/opti
 ProxyPassReverse /alfresco/OpenContent/openannotate http://oat-servername:8080/oat/optimus
 ```
 
-Request from OA:
+Request from AEV:
 
 `/OpenContent/openannotate/transform?id=workspace://SpacesStore/82b15c11-b09a-4ab5-8b3a-058029296969&pageNum=3&resolution=64&lastModified=1560972048092&imageWidth=843&docWidth=612&docHeight=792&contentPath=/mnt/nas/alf_data/contentstore/2019/05/15/8/3/26/d38b7e22-816e-4bbd-b7ff-f9b164edcfee.bin`
 
