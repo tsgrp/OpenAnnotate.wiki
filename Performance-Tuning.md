@@ -1,4 +1,4 @@
-OpenAnnotate depends on OpenContent for a ton of back end functionality. The most "time consuming" parts of OpenAnnotate that are generally tuned are:
+Alfresco Enterprise Viewer depends on OpenContent for a ton of back end functionality. The most "time consuming" parts of Alfresco Enterprise Viewer that are generally tuned are:
 
 ## Ehcache
 
@@ -31,6 +31,6 @@ Every page of a document is transformed using either Ghostscript or MuPDF, so an
 - Use an SSD for your temporary directories
 - Even better, leverage a RAM Disk/[tempfs](https://en.wikipedia.org/wiki/Tmpfs) like `/dev/shm` as that is WAY faster than even an SSD
 
-## OpenAnnotate Performance
-OpenAnnotate has a configuration to toggle if a "low-res" and a "high-res" image are requested for a page. Toggle the below property to make there be less load on the system and only load the high-resolution rather than both. There are times that the high-res call could complete before the other call if the system is really bogged down, so the less load that can be triggered in general has been found to have a positive impact at peak usage.
+## Alfresco Enterprise Viewer Performance
+Alfresco Enterprise Viewer has a configuration to toggle if a "low-res" and a "high-res" image are requested for a page. Toggle the below property to make there be less load on the system and only load the high-resolution rather than both. There are times that the high-res call could complete before the other call if the system is really bogged down, so the less load that can be triggered in general has been found to have a positive impact at peak usage.
 ```progressiveReloadSteps=0```
