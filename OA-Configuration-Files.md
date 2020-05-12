@@ -439,3 +439,18 @@ Default value: `false`
 Whether or not to save sections as bookmarks. Overriding this to false will ONLY save the page reordering and rotating when done sectioning.
 
 Default value: `true`
+
+#### enablePageObfuscation
+Whether or not OpenContent should Obfuscate pages when transforming them. This is to prevent users from viewing a secure document through the network calls
+
+Default value: `false`
+
+#### enableSecureViewingOverlay
+Whether or not we should apply the secure viewing overlay to pages when viewing them. This overlay will show the display name of the user viewing. Displays on the document the current username and the Date when they were viewing it
+
+Default value: `false`
+
+#### enableAEVTOverlays
+Whether or not to enable functionality for AEVT (Optimus Transformations) overlays. Defaulting to false no functionality added. When true, additional parameters are passed on the MAV and sent on the transform and getThumbnails requests providing necessary properties to OpenOverlay.
+
+Default value: `false`
