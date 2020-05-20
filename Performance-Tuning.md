@@ -25,6 +25,42 @@ Some General places to look to improve your specific production environment are 
 	</cache>
 ```
 
+Optionally, in the case of "single view" usage of document, local storage can be disabled entirely. See below XML for suggested configuration:
+```
+<ehcache xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:noNamespaceSchemaLocation="../config/ehcache.xsd"
+    maxBytesLocalHeap="3g">
+
+    <!-- where to store the files written to disk on overflow -->
+    <diskStore path="java.io.tmpdir"/>
+    
+    <!-- cache for the content of our objects -->
+    <cache name="oc-content"
+        maxBytesLocalHeap="1g"
+        eternal="true"
+        memoryStoreEvictionPolicy="LRU">
+        <persistence strategy="none" />
+    </cache>
+    
+    <!-- cache for the page transformations from PDFs to PNG for our objects -->
+    <cache name="oc-pages"
+        maxBytesLocalHeap="1g"
+        eternal="true"
+        memoryStoreEvictionPolicy="LRU">
+        <persistence strategy="none" />
+    </cache>
+        
+    <!-- cache for the overlays of our objects -->
+    <cache name="oc-document-overlays"
+        maxBytesLocalHeap="1g"
+        eternal="true"
+        memoryStoreEvictionPolicy="LRU">
+        <persistence strategy="none" />
+    </cache>
+            
+</ehcache>
+```
+
 ## Ghostscript / MuPDF
 Every page of a document is transformed using either Ghostscript or MuPDF, so anything that can be done to improve the performance of this process will help.
 
