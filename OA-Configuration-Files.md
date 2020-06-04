@@ -172,7 +172,7 @@ Default Value: `bold,italic`
 #### leftSidebarModules
 A comma separated list of views to be enabled in the left sidebar.
 
-Default Value: `bookmarks,attachedDocs,thumbnails`,`sections`
+Default Value: `bookmarks,attachedDocs,thumbnails,sections,documentList`
 
 #### rightSidebarModules
 A comma separated list of views to be enabled in the right sidebar.
