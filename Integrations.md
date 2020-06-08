@@ -2,10 +2,10 @@
 * Authentication
    * [Normal Login](#normal-login)
 
-**Normal Login**
+### Normal Login
 
 * **URL**  
-`/claim`  
+`/login.htm`  
 * **Method**  
 `POST`  
 * **Form Data Parameters**   
@@ -15,27 +15,26 @@
 **Optional**   
 `docbase`: {String} the docbase to log in to.   
 `docId`: {String} the document id that should be passed to viewer.htm after a successful log in   
-`docIdList`: {String} a list of document ids (comma seperated) to attach to the viewer.htm after a successful login.   
+`docIdList`: {String} a list of document ids (comma separated) to attach to the viewer.htm after a successful login.   
 `parentId`: {String} the parent id of the document to view in the viewer.htm after a successful login.   
-`mode`: the mode that AEV should open into. Either `openviewer,pageSelect,readOnly,edit,signature,annotation,redact` or `false` (default) for unspecified (which will launch the viewer in annotation mode).   
-`redactionMode`: {Boolean} set to true if we are redacting the document as a copy (defaulted to false).   
-`useLocalStorageForRedaction`: {Boolean} set to true if we should saved the unredacted document id and redacted document id in the local storage. `redactionMode` must be set to true for this to be used. (defaulted to false).   
+`mode`: {String} the mode that AEV should open into. Either **openviewer, pageSelect, readOnly, edit, signature, annotation, redact** or **false** (default) for unspecified (which will launch the viewer in annotation mode).   
+`redactionMode`: {Boolean} set to **true** if we are redacting the document as a copy (defaulted to **false**).   
+`useLocalStorageForRedaction`: {Boolean} set to **true** if we should saved the unredacted document id and redacted document id in the local storage. `redactionMode` must be set to **true** for this to be used. (defaulted to **false**).   
 `pageSelectButtonLabel`: {String} what the button label will be named in the currently selected pages notification in pageSelectMode.   
 `pageSelectEventName`: {String} the name of the event that will happen when the currently selected pages notification button is clicked.   
-`emptyPageSelectionValid`: {Boolean} set to true if it is valid to select no pages (defaulted to false).   
+`emptyPageSelectionValid`: {Boolean} set to **true** if it is valid to select no pages (defaulted to **false**).   
 `startupSearch`: {String} the search term that the user wants to search on when first loading the document.   
 `currentPage`: {Integer} the page that the user should be jumped to when they first open the document.   
 `viewerTitle`: {String} the title that the viewer page will display after successful login.   
 `viewerMessage`: {String} a message that the viewer page will display after successful login.   
-`redirectedToOV`: {Boolean} set to true if the user is being redirected to OpenViewer because of permissions (defaulted to false).
+`redirectedToOV`: {Boolean} set to **true** if the user is being redirected to OpenViewer because of permissions (defaulted to **false**).
 * **Success Response**
    * Code: 200
-   * User will be routed to the `viewer.htm` page within AEV.
+   * User will be routed to the viewer.htm page within AEV.
 * **Sample Call**   
 Expected Result - the admin will login successfully and be redirected to the AEV viewer with the document supplied as the `docId` parameter open to page 5 and with 3 documents showing in the document list sidebar.
 > https://domain.com/OpenAnnotate/login.htm   
-**Body**   
-form-data   
+**Form-data body**   
 `username`: admin   
 `password`: admin   
 `docId`: workspace://SpacesStore/c47ef310-e731-427c-afc0-af8821c40890   
