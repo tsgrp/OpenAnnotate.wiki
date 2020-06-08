@@ -56,6 +56,8 @@ The guides below offer details on how to install Alfresco Enterprise Viewer into
 
 [Localization](https://github.com/tsgrp/OpenAnnotate/wiki/Localizaton)
 
+[[Integrations]]
+
 ## FAQ
 
 [[FAQ]]
