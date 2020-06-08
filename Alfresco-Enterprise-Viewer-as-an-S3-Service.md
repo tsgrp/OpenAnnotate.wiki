@@ -21,6 +21,7 @@ Include the following properties in the `override-placeholder.properties` file f
 Within the same file as above we will need to configure the ldap integration so that we can ping off the internal TSG ldap for user logins. If this is for a client build, these will need to be changed. Fill out the following properties in the override-placeholder.properties file. Both of the properties will need to be encoded and use the @{username} format. 
 
 `ldap.adminUserName= This is the username for the admin user. If you are developing locally, this can just be your encoded username.`
+
 `ldap.adminPassword= This is the password for the admin user. If you are developing locally, this can just be your encoded username.`
 
 ## Build
