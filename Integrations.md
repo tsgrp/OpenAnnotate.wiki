@@ -28,6 +28,22 @@
 `viewerTitle`: {String} the title that the viewer page will display after successful login.   
 `viewerMessage`: {String} a message that the viewer page will display after successful login.   
 `redirectedToOV`: {Boolean} set to true if the user is being redirected to OpenViewer because of permissions (defaulted to false).
+* **Data Parameters**   
+None   
+* **Success Response**
+   * Code: 200
+   * User will be routed to the `viewer.htm` page within AEV.
+* **Sample Call**   
+Expected Result - the admin will login successfully and be redirected to the AEV viewer with the document supplied as the `docId` parameter open to page 5 and with 3 documents showing in the document list sidebar.
+> https://domain.com/OpenAnnotate/login.htm   
+**Body**   
+form-data   
+`username`: admin   
+`password`: admin   
+`docId`: workspace://SpacesStore/c47ef310-e731-427c-afc0-af8821c40890   
+`docIdList`: workspace://SpacesStore/64e76092-4b32-4291-aa78-7b6ede902bab,workspace://SpacesStore/5d09828e-7efd-4387-8a44-0c83c8fb8a0f,workspace://SpacesStore/97a859af-4b38-479e-bbc5-5f945a8e551   
+`currentPage`: 5
+  
 
 
 
