@@ -8,7 +8,7 @@
 `/claim`  
 * **Method**  
 `POST`  
-* **URL Parameters**   
+* **Form Data Parameters**   
 **Required:**   
 `username`: the username to use for logging in   
 `password`: the password to use for logging in (not encrypted)   
@@ -41,12 +41,6 @@ form-data
 `docId`: workspace://SpacesStore/c47ef310-e731-427c-afc0-af8821c40890   
 `docIdList`: workspace://SpacesStore/64e76092-4b32-4291-aa78-7b6ede902bab,workspace://SpacesStore/5d09828e-7efd-4387-8a44-0c83c8fb8a0f,workspace://SpacesStore/97a859af-4b38-479e-bbc5-5f945a8e551   
 `currentPage`: 5
-  
-
-
-
-
-
 
 ## Features:
 * [Document List Sidebar View](#document-list-sidebar-view)
@@ -67,9 +61,10 @@ Document ID List Parameter (Documentum):
 
 `docIdList=090130da806908e9,090130da806908e2,090130da806908e5`
 
-Full request:
+Full request:  
+> `https://domain.com/OpenAnnotate/viewer.htm?docId=workspace://SpacesStore/fbe65690-62b2-4275-8655-f9f08778c12a&username=admin&docIdList=workspace://SpacesStore/d7de806c-9aa6-4b14-8ff2-95b902d33d5d,workspace://SpacesStore/0ed0e588-8c70-42ad-8e77-2211e4bdd9ce,workspace://SpacesStore/0f39c66d-f414-4a06-861e-c91a3ff12335`   
 
-`http://localhost:8082/OpenAnnotate/viewer.htm?docId=workspace://SpacesStore/fbe65690-62b2-4275-8655-f9f08778c12a&username=admin&docIdList=workspace://SpacesStore/d7de806c-9aa6-4b14-8ff2-95b902d33d5d,workspace://SpacesStore/0ed0e588-8c70-42ad-8e77-2211e4bdd9ce,workspace://SpacesStore/0f39c66d-f414-4a06-861e-c91a3ff12335`
+Expected Result: the admin will be redirected to the AEV viewer with the document supplied as the `docId` parameter and with 3 documents showing in the document list sidebar. 
 
 **Configurations**
 
