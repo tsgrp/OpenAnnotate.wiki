@@ -23,8 +23,11 @@
 `pageSelectButtonLabel`: {String} what the button label will be named in the currently selected pages notification in pageSelectMode.   
 `pageSelectEventName`: {String} the name of the event that will happen when the currently selected pages notification button is clicked.   
 `emptyPageSelectionValid`: {Boolean} set to true if it is valid to select no pages (defaulted to false).   
-`startupSearch`: {String} the search term that the user wants to search on when first loading the document.
-`currentPage`: {Integer} the page that the user should be jumped to when they first open the document.
+`startupSearch`: {String} the search term that the user wants to search on when first loading the document.   
+`currentPage`: {Integer} the page that the user should be jumped to when they first open the document.   
+`viewerTitle`: {String} the title that the viewer page will display after successful login.   
+`viewerMessage`: {String} a message that the viewer page will display after successful login.   
+`redirectedToOV`: {Boolean} set to true if the user is being redirected to OpenViewer because of permissions (defaulted to false).
 
 
 
