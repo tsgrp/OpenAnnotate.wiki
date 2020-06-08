@@ -3,6 +3,7 @@ Prior to building, you will need to make an overlay in this project with a `/com
 
 ## Overlay Configuration
 Within the `build-{computerName}.properties` file, add a property called overlay and set it to your computer's name.
+
 `overlay={computerName}`
 
 ## S3 Configuration
