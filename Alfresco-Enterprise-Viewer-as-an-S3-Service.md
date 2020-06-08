@@ -4,6 +4,8 @@ Prior to building, you will need to make an overlay in the `ocms-demo-s3` projec
 
 `overlay={computerName}`
 
+`ocms-demo-s3 - OC project that you will be building`
+
 ## S3 Configuration
 Include the following properties in the `override-placeholder.properties` file for the S3 integration. These properties are given to you when you create your s3 user for the first time and can not be retreived after the initial creation. You can recreate new keys for use, but safely save these access keys somewhere.
 
@@ -25,3 +27,5 @@ Within the same file as above we will need to configure the ldap integration so 
 
 ## Build
 With this new overlay, build an OpenContent.war using the command `gradle clean build war`. This will build a war at `/build/libs/OpenContent.war`. Put this war in your local tomcat with an OpenAnnotate.war and start your tomcat. Once your tomcat has started hit `http://localhost:8080/OpenAnnotate/login/login.htm` and you will be prompted to log in. Use your ldap login and the full key of the document that you wish to view. The key of any object can be found by clicking on the object and looking at it's properties.
+
+`gradle clean build war - build command for the OpenContent.war`
