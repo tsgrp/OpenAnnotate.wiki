@@ -28,8 +28,6 @@
 `viewerTitle`: {String} the title that the viewer page will display after successful login.   
 `viewerMessage`: {String} a message that the viewer page will display after successful login.   
 `redirectedToOV`: {Boolean} set to true if the user is being redirected to OpenViewer because of permissions (defaulted to false).
-* **Data Parameters**   
-None   
 * **Success Response**
    * Code: 200
    * User will be routed to the `viewer.htm` page within AEV.
