@@ -1,8 +1,6 @@
 # S3 Implementation
-Prior to building, you will need to make an overlay in this project with a `/computerName/classes/override-placeholder.properties` file. Also, create a `build-{computerName}.properties` file in the project directory.
-
 ## Overlay Configuration
-Within the `build-{computerName}.properties` file, add a property called overlay and set it to your computer's name.
+Prior to building, you will need to make an overlay in this project with a `/computerName/classes/override-placeholder.properties` file. Also, create a `build-{computerName}.properties` file in the project directory. Within the `build-{computerName}.properties` file, add a property called overlay and set it to your computer's name.
 
 `overlay={computerName}`
 
