@@ -1,8 +1,42 @@
-# Features:
-* [Document List Sidebar View](#document-list-sidebar-view)
-## Document List Sidebar View:
+## REST API
+* Authentication
+   * [Normal Login](#normal-login)
 
-### Overview
+**Normal Login**
+
+* **URL**  
+`/claim`  
+* **Method**  
+`POST`  
+* **URL Parameters**   
+**Required:**   
+`username`: the username to use for logging in   
+`password`: the password to use for logging in (not encrypted)   
+**Optional**   
+`docbase`: {String} the docbase to log in to.   
+`docId`: {String} the document id that should be passed to viewer.htm after a successful log in   
+`docIdList`: {String} a list of document ids (comma seperated) to attach to the viewer.htm after a successful login.   
+`parentId`: {String} the parent id of the document to view in the viewer.htm after a successful login.   
+`mode`: the mode that AEV should open into. Either `openviewer,pageSelect,readOnly,edit,signature,annotation,redact` or `false` (default) for unspecified (which will launch the viewer in annotation mode).   
+`redactionMode`: {Boolean} set to true if we are redacting the document as a copy (defaulted to false).   
+`useLocalStorageForRedaction`: {Boolean} set to true if we should saved the unredacted document id and redacted document id in the local storage. `redactionMode` must be set to true for this to be used. (defaulted to false).   
+`pageSelectButtonLabel`: {String} what the button label will be named in the currently selected pages notification in pageSelectMode.   
+`pageSelectEventName`: {String} the name of the event that will happen when the currently selected pages notification button is clicked.   
+`emptyPageSelectionValid`: {Boolean} set to true if it is valid to select no pages (defaulted to false).   
+`startupSearch`: {String} the search term that the user wants to search on when first loading the document.
+`currentPage`: {Integer} the page that the user should be jumped to when they first open the document.
+
+
+
+
+
+
+## Features:
+* [Document List Sidebar View](#document-list-sidebar-view)
+### Document List Sidebar View 
+
+
+**Overview**
 
 The purpose of this feature is to allow a user to easily navigate between documents in AEV by displaying a list of documents in a sidebar tab. In order for this tab to show up, the `viewer.htm` request must contain the `docIdList` parameter with a comma separated list of document ids.
 
@@ -20,7 +54,8 @@ Full request:
 
 `http://localhost:8082/OpenAnnotate/viewer.htm?docId=workspace://SpacesStore/fbe65690-62b2-4275-8655-f9f08778c12a&username=admin&docIdList=workspace://SpacesStore/d7de806c-9aa6-4b14-8ff2-95b902d33d5d,workspace://SpacesStore/0ed0e588-8c70-42ad-8e77-2211e4bdd9ce,workspace://SpacesStore/0f39c66d-f414-4a06-861e-c91a3ff12335`
 
-### Configurations
+**Configurations**
+
 **Sidebar**
 
 By default, the document list view is enabled in the left sidebar. This can be changed by adding/removing `documentList` from the `leftSidebarModules` or `rightSidebarModules` in the `defaults.properties` file.
