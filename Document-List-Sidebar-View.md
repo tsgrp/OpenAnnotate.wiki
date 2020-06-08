@@ -11,5 +11,5 @@ The purpose of this feature is to allow a user to easily navigate between docume
 ### Sidebar
 By default, the document list view is enabled in the left sidebar. This can be changed by adding/removing `documentList` from the `leftSidebarModules` or `rightSidebarModules` in the `defaults.properties` file.
 
-## Popup Notification
+### Popup Notification
 When one or more invalid document ids have been passed in (causing the call to `/openContentObjects` to fail), a popup notification will be displayed in the bottom right-hand corner of the viewer by default. This can be changed by adding/removing `displayDocumentListFailed` from the `enabledPopupNotifications` configurable in the `default.properties` file.
