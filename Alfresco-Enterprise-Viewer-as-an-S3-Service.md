@@ -9,8 +9,11 @@ Within the `build-{computerName}.properties` file, add a property called overlay
 Include the following properties in the `override-placeholder.properties` file for the S3 integration. These properties are given to you when you create your s3 user for the first time and can not be retreived after the initial creation. You can recreate new keys for use, but safely save these access keys somewhere.
 
 `aws.region= This will set the aws region you are working within.`
+
 `aws.accessKey= For development, use your access key from s3 for this. For client related builds, use their admin access key.`
+
 `aws.secretAccessKey= For development, use your secret access key from s3 for this. For client related builds, use their admin secret access key.`
+
 `aws.s3.bucket.name= This is the bucket in S3 that you will be using. Currently functionality does not let you change the bucket you are viewing documents in within the application itself.`
 
 
