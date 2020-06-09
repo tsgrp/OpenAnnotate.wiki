@@ -3,8 +3,8 @@
    * [Normal Login](#normal-login)
    * [External Login](#external-login)
 
-### Normal Login
-
+### Normal Login   
+Endpoint to perform a log in operation using the provided parameters. Redirects to viewer.htm after successful authentication.
 * **URL**  
 `/login.htm`  
 * **Method**  
@@ -45,15 +45,14 @@ Expected Result - the admin will login successfully and be redirected to the AEV
 ***
 
 ### External Login
-
+Endpoint to login from an external source. The endpoint expects a valid ticket to be provided. If a valid ticket is not provided, the user will be redirected to the login screen to generate a new, valid ticket.
 * **URL**  
 `/login/external*`  
 * **Method**  
 `GET`  
 * **Required Parameters**
-   * None
-* **Optional Parameters**
    * `ticket` : {String} Ticket from the current session.
+* **Optional Parameters**
    * `username`: {String} the username to use for logging in
    * `docbase`: {String} the docbase to log in to.
    * `docId`: {String} the document id that should be passed to viewer.htm after a successful log in
