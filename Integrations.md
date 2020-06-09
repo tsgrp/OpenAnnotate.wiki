@@ -45,15 +45,15 @@ Expected Result - the admin will login successfully and be redirected to the AEV
 ***
 
 ### External Login
-Endpoint to login from an external source. The endpoint expects a valid ticket to be provided. If a valid ticket is not provided, the user will be redirected to the login screen to generate a new, valid ticket.
+Endpoint to login from an external source with a username. The endpoint expects a valid ticket to be provided. If a valid ticket is not provided, the user will be redirected to the login screen to generate a new, valid ticket.
 * **URL**  
 `/login/external*`  
 * **Method**  
 `GET`  
 * **Required Parameters**
    * `ticket` : {String} Ticket from the current session.
-* **Optional Parameters**
    * `username`: {String} the username to use for logging in
+* **Optional Parameters**
    * `docbase`: {String} the docbase to log in to.
    * `docId`: {String} the document id that should be passed to viewer.htm after a successful log in
    * `docIdList`: {String} a list of document ids (comma separated) to attach to the viewer.htm after a successful login 
@@ -73,8 +73,8 @@ Endpoint to login from an external source. The endpoint expects a valid ticket t
    * Code: 200
    * User will be routed to the viewer.htm page within AEV.
 * **Sample Call**   
-Expected Result - the user will be successfully authenticated and be redirected to the AEV viewer with the document supplied as the `docId` parameter open.
-> https://domain.com/OpenAnnotate/login/external?ticket=TICKET_6dd55060d45cc05957b16da3becd9938f9414b9e&docId=workspace://SpacesStore/c47ef310-e731-427c-afc0-af8821c40890
+Expected Result - the admin will be successfully authenticated and be redirected to the AEV viewer with the document supplied as the `docId` parameter open.
+> https://domain.com/OpenAnnotate/login/external?username=admin&ticket=TICKET_6dd55060d45cc05957b16da3becd9938f9414b9e&docId=workspace://SpacesStore/c47ef310-e731-427c-afc0-af8821c40890
 
 
 
