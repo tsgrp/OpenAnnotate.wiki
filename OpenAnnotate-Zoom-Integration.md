@@ -43,6 +43,6 @@ NOTE: What you have is a free subscription to ngrok, you are limited to a certai
 You will need to import the SSL certificate into the truststore of the Java that is running OpenContent
 1. Get your SSL certificate. The is the same certificate you have pointed your Collaboration Server at in the collaborationConfig.js file.
 2. Find Java home for the Java which is running OpenContent.
-3. Find the truststore for this Java. If this is a JDK it should be at "JAVA_HOME/jre/lib/security/cacerts", if it is a JRE it should be at "JAVA_HOME/lib/security/cacerts".
+3. Find the truststore for this Java. If this is a JDK the default should be at "JAVA_HOME/jre/lib/security/cacerts", if it is a JRE the default should be at "JAVA_HOME/lib/security/cacerts".
 4. Import the certficate into the truststore using "JAVA_HOME/bin/keytool" -import -trustcacerts -alias collaborationServerCertificate -file theCollaborationServerCertificate.cer -keystore "TRUSTSTORE_LOCATION"
     * The default password for the truststore is "changeit"
