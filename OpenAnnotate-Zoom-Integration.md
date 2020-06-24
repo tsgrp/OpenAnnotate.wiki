@@ -1,0 +1,43 @@
+# Setting up the Zoom Integration
+
+### NOTE: If you are doing this for a client, the app must be made by the zoom admin that has all the users added to their zoom account. For local development you may just create one on your zoom account
+
+### Creating a zoom Application
+1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
+2. Pull open the dropdown that says Develop and click build app - select the OAuth for the app type
+3. Name it whatever you would like, make it an account-level app and do not publish to the Marketplace
+4. Now your app has been created. A few items to note here on the first page:
+     * You will need the clientID and Client Secret Key to use as injectables in OC and AEV. Then you will also need to fill out the redirect URL and whitelist URL with the url of the path to the your OpenContent plus the zoom endpoint name. Ex: http://localhost:8080/OpenContent/rest/annotation/zoomAuth
+5. Under the scopes section of the app setup, you will want to add the following scopes:
+    * meeting:write:admin
+    * user:write:admin
+6. Now for injectables, in OA there are two properties we need to set:
+    * zoomClientId = {Client ID From Zoom App}
+    * fullyQualifiedClientUrl = {OC Rest URL} ex: http://localhost:8080/OpenContent/rest
+7. For OC we have 4 properties to set:
+    * zoom.redirectURL = {URL to redirect to with the zoom code} - this should be the zoomAuth endpoint ex: http://localhost:8080/OpenContent/rest/annotation/zoomAuth
+    * zoom.clientID = {zoom client ID from app}
+    * zoom.clientKey = {zooom client key from app}
+    * annotation.collabEndpoint = {collaboration endpoint to write to with joinURL}
+
+NOTE: If your collab endpoint is on https, there are extra steps you will need to perform that are detailed below
+
+# Making the action visible in OpenAnnotate
+
+You will need to override the enabledAnnotationActions property to make the zoom call action appear. Copy the enabledAnnotationActions property from the defaults.properties file into your override file. Now update the property where it says toggleChat to say t:Collaboration
+
+# Set up for local testing
+
+NOTE: You will need ngrok as you need to make your server available to zoom to hit
+
+1. Download ngrok: https://ngrok.com/, and once you have it downloaded and placed in the spot you like, open a command prompt where the ngrok.exe file is and run ngrok http 8080. Open another command prompt where the ngrok.exe file is and run ngrok http 3000
+2. Update properties in OA, to use the ngrok URL from the call with 8080 instead of localhost or whatever you may have there
+3. Also make sure to update your collab endpoint with the ngrok URL you get from the call with 3000
+4. Repeat steps 3 and 4 with the zoom properties in OC to make sure they are using ngrok provided URLs as the server name
+
+NOTE: What you have is a free subscription to ngrok, you are limited to a certain amount of network calls a minute. If you hit too many calls while loading a doc, just wait a minute and try to load it again
+
+# What to do if my collaboration endpoint is on https?
+
+
+
