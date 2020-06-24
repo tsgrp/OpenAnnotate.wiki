@@ -48,4 +48,4 @@ You will need to import the SSL certificate into the truststore of the Java that
     * If this is a JDK the default should be at `{JAVA_HOME}/jre/lib/security/cacerts`, if it is a JRE the default should be at `{JAVA_HOME}/lib/security/cacerts`
 4. Import the certficate into the truststore using the java keytool command line tool
     * `{JAVA_HOME}/bin/keytool -import -trustcacerts -alias collaborationServerCertificate -file {THE_CERTIFICATE}.cer -keystore {TRUSTSTORE_LOCATION}`
-    * The default password for the truststore is `changeit`
+    * The default password for the truststore should be `changeit`
