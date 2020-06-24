@@ -7,15 +7,17 @@
 2. Pull open the dropdown that says Develop and click build app - select the OAuth for the app type
 3. Name it whatever you would like, make it an account-level app and do not publish to the Marketplace
 4. Now your app has been created. A few items to note here on the first page:
-     * You will need the clientID and Client Secret Key to use as injectables in OC and AEV. Then you will also need to fill out the redirect URL and whitelist URL with the url of the path to the your OpenContent plus the zoom endpoint name. Ex: http://localhost:8080/OpenContent/rest/annotation/zoomAuth
+     * You will need the clientID and Client Secret Key to use as injectables in OC and AEV. Then you will also need to fill out the redirect URL and whitelist URL with the url of the path to the your OpenContent plus the zoom endpoint name. 
+`Ex: http://localhost:8080/alfresco/OpenContent/annotation/zoomAuth`
 5. Under the scopes section of the app setup, you will want to add the following scopes:
     * meeting:write:admin
     * user:write:admin
 6. Now for injectables, in OA there are two properties we need to set:
     * zoomClientId = {Client ID From Zoom App}
-    * fullyQualifiedClientUrl = {OC Rest URL} ex: http://localhost:8080/OpenContent/rest
+    * fullyQualifiedClientUrl = {OC Rest URL} `ex: http://localhost:8080/alfresco/OpenContent`
 7. For OC we have 4 properties to set:
-    * zoom.redirectURL = {URL to redirect to with the zoom code} - this should be the zoomAuth endpoint ex: http://localhost:8080/OpenContent/rest/annotation/zoomAuth
+    * zoom.redirectURL = {URL to redirect to with the zoom code} - this should be the zoomAuth endpoint 
+`ex: http://localhost:8080/alfresco/OpenContent/annotation/zoomAuth`
     * zoom.clientID = {zoom client ID from app}
     * zoom.clientKey = {zooom client key from app}
     * annotation.collabEndpoint = {collaboration endpoint to write to with joinURL}
