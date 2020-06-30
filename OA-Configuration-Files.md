@@ -454,3 +454,18 @@ Default value: `false`
 Whether or not to enable functionality for AEVT (Optimus Transformations) overlays. Defaulting to false no functionality added. When true, additional parameters are passed on the MAV and sent on the transform and getThumbnails requests providing necessary properties to OpenOverlay.
 
 Default value: `false`
+
+#### zoomClientID
+Client ID property for sending off a zoom authorization call that will eventually send off a request that creates a meeting. Defaulting to nothing as you will need to create a zoom app to get this value and use this feature
+
+Default value: ``
+
+#### aevChatAuthor
+The chat author name that will be posting in the chat from OpenContent
+
+Default value: `AEV Chat Bot`
+
+#### aevChatAuthor
+A fully qualified Rest URL for client side use
+
+Default value: `http://localhost:8080/OpenContent/rest`
