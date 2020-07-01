@@ -460,6 +460,11 @@ Client ID property for sending off a zoom authorization call that will eventuall
 
 Default value: ``
 
+#### clientKey
+The optional OC client key to be used in OAUtil.oaRestTemplateGet/oaRestTemplatePost calls.  This key, if configured, will be set as a request header and eventually used OC side for some SSO implementations
+
+Default value: ``
+
 #### aevChatAuthor
 The chat author name that will be posting in the chat from OpenContent
 
