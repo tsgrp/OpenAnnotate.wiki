@@ -74,7 +74,7 @@ Endpoint to login from an external source with a username. The endpoint expects 
    * User will be routed to the viewer.htm page within AEV.
 * **Sample Call**   
 Expected Result - the admin will be successfully authenticated and be redirected to the AEV viewer with the document supplied as the `docId` parameter open.
-> https://domain.com/OpenAnnotate/login/external?username=admin&ticket=TICKET_6dd55060d45cc05957b16da3becd9938f9414b9e&docId=workspace://SpacesStore/c47ef310-e731-427c-afc0-af8821c40890
+> https://domain.com/OpenAnnotate/login/external.htm?username=admin&ticket=TICKET_6dd55060d45cc05957b16da3becd9938f9414b9e&docId=workspace://SpacesStore/c47ef310-e731-427c-afc0-af8821c40890
 
 
 
