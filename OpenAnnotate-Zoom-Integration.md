@@ -29,7 +29,7 @@ NOTE: If your collab endpoint is on https, there are extra steps you will need t
 1. Log in as the zoom owner
 2. Head to the role management section: https://zoom.us/role
 3. Add a role called developer
-4. Head to the role setting section for the developer role and we will need to set a few of the roles
+4. Go to the Role Settings section for the developer role we created in step 3 as we will need to set a few of the roles:
     * Under User and Permission Management - check edit for Users(View or edit user information, including the assignment of users to roles)
     * Under Dashboard - check view for Meetings(View detail information of real-time and past zoom meetings and relevant participants)
     * Under Advanced Features - check edit for Zoom for Developers, Integration, and Marketplace
