@@ -1,8 +1,9 @@
-# Setting up the Zoom Integration
+# Zoom Administration
 
-### NOTE: If you are doing this for a client, the app must be made by the zoom owner that has all the users added to their zoom account. For local development you may just create one on your zoom account
+### NOTE: For clients, the app must be made by the _zoom owner_ that has all the users added to their zoom account. For local development you may just create one on your zoom account
 
-### Creating a zoom Application
+### Creating a Zoom Application
+ Here we are creating a zoom app that will allow us to access their APIs as well as interact with users zoom accounts
 1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
 2. Pull open the dropdown that says Develop and click build app - select the OAuth for the app type
 3. Name it whatever you would like, make it an account-level app and do not publish to the Marketplace
@@ -24,8 +25,8 @@
 
 NOTE: If your collab endpoint is on https, there are extra steps you will need to perform that are detailed below
 
-# Adding roles for users so they may use the zoom integration **(CLIENT ONLY)**
-
+### Adding roles for users
+ Here we are adding users to a role, so they have permission to interact with the zoom application
 1. Log in as the zoom owner
 2. Head to the role management section: https://zoom.us/role
 3. Add a role called developer
@@ -38,7 +39,7 @@ NOTE: If your collab endpoint is on https, there are extra steps you will need t
 
 You will need to override the enabledAnnotationActions property to make the zoom call action appear. Copy the enabledAnnotationActions property from the defaults.properties file into your override file. Now update the property where it says toggleChat to say t:Collaboration
 
-# Set up for local testing
+# Set up for local testing (For Internal Development Only)
 
 NOTE: You will need ngrok as you need to make your server available to zoom to hit
 
