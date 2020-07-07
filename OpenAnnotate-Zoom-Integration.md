@@ -1,6 +1,6 @@
 # Setting up the Zoom Integration
 
-### NOTE: If you are doing this for a client, the app must be made by the zoom admin that has all the users added to their zoom account. For local development you may just create one on your zoom account
+### NOTE: If you are doing this for a client, the app must be made by the zoom owner that has all the users added to their zoom account. For local development you may just create one on your zoom account
 
 ### Creating a zoom Application
 1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
@@ -23,6 +23,16 @@
     * annotation.collabEndpoint = {collaboration endpoint to write to with joinURL}
 
 NOTE: If your collab endpoint is on https, there are extra steps you will need to perform that are detailed below
+
+# Adding roles for users so they may use the zoom integration **(CLIENT ONLY)**
+
+1. Log in as the zoom owner
+2. Head to the role management section: https://zoom.us/role
+3. Add a role called developer
+4. Head to the role setting section for the developer role and we will need to set a few of the roles
+    * Under User and Permission Management - check edit for Users(View or edit user information, including the assignment of users to roles)
+    * Under Dashboard - check view for Meetings(View detail information of real-time and past zoom meetings and relevant participants)
+    * Under Advanced Features - check edit for Zoom for Developers, Integration, and Marketplace
 
 # Making the action visible in OpenAnnotate
 
