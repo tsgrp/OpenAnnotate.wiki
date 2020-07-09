@@ -13,5 +13,12 @@ I use old versions of web browsers. Is it compatible?
 Does Alfresco Enterprise Viewer allow concurrent access to annotate the same document by several users?
 * Alfresco Enterprise Viewer allows any number of users to concurrently annotate a document since each users' annotations are stored as separate objects.
 
+I am seeing stale page images, does Alfresco Enterprise Viewer Cache?  How can I clear this cache?
+* Yes!  Enterprise Viewer makes heavy use of caching at both the Server and Browser level.  To see totally fresh document pages, clear out AEV's server caches, as well as your browser cache to see your changes take effect.  To clear a running instance of AEV's server cache, you can simply hit these endpoints:
+First: https://www.tsgrp.com/OpenSource/apidoc/oc-rest/edge/#api-Authentication-NewSessionSimple
+Save the ticket from the above call for the next call:
+Finally : https://www.tsgrp.com/OpenSource/apidoc/oc-rest/edge/#api-Cache-ClearEHCaches
+After those two steps and browser cache clear, you should see fresh images.
+
 How does Alfresco Enterprise Viewer scale for large deployments?
 * Alfresco Enterprise Viewer easily scales to multiple instances with load balancing to allow scaling to any number of users.
