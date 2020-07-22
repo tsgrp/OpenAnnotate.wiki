@@ -25,7 +25,7 @@
 
 NOTE: If your collab endpoint is on https, there are extra steps you will need to perform that are detailed below
 
-### Adding roles for users
+### Adding roles for users -> Won't Need for Local Setup
  Here we are adding users to a role, so they have permission to interact with the zoom application and start calls from Alfresco Enterprise Viewer
 1. Log in as the zoom owner
 2. Head to the role management section: https://zoom.us/role
