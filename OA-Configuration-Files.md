@@ -474,3 +474,31 @@ Default value: `AEV Chat Bot`
 A fully qualified Rest URL for client side use
 
 Default value: `http://localhost:8080/OpenContent/rest`
+
+## OpenContent - Default Properties
+
+#### license.doSendWarningEmail
+Whether or not to send a warning email when the current OpenContent license is approaching an invalid state (i.e - expiring or almost at the max user or group user limit)
+
+Default value: `true`
+
+#### license.expiringSoonCounter
+The amount of days before the license expires in which OpenContent will set a warning state for the active license.
+
+Default value: `30`
+
+#### license.systemUserLimitCounter
+Used with a user based license - this property configures how close to the maximum allowed users the system can get before setting a warning state on the active license.
+
+Default value: `25`
+
+#### license.groupUserLimitCounter
+Used with a group based license - this property configures how close to the maximum allowed users the license group(s) can get before setting a warning state on the active license.
+
+Default value: `5`
+
+#### license.warning.email.recipients
+When in a warning state and configured to do so - OpenContent will send a license warning email to all of the recipients listed in this property.
+
+Default value: ``
+
