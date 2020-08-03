@@ -35,6 +35,15 @@ NOTE: If your collab endpoint is on https, there are extra steps you will need t
     * Under Dashboard - check view for Meetings(View detail information of real-time and past zoom meetings and relevant participants)
     * Under Advanced Features - check edit for Zoom for Developers, Integration, and Marketplace
 
+# Optional: Setting up Meeting Recording
+If you want the meetings to be automatically recorded then we need to set up another zoom app that will provide access to Zoom's API at a system level. If your account already has JWT Credentials then you can just skip the first ## Steps and instead open up the existing JWT app.
+1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
+2. Pull open the dropdown that says Develop and click build app - select JWT for the app type
+3. Name it whatever you would like, make it an account-level app and do not publish to the Marketplace
+4. Now we need to add three injectables to the OC properties
+ * oc.jobs.getMeetingRecordings.jwt.key = {API Key from the JWT app}
+ * oc.jobs.getMeetingRecordings.jwt.secret = {API Secret from the JWT app}
+
 # Making the action visible in OpenAnnotate
 
 You will need to override the enabledAnnotationActions property to make the zoom call action appear. Copy the enabledAnnotationActions property from the defaults.properties file into your override file. Now update the property where it says toggleChat to say t:Collaboration
