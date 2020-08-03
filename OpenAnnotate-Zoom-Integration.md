@@ -20,7 +20,7 @@
     * zoom.redirectURL = {URL to redirect to with the zoom code} - this should be the zoomAuth endpoint 
 `ex: http://localhost:8080/alfresco/OpenContent/annotation/zoomAuth`
     * zoom.clientID = {zoom client ID from app}
-    * zoom.clientKey = {zooom client key from app}
+    * zoom.clientKey = {zoom client key from app}
     * annotation.collabEndpoint = {collaboration endpoint to write to with joinURL}
 
 NOTE: If your collab endpoint is on https, there are extra steps you will need to perform that are detailed below
@@ -35,14 +35,16 @@ NOTE: If your collab endpoint is on https, there are extra steps you will need t
     * Under Dashboard - check view for Meetings(View detail information of real-time and past zoom meetings and relevant participants)
     * Under Advanced Features - check edit for Zoom for Developers, Integration, and Marketplace
 
-# Optional: Setting up Meeting Recording
-If you want the meetings to be automatically recorded then we need to set up another zoom app that will provide access to Zoom's API at a system level. If your account already has JWT Credentials then you can just skip the first ## Steps and instead open up the existing JWT app.
+### Optional: Setting up Meeting Recordings
+If you want the meetings to be automatically recorded then we need to set up another zoom app that will provide access to Zoom's API without requiring user authentication. If your account already has JWT Credentials then you can just open the existing JWT app and skip to step 4.
 1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
 2. Pull open the dropdown that says Develop and click build app - select JWT for the app type
 3. Name it whatever you would like, make it an account-level app and do not publish to the Marketplace
 4. Now we need to add three injectables to the OC properties
- * oc.jobs.getMeetingRecordings.jwt.key = {API Key from the JWT app}
- * oc.jobs.getMeetingRecordings.jwt.secret = {API Secret from the JWT app}
+    * oc.jobs.getMeetingRecordings.jwt.key = {API Key from the JWT app}
+    * oc.jobs.getMeetingRecordings.jwt.secret = {API Secret from the JWT app}
+    * zoom.jwtTokenExpiration= {Number of seconds until the JWT token should expire}
+        * This token is recreated for every call made to the API for a recording so this should be as small a value as possible depending on the speed of your system
 
 # Making the action visible in OpenAnnotate
 
