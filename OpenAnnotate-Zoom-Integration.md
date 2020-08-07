@@ -36,7 +36,9 @@ NOTE: If your collab endpoint is on https, there are extra steps you will need t
     * Under Advanced Features - check edit for Zoom for Developers, Integration, and Marketplace
 
 ### Optional: Setting up Meeting Recordings
-Here we can set up Zoom meetings to automatically start recording and create related objects for the recording. The recording is stored in the cloud where we can download it and store it on the related object if wanted. In order to automatically record the Zoom meetings and upload them to Zoom's cloud storage we need to add one injectable to OC properties.
+We can set up Zoom meetings to automatically start recording and create related objects for the recording. The recording is stored in the cloud where we can download it and store it on the related object if wanted. This has two configurables, one part to decide if meetings should be automatically recorded and uploaded to Zooms cloud storage, and a second part to download those recordings to a related object.
+
+In order to automatically record the Zoom meetings and upload them to Zoom's cloud storage we need to add one injectable to OC properties.
 *  zoom.recordMeetings=true
     * This controls whether meetings will be automatically recorded and uploaded to Zoom's cloud storage or not
 
