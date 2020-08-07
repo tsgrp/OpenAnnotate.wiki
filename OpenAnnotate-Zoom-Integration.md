@@ -36,15 +36,22 @@ NOTE: If your collab endpoint is on https, there are extra steps you will need t
     * Under Advanced Features - check edit for Zoom for Developers, Integration, and Marketplace
 
 ### Optional: Setting up Meeting Recordings
-If you want the meetings to be automatically recorded then we need to set up another zoom app that will provide access to Zoom's API without requiring user authentication. If your account already has JWT Credentials then you can just open the existing JWT app and skip to step 4.
+Here we can set up Zoom meetings to automatically start recording. The recording is stored in the cloud where we can grab it and store it on a related object if wanted. If you want the meetings to be automatically recorded and added to a related object then we need to set up another zoom app that will provide access to Zoom's API without requiring user authentication. If your account already has JWT Credentials then you can just open the existing JWT app and skip to step 4.
 1. Create an application in the zoom marketplace: https://marketplace.zoom.us/
 2. Pull open the dropdown that says Develop and click build app - select JWT for the app type
-3. Name it whatever you would like, make it an account-level app and do not publish to the Marketplace
-4. Now we need to add three injectables to the OC properties
+3. Name it whatever you would like and fill out the Company Name and Developer Contact Information
+4. Go to App Credentials and take note of the API Key and API Seret to set in the injectables in step 5
+5. Now we need to add injectables to the OC properties.
+    * zoom.recordMeetings=true
+        * This controls whether meetings will be automatically recorded and uploaded to Zoom's cloud storage or now
+    * zoom.createMeetingRecordingObject=true
+        * This controls whether a new object is created for a meeting recording each time a meeting is created. If this is set to true then the job GetMeetingRecordings needs to be set to true in order to actually fetch the meeting recordings. Otherwise an object will be created for the meeting recording but it will never get content uploaded to it.
     * oc.jobs.getMeetingRecordings.jwt.key = {API Key from the JWT app}
     * oc.jobs.getMeetingRecordings.jwt.secret = {API Secret from the JWT app}
     * zoom.jwtTokenExpiration= {Number of seconds until the JWT token should expire}
         * This token is recreated for every call made to the API for a recording so this should be as small a value as possible depending on the speed of your system
+
+If you just want to record meetings but not fetch them and store them on a related object then the only injectable that neds to be set is `zoom.recordMeetings=true`
 
 # Making the action visible in OpenAnnotate
 
