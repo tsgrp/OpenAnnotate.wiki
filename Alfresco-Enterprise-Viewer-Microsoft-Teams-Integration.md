@@ -40,7 +40,7 @@ NOTE:
 NOTE: If your collab endpoint is on https, there are extra steps you will need to perform that are detailed below
 
 ### Make the Action Visible in Alfresco Enterprise Viewer
-You will need to override the `enabledAnnotationActions` property to make the Microsoft Teams call action appear. Copy the `enabledAnnotationActions` property from the `defaults.properties` file into your override file. Now update the property where it says `toggleChat` to say `t:Collaboration`
+You will need to override the `enabledAnnotationActions` property to make the Microsoft Teams call action appear. Copy the `enabledAnnotationActions` property from the `defaults.properties` file into your override file. Now add the `teamsCall` action to the `enabledAnnotationActions` or add the entire `t:Collaboration` in order to add all collaboration actions.
 
 # What to do if my collaboration endpoint is on https?
 You will need to import the SSL certificate into the truststore of the Java that is running OpenContent
