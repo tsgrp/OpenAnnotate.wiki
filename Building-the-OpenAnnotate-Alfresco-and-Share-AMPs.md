@@ -37,6 +37,8 @@ The OpenAnnotate Alfresco and Share AMPs contain customizations that allow users
 
         gradle clean amp -Poverlay={ENV}
 
+**Note: You do not need to use an overlay. If you build without an overlay the relative paths will be used and you can create this amp in an environment agnostic way. **
+
 1. Navigate to `OA_SHARE_EXTERNAL_LAUNCHER_ROOT/build/distributions` to find the built `oa-share-external-launcher.amp` file.
 
 
@@ -60,5 +62,7 @@ The OpenAnnotate Alfresco and Share AMPs contain customizations that allow users
 1. Run the following command (replace {ENV} with the new overlay directory you created in the `overlay` directory):
 
         gradle clean amp -Poverlay={ENV}
+
+**Note: You do not need to use an overlay. If you build without an overlay the relative paths will be used and you can create this amp in an environment agnostic way. **
 
 1. Navigate to `OA_SHARE_WEBPREVIEW_ROOT/build/distributions` to find the built `oa-share-webpreview.amp` file.
