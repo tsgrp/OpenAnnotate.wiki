@@ -2,7 +2,7 @@ The OpenAnnotate Alfresco and Share AMPs contain customizations that allow users
 
 ## Building the OpenAnnotate Alfresco AMP
 
-**NOTE:** There are currently no environment specific code updates that are required so no overlay folders need to be created.
+**NOTE:** There are currently NO environment specific code updates that are required so no overlay folders need to be created.
 
 1. Pull down the Share AMP source code into a local directory (we'll call this `OA_ALFRESCO_ROOT`) from the following SVN location:
 
@@ -17,20 +17,28 @@ The OpenAnnotate Alfresco and Share AMPs contain customizations that allow users
 1. Navigate to `OA_ALFRESCO_ROOT/build/distributions` to find the built `oa-alfresco.amp` file. 
 
 ## Building the OpenAnnotate Share AMP - External Launcher
-### This amp provides users an action that will open the document currently being viewed in Share in OpenAnnotate within a new tab
+### This amp provides users:
+* an action that will open the document currently being viewed in Share in OpenAnnotate within a new tab
+* an action that will open the document currently being viewed in Share in the OCMS indexer within a new tab
+* an action to print an annotated PDF from the document currently being viewed in Share 
 
 1.  Pull down the Share AMP source code into a local directory (we'll call this `OA_SHARE_EXTERNAL_LAUNCHER_ROOT`) from the following SVN location:
 
     http://svn.tsgrp.com/repos/annotationtool/trunk/external-integrations/alfresco-share/share-external-launcher-amp
 
-1.  Open the `OA_SHARE_EXTERNAL_LAUNCHER_ROOT/overlay` folder and make a copy of the `overlayExample` directory. Rename this copied folder based on the environment you are creating the amp for (your machine, a development environment, etc.).
+1. To build, run the following command 
 
-1.  In the newly created folder, navigate to `web/components/documentLibrary` and open the `annotation-url.js` file. 
+        gradle clean amp
 
-1. Update the `Alfresco.constants.EXTERNAL_LAUNCHER_ANNOTATION_URL` variable to point to the location of the external login endpoint for OpenAnnotate. For example:
+### The amp is configured with relative paths but overlays are available so that a user can
+* launch to different paths than the default/ launch to full rather than relative paths
+> Copy the C:\...\share-external-launcher-amp\src\main\web\components\documentlibrary\annotation-url.js file into your overlay under web/components/documentLibrary and adjust the urls in this file
+* configure actions to appear based on different evaluators (the default evaluator checks that the document is unlocked before displaying the action)
+> See the mnbopd overlay as an example - C:\...\share-external-launcher-amp\config\alfresco\web-extension\custom-slingshot-OA-context.xml file into your overlay under config\alfresco\web-extension and override the evaluator.doclib.action.can.annotate and evaluator.doclib.action.can.index beans to match the conditions you want your actions to appear based on
+* turn off specific actions included in the amp
+> Copy the C:\...\share-external-launcher-amp\config\alfresco\web-extension\share-config-OA-custom.xml file into your overlay under config\alfresco\web-extension and remove any action beans that you do not want to appear
 
-        Alfresco.constants.EXTERNAL_LAUNCHER_ANNOTATION_URL= "http://localhost:8080/OpenAnnotate/login/external.htm";
-
+#### Building with an overlay
 1. Return to the `OA_SHARE_EXTERNAL_LAUNCHER_ROOT` directory and open a command prompt.
 
 1. Run the following command (replace {ENV} with the new overlay directory you created in the `overlay` directory):
