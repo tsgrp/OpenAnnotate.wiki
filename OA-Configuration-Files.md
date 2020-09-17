@@ -263,10 +263,15 @@ The number of pages needed to be considered a "large" document. If the value is 
 
 Default value: `200`
 
-#### sizeOfLargeDocuments
-The size needed to be considered a "large" document. If the value is 0, there is no bounds for large documents. Otherwise, if a document's size is bigger than the value here, a modal will appear to let the user know that their document is too large to open.
+#### sizeOfLargeFiles
+The size (in bytes) needed to be considered a "large" document. If a document's size is bigger than the value here, a user will be prompted with a modal to confirm calls that require a lot of resources to limit memory usage.
 
-Default value: `100000000`
+Default value: `104857600`(100MB)
+
+#### maxDocumentSize
+The max size of a document (in bytes) that we allow to be loaded. If the value is 0, there is no bounds for large documents. Otherwise, if a document's size is bigger than the value here, a modal will appear to let the user know that their document is too large to open.
+
+Default value: `2147483648`(2GB)
 
 #### enableCommentBox
 True if the comment box is enabled in the annotation dialog box, false otherwise.
