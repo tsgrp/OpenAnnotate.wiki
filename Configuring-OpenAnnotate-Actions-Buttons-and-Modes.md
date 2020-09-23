@@ -16,6 +16,7 @@ The Actions enabled in annotation mode.
 Default Value: `(t:Navigation),(prevPage,nextPage, zoomIn,zoomOut,--isSmallScreen),
 (t:Mode),d(t:Download,--dropdownLabel-Downloads,--dropdownIcon-download-alt),(t:AnnotationManipulation),
 (t:Misc),d(t:Text,--dropdownLabel-Text Annotations,--dropdownIcon-text-background),
+d(t:Color,--dropdownLabel-Color Picker,--dropdownIcon-OA-Color),
 d(drawLine,drawArrow,drawEllipse,drawRectangle,drawBox,textbox,freeDraw,--dropdownLabel-Drawing Tools,--dropdownIcon-pencil),
 d(approvedStamp,reviewedStamp,acceptStamp,rejectStamp,pageSizedCheckmarkStamp,--dropdownLabel-Stamps,--dropdownIcon-OA-Stamp),(t:Compare),
 (save,--isSmallScreen),(stickyNote,--isSmallScreen),(highlight,--isSmallScreen),(t:Help),(t:Collaboration,t:Summary,--sidebar)`
