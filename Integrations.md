@@ -80,6 +80,7 @@ Expected Result - the admin will be successfully authenticated and be redirected
 
 ## Features:
 * [Document List Sidebar View](#document-list-sidebar-view)
+* [Startup Search](#startup-search)
 ### Document List Sidebar View 
 
 
@@ -111,3 +112,25 @@ By default, the document list view is enabled in the left sidebar. This can be c
 **Popup Notification**
 
 When one or more invalid document ids have been passed in (causing the call to `/openContentObjects` to fail), a popup notification will be displayed in the bottom right-hand corner of the viewer by default. This can be changed by adding/removing `displayDocumentListFailed` from the `enabledPopupNotifications` configurable in the `default.properties` file.
+
+
+### Startup Search 
+
+
+**Overview**
+
+The purpose of this feature is search for a term when AEV initially loads. This will allow for results to appear highlighted in the document and in the search results tab on first load.
+
+**Example**
+Startup  Search Parameter (Alfresco): 
+
+`startupSearch=termToSearchOn`
+
+Document ID List Parameter (Documentum): 
+
+`docIdList=090130da806908e9,090130da806908e2,090130da806908e5`
+
+Full request:  
+> `https://domain.com/OpenAnnotate/viewer.htm?docId=workspace://SpacesStore/fbe65690-62b2-4275-8655-f9f08778c12a&username=admin&dstartupSearch=termToSearchOn`
+
+Expected Result: On page load any matches on the term to search are highlighted in the document and search results tab. 
