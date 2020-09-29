@@ -128,6 +128,6 @@ Startup  Search Parameter:
 `startupSearch=termToSearchOn`
 
 Full request:  
-> `https://domain.com/OpenAnnotate/viewer.htm?docId=workspace://SpacesStore/fbe65690-62b2-4275-8655-f9f08778c12a&username=admin&dstartupSearch=termToSearchOn`
+> `https://domain.com/OpenAnnotate/viewer.htm?docId=workspace://SpacesStore/fbe65690-62b2-4275-8655-f9f08778c12a&username=admin&startupSearch=termToSearchOn`
 
 Expected Result: On page load any matches on the term to search are highlighted in the document and search results tab. 
