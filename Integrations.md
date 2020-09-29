@@ -122,6 +122,7 @@ When one or more invalid document ids have been passed in (causing the call to `
 The purpose of this feature is search for a term when AEV initially loads. This will allow for results to appear highlighted in the document and in the search results tab on first load.
 
 **Example**
+
 Startup  Search Parameter: 
 
 `startupSearch=termToSearchOn`
