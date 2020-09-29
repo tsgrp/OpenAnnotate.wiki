@@ -122,13 +122,9 @@ When one or more invalid document ids have been passed in (causing the call to `
 The purpose of this feature is search for a term when AEV initially loads. This will allow for results to appear highlighted in the document and in the search results tab on first load.
 
 **Example**
-Startup  Search Parameter (Alfresco): 
+Startup  Search Parameter: 
 
 `startupSearch=termToSearchOn`
-
-Document ID List Parameter (Documentum): 
-
-`docIdList=090130da806908e9,090130da806908e2,090130da806908e5`
 
 Full request:  
 > `https://domain.com/OpenAnnotate/viewer.htm?docId=workspace://SpacesStore/fbe65690-62b2-4275-8655-f9f08778c12a&username=admin&dstartupSearch=termToSearchOn`
