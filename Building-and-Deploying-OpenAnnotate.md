@@ -93,4 +93,7 @@ This will build OpenAnnotate and you can find the war file in the `OA_HOME/build
 
 ## Building for JBoss Servers
 When building OpenAnnotate for JBoss, set the `targetApacheServerType` build property to `jboss` in your `build-<COMPUTERNAME>.properties` file. This will omit the Jackson mapper jar and add a `jboss-deployment-structure.xml` file to the OpenAnnotate.war. 
-    
+
+## Embedding OpenAnnotateVideo into OpenAnnotate
+To embed OpenAnnotateVideo in OpenAnnotate, first set `oaVideoEmbedded` variable, located at `defaults.properties`, to `true`.
+Build OpenAnnotate and OpenAnnotateVideo. Unzip both OpenAnnotate and OpenAnnotateVideo war files. Put the OpenAnnotateVideo folder inside the OpenAnnotate folder. Make a war file of the new combined OpenAnnotate folder. This will embed OpenAnnotateVideo into OpenAnnotate.
