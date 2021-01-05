@@ -45,7 +45,8 @@ Expected Result - the admin will login successfully and be redirected to the AEV
 ***
 
 ### External Login
-Endpoint to login from an external source with a username. The endpoint expects a valid ticket to be provided. If a valid ticket is not provided, the user will be redirected to the login screen to generate a new, valid ticket.
+Endpoint to login from an external source with a username. The endpoint expects a valid ticket to be provided. If a valid ticket is not provided, the user will be redirected to the login screen to generate a new, valid ticket.  This endpoint is most commonly used through an iframe of a parent application that is embedding AEV, like the Alfresco Content Accelerator.
+
 * **URL**  
 `/login/external*`  
 * **Method**  
