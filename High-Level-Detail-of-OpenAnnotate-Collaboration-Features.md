@@ -1,0 +1,8 @@
+With collaboration features and functionality growing in both complexity and use, this guide serves to breakdown the high level capabilities of our collaboration features. Use this guide to understand the flow of data leveraging collaboration functionality, to explain high level collaboration features to clients, and to understand the use cases of the collaboration features. 
+
+* TODO: Explanation for what can be done using collaboration.
+* TODO: Detail each event in socketManager/server.js to give context basically a javadoc for each of thsoe??
+* TODO: Add sections for other collaboration processes.
+
+## Joining a Room
+When a user navigates to a document they join that document's collaboration room. When using collaboration some annotations may not be saved to the server yet. We still populate these annotations for our new users by leveraging the collaboration server to trigger events. First the new user joining the room retrieves and processes any annotations that are saved to the server. Then a userJoined event is sent to the collaboration server. This event let's all other users in the room know that another user has joined. This triggers an event for each user that had already been in the room to retrieve their own annotations that have not been saved to the server yet. This retrieval includes newly created annotations that have not been saved to the server, existing annotations that have modifications which have not been saved to the server, and any deleted annotations that have not been removed from the server. Once a user retrieves these serverless annotations they pass them to the user that joined the room so that that user can view them when the document is loaded. 
