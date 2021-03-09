@@ -1,5 +1,6 @@
 # AEV Release Packaging
 
+
 Below are the steps that one should follow to create a new AEV Release.
 
 ### Step 1 - Create Release Candidate (RC) Branches:
@@ -19,10 +20,10 @@ For each combination of OS, repository & version that will be supported for the 
 - Installation Documentation: IQ(s) for AEV and each available integration point, as well as OAT and the User Guide.  The most up-to-date versions of these documents should be kept in `http://svn.tsgrp.com/repos/annotationtool/trunk/documentation/controlled`.  Ideally this documentation will eventually be synced to the main Docs site, at which point this step may be removed.
 
 - WARs: OC, OA, OAT, and OAV.  
--- OpenAnnotate : Build using the `alf-product` overlay for Alfresco builds, and no overlay for any other repository.  Ensure there are no properties in the final .war's `overrides-placeholder.properties`, as these will interfere with externalized properties.
--- OpenContent: For Alfresco builds, this will be `tsgrp-opencontent.amp` rather the typical `OpenContent.war`.  For Alfresco build with the `acsX-accelerator-base` project that corresponds to the target ACS version.  For Documentum builds use the `oaDctm` project.
--- OpenAnnotateVideo : For all releases going forward the OAV should be automatically embedded in the `OpenAnnotate.war`, but you should confirm this. 
--- OAT : Build war as normal.
+    - OpenAnnotate : Build using the `alf-product` overlay for Alfresco builds, and no overlay for any other repository.  Ensure there are no properties in the final .war's `overrides-placeholder.properties`, as these will interfere with externalized properties.
+    - OpenContent: For Alfresco builds, this will be `tsgrp-opencontent.amp` rather the typical `OpenContent.war`.  For Alfresco build with the `acsX-accelerator-base` project that corresponds to the target ACS version.  For Documentum builds use the `oaDctm` project.
+    - OpenAnnotateVideo : For all releases going forward the OAV should be automatically embedded in the `OpenAnnotate.war`, but you should confirm this. 
+    - OAT : Build war as normal.
 
 - External Dependencies: Currently only includes `ffmpeg-4.2.2-win64-static.zip` for Windows builds.  Previously may have (and in the future may) include other executable dependencies like ImageMagick or Ghostscript.
 
@@ -45,13 +46,13 @@ A typical Alfresco release will include packages for each major ACS version (5.x
 - For each test environment, execute each script located at `http://svn.tsgrp.com/repos/annotationtool/trunk/documentation/controlled/system test/scripts`.  Be sure to note the exact AEV Version, OS, Repository and Repository Version being tested in the `Build Information` field on each test script sheet.
 
 - For each failed test mark it on the sheet, document the failure on a Trello list, classifying it with one of the following distinctions:   
--- Existing Failure : This same test failed in the preceding release (check SVN), and it has a corresponding issue on Github.  In this case link the existing Github issue in the failure comment on the test script.
--- New Failure : A failure that did not exist in the preceding release's test results, and does not have an existing Github issue.
+    - Existing Failure : This same test failed in the preceding release (check SVN), and it has a corresponding issue on Github.  In this case link the existing Github issue in the failure comment on the test script.
+    - New Failure : A failure that did not exist in the preceding release's test results, and does not have an existing Github issue.
 
 - Review each failure with the Product Manager and/or Release Stakeholders.  When reviewing with the PM and/or Stakeholders, they may further classify each failure as:
--- Fatal Failure : The failure of this test is not acceptable for this release, and it must be resolved before proceeding.
--- Non-Fatal Failure : The failure of this test is acceptable for this release, as it's impact is not significant or can be mitigated in some fashion.  The PM should be prepared to defend such a decision, and it should be documented on Github, and the issue should be linked in the failure comment on the test script.
--- Script Wording Update Required: The behavior of the application has changed since the last test script run and the development team failed to properly update the test script to reflect the new behavior.  These wording updates can include addition of new tests, and editing or removal of existing tests .  Such updates should be both made in the working test script and the trunk SVN blank version of the test script.
+    - Fatal Failure : The failure of this test is not acceptable for this release, and it must be resolved before proceeding.
+    - Non-Fatal Failure : The failure of this test is acceptable for this release, as it's impact is not significant or can be mitigated in some fashion.  The PM should be prepared to defend such a decision, and it should be documented on Github, and the issue should be linked in the failure comment on the test script.
+    - Script Wording Update Required: The behavior of the application has changed since the last test script run and the development team failed to properly update the test script to reflect the new behavior.  These wording updates can include addition of new tests, and editing or removal of existing tests .  Such updates should be both made in the working test script and the trunk SVN blank version of the test script.
 
 ### Step 3.5 Required changes and documenting results: 
 
