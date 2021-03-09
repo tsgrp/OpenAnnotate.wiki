@@ -1,4 +1,4 @@
-# AEV Release Packaging
+# AEV Release Procedure
 
 
 Below are the steps that one should follow to create a new AEV Release.
