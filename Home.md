@@ -58,6 +58,8 @@ The guides below offer details on how to install Alfresco Enterprise Viewer into
 
 [[Integrations]]
 
+[[Creating a Release]]
+
 ## FAQ
 
 [[FAQ]]
