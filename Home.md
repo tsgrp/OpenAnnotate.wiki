@@ -66,6 +66,8 @@ The guides below offer details on how to install Alfresco Enterprise Viewer into
 
 [Performance Tuning](https://github.com/tsgrp/OpenAnnotate/wiki/Performance-Tuning)
 
+[[Transforming video files with FFMPEG]]
+
 ## Release Notes
 
 [[Release Notes]]
