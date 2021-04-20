@@ -66,6 +66,8 @@ A typical Alfresco release will include packages for each major ACS version (5.x
 
 - Repeat Step 2 to re-build the final artifacts packages.
 
+- Additionally, for the `tsgrp-opencontent.amp` we'll need to modify the `com.tsgrp.opencontent` moduleId to match the moduleId of the latest ACA build.  Using 7zip (or a similar tool) modify the `module.properties` at the root level of the `tsgrp-opencontent.amp`, changing the `module.version` to match ACA.
+
 ### Step 5 Upload final deliverables
 
 - At this time, most release deliverables are sent to the Release Manager for final upload to the shelf.
