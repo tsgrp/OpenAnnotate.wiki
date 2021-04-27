@@ -28,6 +28,7 @@ For each combination of OS, repository & version that will be supported for the 
 - External Dependencies: Currently only includes `ffmpeg-4.2.2-win64-static.zip` for Windows builds.  Previously may have (and in the future may) include other executable dependencies like ImageMagick or Ghostscript.
 
 - Integrations: For Alfresco these are either the ADF component zip (`adf-aev.zip`) or Share integrations (`oa-alfresco.amp`, `oa-share-external-launcher.amp`,  `oa-share-webpreview.amp`).  For Documentum these include the Webtop and D2 integrations.  All integrations listed reside in SVN and should be built fresh (`http://svn.tsgrp.com/repos/annotationtool/trunk/external-integrations`)
+    - If the Share integrations have changed since the last release, be sure to bump the amp module version numbers
 
 - Socket Server: The collaboration server located at `http://svn.tsgrp.com/repos/annotationtool/trunk/socket-servers/node` is included along with its dependencies to avoid customers having issues pulling them down.  In this directory run `npm install`, and zip up the entire directory, removing any Windows-specific files for a Linux deployment.
 
