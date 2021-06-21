@@ -71,4 +71,5 @@ A typical Alfresco release will include packages for each major ACS version (5.x
 
 ### Step 5 Upload final deliverables
 
-- At this time, most release deliverables are sent to the Release Manager for final upload to the shelf.
+- At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
+- After upload is complete, contact the PaaS team via the alfresco slack workspace and inform them you need a new release with the deliverable you just uploaded
