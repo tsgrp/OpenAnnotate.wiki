@@ -13,7 +13,7 @@ These release candidate branches will be the starting point for testing, and be 
 
 - Once checked out, navigate to the code folder and remove all the build.properties and setenv files that are not your personal files.  Make sure your files have the correct information in them.
 
-### Step 2 - Package Artifacts for testing:
+### Step 2 - Package Artifacts for Testing:
 
 For each combination of OS, repository & version that will be supported for the release, we will create a artifact package:
 
@@ -55,13 +55,13 @@ A typical Alfresco release will include packages for each major ACS version (5.x
     - Non-Fatal Failure : The failure of this test is acceptable for this release, as it's impact is not significant or can be mitigated in some fashion.  The PM should be prepared to defend such a decision, and it should be documented on Github, and the issue should be linked in the failure comment on the test script.
     - Script Wording Update Required: The behavior of the application has changed since the last test script run and the development team failed to properly update the test script to reflect the new behavior.  These wording updates can include addition of new tests, and editing or removal of existing tests .  Such updates should be both made in the working test script and the trunk SVN blank version of the test script.
 
-### Step 3.5 Required changes and documenting results: 
+### Step 3.5 Required Changes and Documenting Results: 
 
 - In the event any code changes were made in response to test results from **Step 3**, repeat **Steps 2, 2.5, 3, 3.5 **for any affected artifacts before proceeding to **Step 4**.
 
 - After testing is complete and successful for the release, create a PDF of each executed test script, and have both the tester and approver digital sign the completed scripts.  Finally the completed scripts should be uploaded to SVN in the proper subdirectory of : `http://svn.tsgrp.com/repos/annotationtool/trunk/documentation/controlled/system test/results`.
 
-### Step 4 Final Tagging and Packaging:
+### Step 4 - Final Tagging and Packaging:
 
 - For each Release Candidate branch created in **Step 1**, Tag the branch using the naming convention `REL-AEV-X.X.X.XXXX`.  
 
@@ -69,7 +69,28 @@ A typical Alfresco release will include packages for each major ACS version (5.x
 
 - Additionally, for the `tsgrp-opencontent.amp` we'll need to modify the `com.tsgrp.opencontent` moduleId to match the moduleId of the latest ACA build.  Using 7zip (or a similar tool) modify the `module.properties` at the root level of the `tsgrp-opencontent.amp`, changing the `module.version` to match ACA.
 
-### Step 5 Upload final deliverables
+### Step 5 - Upload Final Deliverables
+
+- At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
+- After upload is complete, contact the PaaS team via the alfresco slack workspace and inform them you need a new release with the deliverable you just uploaded
+
+
+# Updating a Deliverable
+
+
+If a you need to update an artifact (amp, war, other files) in a deliverable, follow the following steps.
+
+### Step 1 - Download the Deliverable 
+
+- Download the deliverable you would like to update from the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
+
+### Step 2 - Modifying the Deliverable
+
+- To modify the artifacts within the deliverable, use 7zip (or a similar tool) to open the deliverable. From here, you can update the properties of an artifact, add a new artifact, replace an existing artifact etc.
+- Make sure you save your changes within 7zip. If a dialog asks you if you want to update the artifact, click yes.
+- Once the changes are made, update the version of the modified deliverable by renaming it.
+
+### Step 3 - Upload Final Deliverables
 
 - At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
 - After upload is complete, contact the PaaS team via the alfresco slack workspace and inform them you need a new release with the deliverable you just uploaded
