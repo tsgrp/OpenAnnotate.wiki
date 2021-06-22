@@ -71,26 +71,4 @@ A typical Alfresco release will include packages for each major ACS version (5.x
 
 ### Step 5 - Upload Final Deliverables
 
-- At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
-- After upload is complete, contact the PaaS team via the alfresco slack workspace and inform them you need a new release with the deliverable you just uploaded
-
-
-# Updating a Deliverable
-
-
-If a you need to update an artifact (amp, war, other files) in a deliverable, follow the following steps.
-
-### Step 1 - Download the Deliverable 
-
-- Download the deliverable you would like to update from the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
-
-### Step 2 - Modifying the Deliverable
-
-- To modify the artifacts within the deliverable, use 7zip (or a similar tool) to open the deliverable. From here, you can update the properties of an artifact, add a new artifact, replace an existing artifact etc.
-- Make sure you save your changes within 7zip. If a dialog asks you if you want to update the artifact, click yes.
-- Once the changes are made, update the version of the modified deliverable by renaming it.
-
-### Step 3 - Upload Final Deliverables
-
-- At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
-- After upload is complete, contact the PaaS team via the alfresco slack workspace and inform them you need a new release with the deliverable you just uploaded
+- At this time, most release deliverables are sent to the Release Manager for final upload to the shelf.
