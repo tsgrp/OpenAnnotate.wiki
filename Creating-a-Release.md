@@ -72,3 +72,21 @@ A typical Alfresco release will include packages for each major ACS version (5.x
 ### Step 5 - Upload Final Deliverables
 
 - At this time, most release deliverables are sent to the Release Manager for final upload to the shelf.
+
+
+# PaaS Release Procedure
+
+
+Below are the steps that one should follow to create a new PaaS release. This section assumes you have built and collected all artifacts needed:
+
+### Step 1 - Zip Up All Artifacts
+
+- Zip up all artifacts needed into a deliverable zip file. This includes wars and amps, pdf installation guides, anything needed to get the application working.
+- When naming the zip, use the naming convention "OpenAnnotate vX.X.X.XXXX.zip".
+- If you are given a zipped up deliverable and need to modify/add an artifact in/to it, use a tool like 7zip to open the zip file and make your modifications/additions.
+
+### Step 2 - Upload Final Deliverables
+
+- At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
+- After upload is complete, contact the PaaS team via the alfresco slack workspace and inform them you need a new release with the deliverable you just uploaded
+-- if you do not see the slack channel "paas-tsg", ask your manager to add you to it.
