@@ -77,16 +77,21 @@ A typical Alfresco release will include packages for each major ACS version (5.x
 # PaaS Release Procedure
 
 
-Below are the steps that one should follow to create a new PaaS release. This section assumes you have built and collected all artifacts needed:
+Below are the steps that one should follow to create a new PaaS release. This section assumes you have followed the above steps to create a release deliverable zip file:
 
-### Step 1 - Zip Up All Artifacts
+### Step 1 - Add In SSO Artifacts
 
-- Zip up all artifacts needed into a deliverable zip file. This includes wars and amps, pdf installation guides, anything needed to get the application working.
-- When naming the zip, use the naming convention "OpenAnnotate vX.X.X.XXXX.zip".
-- If you are given a zipped up deliverable and need to modify/add an artifact in/to it, use a tool like 7zip to open the zip file and make your modifications/additions.
+- Visit the "paas-tsg" alfresco share site and pull down the last release deliverable and extract it: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
+- Inside you will find a file called `aev-sso-artifacts.zip`. Add this zip to the deliverable zip you created in the last section.
 
-### Step 2 - Upload Final Deliverables
+### Step 2 - Update OpenAnnotateShare.war
+If no code changes were made to AEV, you may skip this step.
 
-- At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site: https://collab.alfresco.com/share/page/site/paas-tsg/documentlibrary#filter=path%7C%2FAEV%7C&page=1
+- Inside `aev-sso-artifacts.zip` you will find a war called `OpenAnnotateShare.war`. Replace this war by making a copy of the `OpenAnnotate.war` file you just built and renaming it. You can replace this war file by opening the zip file in 7-Zip.
+- Open the newly replaced `OpenAnnotateShare.war` in 7-Zip and navigate to `WEB-INF/classes/oa-spring.xml`. Edit this file and change the classpath that points to `openannotate-override-placeholders.properties` to point to `openannotate-share-override-placeholders.properties` instead. Save and update the zip file when prompted by 7-Zip.
+
+### Step 3 - Upload Final Deliverables to Alfresco Share Site
+
+- At this time, the deliverable can now be uploaded to the "paas-tsg" alfresco share site.
 - After upload is complete, contact the PaaS team via the alfresco slack workspace and inform them you need a new release with the deliverable you just uploaded
--- if you do not see the slack channel "paas-tsg", ask your manager to add you to it.
+- if you do not see the slack channel "paas-tsg", ask your manager to add you to it.
