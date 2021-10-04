@@ -8,7 +8,12 @@ Caused by: java.io.NotSerializableException: com.tsgrp.oa.core.OAContext
 ```
 **Cause(s):** Some of our variables used in OpenAnnotate's middle-layer java can't be written to/from disc, which makes ehcache sad, and whiney.  Hopefully this will go away when OpenAnnotate's middle-layer does, but this entry should remain as memorial for all the times Jon and Marc needed to repeat themselves.
 **Solution(s):** None needed. This error is expected, and doesn't cause any actual issues.  Look elsewhere on this page for the true cause of your sorrows.  
-  
+ 
+***
+
+## User unable to select text
+
+First test is to validate that the text can be selected in Adobe. If it cannot, then the PDF itself is not OCR'd and will require OCRing before select text can work in AEV.
 
 ***
 
@@ -26,21 +31,6 @@ _B._ Compiled with a different version of Java than the corresponding JARs being
 `oc-core-client-2.x.jar`
 `oc-universal-client-2.x.jar`
 Overwrite the jars in {OA_HOME}\libs with the ones you just grabbed.  Grin at Natalia or do a little dance. Rebuild and deploy OA.
-  
-  
-***
-
-## Imagemagick Command Exception
-
-```
-Caused by: org.im4java.core.CommandException: org.im4java.core.CommandException: convert.exe: unable to load module `${MAGICK_HOME}\modules\coders\IM_MOD_RL_PNG_.dll': The specified module could not be found.
-```
-**Cause(s):** Either:
-_A._There is an error with the file permissions on the installed ImageMagick folder.  If the permissions on that folder restrict the running tomcat from running IM commands you could see thing.
-_B._ The ImageMagick directory is not present on the system's path variable.  While one of OpenAnnotate's great forefathers once thought this wasn't necessary, because we specify ${MAGICK_HOME}, it turns out IT IS.  This is because ImageMagick can't properly delegate to Ghostscript when running commands from distant folders if its not on the path.  Who knew!
-**Solution(s):** 
-_A._ Check that the ImageMagick directory and its files are not Read-Only and that the user account which will be running the OpenAnnotate Server.
-_B._ Add the same directory specified by ${MAGICK_HOME} to the beginning for the `path` environment variable.
 
 
 ***
