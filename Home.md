@@ -19,59 +19,59 @@ If the documents in your repository are already available in one of the above fo
 The guides below offer details on how to install Alfresco Enterprise Viewer into your repository and details on how to build and develop on top of Alfresco Enterprise Viewer.
 
 ## Official Documentation
-[[Installation Guide]]
+D [[Installation Guide]]
 
-[[Documentum Integration Installation]]
+C-E [[Documentum Integration Installation]]
 
-[[Alfresco Integration Installation]]
+D [[Alfresco Integration Installation]]
 
 
 ## Quality Documentation
-[[Feature Matrix]]
+C-P [[Feature Matrix]]
 
-[[Traceability]]
+C-P [[Traceability]]
 
-[Alfresco Enterprise Viewer Issue and Enhancement Management](https://github.com/tsgrp/OpenAnnotate/wiki/OpenAnnotate-Issue-and-Enhancement-Management)
+x [Alfresco Enterprise Viewer Issue and Enhancement Management](https://github.com/tsgrp/OpenAnnotate/wiki/OpenAnnotate-Issue-and-Enhancement-Management)
 
 ## Core
-[Building and Deploying Alfresco Enterprise Viewer](https://github.com/tsgrp/OpenAnnotate/wiki/Building-and-Deploying-OpenAnnotate)
+C-E [Building and Deploying Alfresco Enterprise Viewer](https://github.com/tsgrp/OpenAnnotate/wiki/Building-and-Deploying-OpenAnnotate)
 
-[AEV Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files)
+D [AEV Configuration Files](https://github.com/tsgrp/OpenAnnotate/wiki/OA-Configuration-Files)
 
-[Creating an AEV Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay)
+C-E [Creating an AEV Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay)
 
-[Alfresco Enterprise Viewer Source Folder Structure](https://github.com/tsgrp/OpenAnnotate/wiki/OpenAnnotate-Source-Folder-Structure)
+C-E [Alfresco Enterprise Viewer Source Folder Structure](https://github.com/tsgrp/OpenAnnotate/wiki/OpenAnnotate-Source-Folder-Structure)
 
-[[High Level Architecture]]
+C-E [[High Level Architecture]]
 
 ## Features
-[Using Alfresco Enterprise Viewer Collaboration Features](https://github.com/tsgrp/OpenAnnotate/wiki/Using-OpenAnnotate-Collaboration-Features)
+D? Install Guide? [Using Alfresco Enterprise Viewer Collaboration Features](https://github.com/tsgrp/OpenAnnotate/wiki/Using-OpenAnnotate-Collaboration-Features)
 
-[Using Slide Viewer with Alfresco Enterprise Viewer](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate)
+C-E [Using Slide Viewer with Alfresco Enterprise Viewer](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate)
 
 ## External Integrations
-[Building the Alfresco Enterprise Viewer Alfresco and Share AMPs](https://github.com/tsgrp/OpenAnnotate/wiki/Building-the-OpenAnnotate-Alfresco-and-Share-AMPs)
+C-E [Building the Alfresco Enterprise Viewer Alfresco and Share AMPs](https://github.com/tsgrp/OpenAnnotate/wiki/Building-the-OpenAnnotate-Alfresco-and-Share-AMPs)
 
 ## Developers
 
-[[API and Javadoc]]
+C-E [[API and Javadoc]]
 
-[Using JRebel With AEV](https://github.com/tsgrp/OpenAnnotate/wiki/Using-JRebel-With-OA)
+C-E [Using JRebel With AEV](https://github.com/tsgrp/OpenAnnotate/wiki/Using-JRebel-With-OA)
 
-[Localization](https://github.com/tsgrp/OpenAnnotate/wiki/Localizaton)
+C-E [Localization](https://github.com/tsgrp/OpenAnnotate/wiki/Localizaton)
 
-[[Integrations]]
+D [[Integrations]]
 
-[[Creating a Release]]
+C-E [[Creating a Release]]
 
 ## FAQ
 
-[[FAQ]]
+D [[FAQ]]
 
-[Performance Tuning](https://github.com/tsgrp/OpenAnnotate/wiki/Performance-Tuning)
+D [Performance Tuning](https://github.com/tsgrp/OpenAnnotate/wiki/Performance-Tuning)
 
-[[Transforming video files with FFMPEG]]
+C-E [[Transforming video files with FFMPEG]]
 
 ## Release Notes
 
-[[Release Notes]]
+x [[Release Notes]]
