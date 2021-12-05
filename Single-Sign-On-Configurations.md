@@ -1,4 +1,4 @@
-These steps are for building the OpenAnnotate D2 plug-in. There seems to be a sparsity of instruction for doing so on 4.1, so this guide is geared towards building it for 4.1 and above; versions before 4.0 don't require a plug-in.
+Below are the build/configuration steps required to activate Alfresco Enterprise Viewer's accepted Single-Sign-On methods.
 
 # Kerberos SSO
 
