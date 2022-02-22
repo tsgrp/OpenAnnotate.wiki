@@ -61,7 +61,7 @@ Optionally, in the case of "single view" usage of document, local storage can be
 </ehcache>
 ```
 
-## Ghostscript / MuPDF
+## Ghostscript / MuPDF /Pdfium
 Every page of a document is transformed using either Ghostscript or MuPDF, so anything that can be done to improve the performance of this process will help.
 
 - Use an SSD for your temporary directories
