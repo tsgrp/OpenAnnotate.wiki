@@ -61,8 +61,8 @@ Optionally, in the case of "single view" usage of document, local storage can be
 </ehcache>
 ```
 
-## Ghostscript / MuPDF /Pdfium
-Every page of a document is transformed using either Ghostscript, Pdfium, or MuPDF, so anything that can be done to improve the performance of this process will help.
+## Pdfium / Ghostscript / MuPDF
+Every page of a document is transformed using either Pdfium, Ghostscript, or MuPDF, so anything that can be done to improve the performance of this process will help.
 
 - Use an SSD for your temporary directories
 - Even better, leverage a RAM Disk/[tempfs](https://en.wikipedia.org/wiki/Tmpfs) like `/dev/shm` as that is WAY faster than even an SSD
