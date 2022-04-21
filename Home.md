@@ -11,6 +11,7 @@ Alfresco Enterprise Viewer is configured out of the box to allow Annotations on 
 - JPEG
 - GIF
 - PNG
+- MP3
 - MP4
 - TIFF (when using the ImageMagick transformer)
 
