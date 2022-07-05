@@ -50,8 +50,8 @@ If you want to set up the meeting recordings to be downloaded and stored on a re
 5. Now we need to add 4 more injectables to the OC properties.
     * zoom.createMeetingRecordingObject=true
         * This controls whether a new object is created for a meeting recording each time a meeting is created. If this is set to true then the job GetMeetingRecordings needs to be set to true in order to actually download the meeting recordings. Otherwise an object will be created for the meeting recording but it will never get content set on it.
-    * oc.jobs.getMeetingRecordings.jwt.key = {API Key from the JWT app}
-    * oc.jobs.getMeetingRecordings.jwt.secret = {API Secret from the JWT app}
+    * jobs.getMeetingRecordings.jwt.key = {API Key from the JWT app}
+    * jobs.getMeetingRecordings.jwt.secret = {API Secret from the JWT app}
     * zoom.jwtTokenExpiration= {Number of seconds until the JWT token should expire}
         * This token is recreated for every call made to the API for a recording so this should be as small a value as possible depending on the speed of your system
 
