@@ -46,7 +46,7 @@ C-E [Alfresco Enterprise Viewer Source Folder Structure](https://github.com/tsgr
 C-E [[High Level Architecture]]
 
 ## Features
-D? Install Guide? [Using Alfresco Enterprise Viewer Collaboration Features](https://github.com/tsgrp/OpenAnnotate/wiki/Using-OpenAnnotate-Collaboration-Features)
+D? Install/Admin Guide? [Using Alfresco Enterprise Viewer Collaboration Features](https://github.com/tsgrp/OpenAnnotate/wiki/Using-OpenAnnotate-Collaboration-Features)
 
 C-E [Using Slide Viewer with Alfresco Enterprise Viewer](https://github.com/tsgrp/OpenAnnotate/wiki/Using-Slide-Viewer-with-OpenAnnotate)
 
