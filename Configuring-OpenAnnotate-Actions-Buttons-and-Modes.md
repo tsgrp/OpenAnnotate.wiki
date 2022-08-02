@@ -30,6 +30,7 @@ to:
 #### enabledAnnotationActions
 The Actions enabled in annotation mode.
 ​
+
 Default Value: `(t:Navigation),(prevPage,nextPage, zoomIn,zoomOut,--isSmallScreen),
 (t:Mode),d(t:Download,--dropdownLabel-Downloads,--dropdownIcon-download-alt),(t:AnnotationManipulation),
 (t:Misc),d(t:Text,--dropdownLabel-Text Annotations,--dropdownIcon-text-background),
@@ -41,29 +42,34 @@ d(approvedStamp,reviewedStamp,acceptStamp,rejectStamp,pageSizedCheckmarkStamp,--
 #### enabledRedactionActions
 The Actions enabled in redaction mode.
 ​
+
 Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),
 (t:Mode),(save,--showAtAllSizes),(mouse),(drawRedaction,textRedaction,--showAtAllSizes),(t:Help)`
 ​
 #### enabledIndexerActions
 The Actions enabled in indexing mode.
 ​
+
 Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),(selectText),(t:Help)`
 ​
 #### enabledEditActions
 The Actions enabled in document editing mode.
 ​
+
 Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),
 (t:Mode),(save,--showAtAllSizes),(t:DocumentManipulation,--showAtAllSizes),(sectionPdfDocument,--showAtAllSizes),(t:Help)`
 ​
 #### enabledPageSelectActions
 The Actions enabled in document page selecting mode.  No additional actions are configured by default
 ​
+
 Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),(t:Help)`
 ​
 ​
 #### enabledSignatureActions
 The Actions enabled in document signing mode.
 ​
+
 Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),
 (t:Mode),(save,--showAtAllSizes),(mouse),(signature),(t:Help)`
 ​
@@ -71,9 +77,18 @@ Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen
 #### enabledOpenViewerActions
 The Actions enabled in the quick document viewing mode.
 ​
+
 Default Value: `(t:Navigation),(prevPage,nextPage, zoomIn,zoomOut,--isSmallScreen),
 (t:Mode),(printAnnotatedPdf),(t:DocumentManipulation,--showAtAllSizes),(mouse),(t:Help)`
+
+#### enabledOpenViewerWithTextActions
+The Actions enabled in the quick document viewing mode with text search and select capabilities added.
 ​
+
+Default Value: `(t:Navigation),(prevPage,nextPage,zoomIn,zoomOut,--isSmallScreen),(selectText),
+(t:Mode),(t:PageEntry),(printAnnotatedPdf),(t:DocumentManipulation,--showAtAllSizes),(mouse),(t:Search,--sidebar)`
+​
+
 Notice that in the values listed here, types are prefixed with "t:". For Actions simply use the action ID, for types use the type name, prefixed with "t:". See the full list and description of Action Types below, taken from baseAction.js:
 ​
 ### AEV.ActionTypes
