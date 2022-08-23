@@ -507,3 +507,10 @@ When in a warning state and configured to do so - OpenContent will send a licens
 
 Default value: ``
 
+#### fail.loud.on.errored.embedded.annotations
+Fail loudly on errors that occur with embedded annotations. This is 
+defaulted to true so that the user will be notified of errors loading annotations. 
+This is an experimental feature. If set to false, users may be able to load, download, print
+previously erroring annotated pdfs but some annotations may be missing.
+
+Default value: `true`
