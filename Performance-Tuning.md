@@ -14,9 +14,9 @@ To understand what requires performance tuning, here is a step by step descripti
   - Progressively scaled different resolution images for gracefully degraded view experience
   - Page resize events
 
-As the transformation requests require page-specific transformation events, the current iteration of the Alfresco T-Engine framework does not support the needs of AEV. Thus, transformations are performed by default in the ACS repository. See the "AEVT" section below for an alternative for extreme scaling requirements.
+As the transformation requests require page-specific transformation events, the current iteration of the Alfresco T-Engine framework does not support the needs of AEV. Thus, transformations are performed by default in the server hosting the OpenContent REST API (typically the ACS server node). See the "AEVT" section below for an alternative for extreme scaling requirements.
 
-Here are the configurable options that may be set in an ACA Extension AMP that can assist in troubleshooting and tuning performance issues related to the PDF->PNG transformations:
+Here are the configurable options that may be set in an override properties file, or ACA Extension AMP, that can assist in troubleshooting and tuning performance issues related to the PDF->PNG transformations:
 
 ```
 # pdfium transformation default property values.
@@ -56,9 +56,9 @@ pdfium.pathRegexPattern=.+
 pdfium.maxProcessCount=4
 ```
 
-Alfresco Enterprise Viewer depends on OpenContent for a ton of back end functionality. The most "time consuming" parts of Alfresco Enterprise Viewer that are generally tuned are:
-
 ## Ehcache
+
+Handles binary caching of pre and post transformed content.
 
 Some General places to look to improve your specific production environment are to properly size the OpenContent heap and caches are in ehcache.xml. If your usage patterns are that users don't end up coming back to view the same documents multiple times, you will likely want MORE `oc-content` and `oc-document-overlays` since that is the raw byte[] of the content that MuPDF keeps going to each time to get the content rather than having to go to the repository each time. `oc-pages` isn't as important in this case since the browser will cache most of the pages anyways.
 
