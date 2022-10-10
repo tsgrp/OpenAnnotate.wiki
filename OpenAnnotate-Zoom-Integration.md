@@ -35,7 +35,9 @@ NOTE: If your collab endpoint is on https, there are extra steps you will need t
     * Under Dashboard - check view for Meetings(View detail information of real-time and past zoom meetings and relevant participants)
     * Under Advanced Features - check edit for Zoom for Developers, Integration, and Marketplace
 
-### Optional: Setting up Meeting Recordings
+### Optional: Setting up Meeting Recordings - EXPERIMENTAL 
+Please note that this is an experimental feature.
+
 We can set up Zoom meetings to automatically start recording and create related objects for the recording. The recording is stored in the cloud where we can download it and store it on the related object if wanted. This has two configurables, one part to decide if meetings should be automatically recorded and uploaded to Zooms cloud storage, and a second part to download those recordings to a related object.
 
 In order to automatically record the Zoom meetings and upload them to Zoom's cloud storage we need to add one injectable to OC properties.
