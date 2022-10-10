@@ -12,7 +12,7 @@
 `Ex: http://localhost:8080/alfresco/OpenContent/annotation/zoomAuth`
 5. Under the scopes section of the app setup, you will want to add the following scopes:
     * meeting:write:admin
-    * user:write:admin
+    * user:read:admin
 6. Now for injectables, in OA there are two properties we need to set:
     * zoomClientId = {Client ID From Zoom App}
     * fullyQualifiedClientUrl = {OC Rest URL} `ex: http://localhost:8080/alfresco/OpenContent`
