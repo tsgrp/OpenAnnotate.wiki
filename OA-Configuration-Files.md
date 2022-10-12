@@ -1,6 +1,8 @@
 When installing and setting up Alfresco Enterprise Viewer, formerly OpenAnnotate, it's important to understand how configuration settings work.
 
 ### Spring Properties Files
+
+### AEV Web Application Properties
 Spring loads properties files into the system in a specific order to allow overriding.  Properties are loaded in the following order (last wins):
 
 1. `defaults.properties` (sensible defaults for every property)
@@ -8,9 +10,10 @@ Spring loads properties files into the system in a specific order to allow overr
 1. `openannotate-override-placeholders.properties` (Optional. Tomcat Specific properties)
 1. `override-placeholders.properties` (environment specific properties)
 
-Therefore, if you you want to override a default property, you should place the overridden value in the `override-placeholders.properties` file in your overlay (for more information on creating an overlay, see [Creating an OA Overlay](https://github.com/tsgrp/OpenAnnotate/wiki/Creating-an-OA-Overlay)).
+In general, customers should use the `openannotate-override-placeholders.properties` to override any of the default properties.  This file is typically placed in `<TOMCAT_HOME>/shared/classes` folder, and will override all properties located in the OpenAnnotate.war.  Properties defined here can still be overridden by `override-placeholders.properties`, but if for example server urls are all that needs to be defined, these can be left in `openannotate-override-placeholders.properties`, allowing WARs to be promoted through various environments without needing to be re-built / configured.
 
-Alternatively, to try and achieve environment agnostic wars , `openannotate-override-placeholders.properties` can be used.  This file is typically placed in `<TOMCAT_HOME>/shared/classes` folder, and will apply to all OpenAnnotate.war's in the tomcat.  Properties defined here can still be overridden by `override-placeholders.properties`, but if for example server urls are all that needs to be defined, these can be left in `openannotate-override-placeholders.properties`, allowing WARs to be promoted through various environments without needing to be re-built / configured.
+### OpenContent Properties
+See the [OpenContent Configuration Files](https://github.com/tsgrp/OpenContent/wiki/OC-Configuration-Files) for more information.  OpenContent properties related to AEV are located in the `universal-defaults.properties` file.  Any of these properties can be overridden if desired in the `opencontent-override-placeholders.properties` file.
 
 ## Default Properties
 The following are the configurable properties for Alfresco Enterprise Viewer:
