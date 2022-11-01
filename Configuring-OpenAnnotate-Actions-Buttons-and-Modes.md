@@ -1,3 +1,6 @@
+## This page is being moved to the Alfresco Documentation 
+
+
 ## Alfresco Enterprise Viewer Action configuration for 2.6.5350+ versions.
 ​
 As of Alfresco Enterprise Viewer 2.6.5350,  we've changed the way Buttons (now called Actions) in Alfresco Enterprise Viewer, formerly OpenAnnotate, are configured to be cleaner and more flexible.  As of 2.6.5350 our configs have three major new features.  1) You can now configure what buttons should appear in each mode individually, as well as the order they appear in the toolbar, 2) You can add Action types to whitelist, rather than listing each button individually, and 3) You can configure where actions appear and what they look like  
